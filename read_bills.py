@@ -8,6 +8,7 @@ was cut off can simply be started again. Token log-probabilities are kept: they 
 import argparse
 import base64
 import json
+import os
 import sys
 import time
 import urllib.error
@@ -16,8 +17,11 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 
-def call(url, body=None, timeout=600):
-    req = urllib.request.Request(url, json.dumps(body).encode() if body else None, {"Content-Type": "application/json"})
+def call(url, body=None, timeout=float(os.environ.get("PATRAM_TIMEOUT") or 600)):
+    """One request to the Patram server. Set PATRAM_KEY if the server was started with an API key."""
+    key = os.environ.get("PATRAM_KEY")
+    req = urllib.request.Request(url, json.dumps(body).encode() if body else None,
+                                 {"Content-Type": "application/json", **({"Authorization": f"Bearer {key}"} if key else {})})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)
 

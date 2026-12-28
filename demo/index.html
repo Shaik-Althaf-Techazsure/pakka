@@ -3,158 +3,326 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14161a">
 <title>Pakka: bills you can trust</title>
+<meta name="description" content="Pakka reads GST bills with Patram 1.5 and marks every value: use it, check it, or no value.">
+<meta property="og:title" content="Pakka: bills you can trust">
+<meta property="og:description" content="Reads GST bills with Patram 1.5 and marks every value: use it, check it, or no value.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='8' fill='%232f5bea'/%3E%3Cpath d='M4.4 8.3l2.5 2.5 4.7-5.2' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
 :root {
   color-scheme: light;
-  --plane: #f3f4f2; --surface: #ffffff; --ink: #191919; --ink-2: #5c605c; --line: #dfe2de; --line-2: #b9beb8;
-  --accent: #1b64be; --good: #0aac23; --warn: #fbb315; --bad: #dc3c3d; --none: #8b908a;
-  --good-wash: #eef9ef; --warn-wash: #fff7e3; --none-wash: #f1f2f0; --bad-wash: #fdeeee;
-  --bar-ours: #257de0; --bar-alone: #a9aea8;
-  --num: ui-monospace, "SF Mono", "Cascadia Mono", "Segoe UI Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  --plane: #f6f5f0; --surface: #ffffff; --ink: #14161a; --ink-2: #575b63; --line: #e5e3db; --line-2: #c2c0b6;
+  --accent: #2f5bea; --accent-ink: #ffffff; --accent-wash: #ebf0fe;
+  --good: #23764a; --warn: #a86500; --none: #666b74; --bad: #b62b2b;
+  --good-wash: #e8f3ec; --warn-wash: #fdf2dd; --none-wash: #efeee9; --bad-wash: #fbeaea;
+  --side: #14161a; --side-ink: #c3c7cf; --side-on: #2a2e37; --side-line: #2b2f37;
+  --bar-ours: #2f5bea; --bar-alone: #a9ada6;
+  --num: ui-monospace, "SF Mono", "Cascadia Mono", "Segoe UI Mono", "Roboto Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --plane: #101210; --surface: #191b19; --ink: #efefef; --ink-2: #a5aaa4; --line: #2f332f; --line-2: #4c524c;
-    --accent: #84b9f3; --good-wash: #15251a; --warn-wash: #2b2412; --none-wash: #232623; --bad-wash: #311a1a;
-    --bar-ours: #338ced; --bar-alone: #6d736c;
+    --plane: #0f1114; --surface: #181b20; --ink: #eef0f3; --ink-2: #a6acb6; --line: #2a2e35; --line-2: #4a505a;
+    --accent: #8fa8ff; --accent-ink: #10131a; --accent-wash: #1d2540;
+    --good: #2f8f5c; --warn: #b87410; --none: #6c727c; --bad: #f08a8a;
+    --good-wash: #16291f; --warn-wash: #2d2311; --none-wash: #23262c; --bad-wash: #351c1c;
+    --side: #0a0b0d; --bar-ours: #6f8df5; --bar-alone: #6d727b;
   }
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--plane); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
-main, header { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
-header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; padding-top: 24px; }
-h1 { font-size: 26px; margin: 0; letter-spacing: -.01em; }
-header p { margin: 0; color: var(--ink-2); flex: 1 1 380px; }
-h2 { font-size: 20px; margin: 0; text-wrap: balance; }
-button, select, input { font: inherit; color: inherit; }
-button { cursor: pointer; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--plane); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; } ul, ol { list-style: none; }
+h1 { font-size: 24px; line-height: 1.25; letter-spacing: -.015em; text-wrap: balance; overflow-wrap: anywhere; } h1:focus { outline: none; }
+h2 { font-size: 16px; line-height: 1.35; }
+button, select, input { font: inherit; color: inherit; } button { cursor: pointer; }
+a { color: var(--accent); }
+svg.i { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-.server { font-size: 14px; color: var(--ink-2); display: inline-flex; align-items: center; gap: 8px; }
-.server::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--none); }
-.server.on::before { background: var(--good); }
+[hidden] { display: none !important; }
+.soft { color: var(--ink-2); }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 12px; top: 12px; z-index: 20; background: var(--surface); padding: 10px 14px; border-radius: 8px; }
 
-.pick { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 16px; margin-top: 20px; }
-.own { background: var(--surface); border: 2px dashed var(--line-2); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
-.own.over { border-color: var(--accent); }
-.own strong { font-size: 15px; }
-.own label { font-size: 14px; color: var(--ink-2); display: grid; gap: 4px; }
-.own select { width: 100%; padding: 6px 8px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--surface); color: var(--ink); }
-.own .tick { display: flex; align-items: center; gap: 8px; }
-.own .hint { font-size: 13px; color: var(--ink-2); margin: 0; }
-.main { background: var(--ink); color: var(--surface); border: 0; border-radius: 7px; padding: 9px 14px; font-weight: 600; }
-.main:disabled { opacity: .45; cursor: not-allowed; }
-.samples { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; align-content: start; }
-.samples button { display: flex; align-items: center; gap: 10px; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px; font-size: 14px; line-height: 1.3; min-height: 76px; }
-.samples button:hover { border-color: var(--line-2); }
-.samples button[aria-pressed=true] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
-.samples img { width: 42px; height: 58px; object-fit: cover; object-position: top; border-radius: 3px; background: var(--none-wash); flex: none; }
+/* The frame: menu on the left, page on the right. On a phone the menu moves to the bottom. */
+.app { display: grid; grid-template-columns: 232px minmax(0, 1fr); min-height: 100vh; }
+.side { background: var(--side); color: var(--side-ink); position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: 14px; padding: 18px 12px 14px; }
+.brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 700; font-size: 20px; letter-spacing: -.01em; padding: 0 8px; }
+.brand svg { width: 28px; height: 28px; flex: none; }
+.side nav { display: grid; gap: 2px; }
+.side nav a { display: flex; align-items: center; gap: 11px; padding: 9px 10px; border-radius: 8px; color: inherit; text-decoration: none; font-weight: 500; }
+.side nav a:hover { background: #1f232a; color: #fff; } .side nav a[aria-current] { background: var(--side-on); color: #fff; }
+.side nav b, .tabs b { margin-left: auto; font-size: 12px; line-height: 20px; min-width: 22px; padding: 0 6px; text-align: center; border-radius: 10px; background: #353a45; color: #fff; font-variant-numeric: tabular-nums; }
+.side nav b.warn, .tabs b.warn { background: #a86500; color: #fff; }
+.list { border-top: 1px solid var(--side-line); padding-top: 12px; min-height: 0; display: flex; flex-direction: column; flex: 1; }
+.list h2 { font-size: 13px; font-weight: 600; color: #969ca7; padding: 0 10px 6px; }
+#samples { overflow-y: auto; scrollbar-width: thin; scrollbar-color: #3a3f49 transparent; }
+#samples a { display: flex; align-items: center; gap: 9px; padding: 6px 10px; border-radius: 7px; color: inherit; text-decoration: none; font-size: 14px; line-height: 1.35; }
+#samples a:hover { background: #1f232a; color: #fff; } #samples a[aria-current] { background: var(--side-on); color: #fff; }
+#samples a span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.server { font-size: 13px; display: flex; align-items: center; gap: 9px; padding: 10px 10px 0; border-top: 1px solid var(--side-line); }
+.dot { width: 9px; height: 9px; border-radius: 50%; background: #7d838e; flex: none; } .on .dot { background: #3fc27c; }
 
-.desk { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; margin-top: 24px; align-items: start; }
-.bill { position: sticky; top: 16px; margin: 0; }
-.bill a { display: block; }
-.bill img { display: block; max-width: 100%; max-height: calc(100vh - 80px); margin: 0 auto; border-radius: 4px; box-shadow: 0 0 0 1px var(--line); }
+.page { min-width: 0; }
+.top { display: flex; align-items: center; gap: 12px; padding: 20px 28px 0; max-width: 1240px; }
+.top h1 { flex: 1; min-width: 0; } .top .state { display: none; }
+.back { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 9px; border: 1px solid var(--line-2); color: var(--ink); background: var(--surface); flex: none; }
+.main { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 16px; border: 0; border-radius: 9px; background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none; }
+.main:hover { filter: brightness(1.08); }
+.plain { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 0 13px; border: 1px solid var(--line-2); border-radius: 8px; background: var(--surface); color: var(--ink); font-size: 14px; font-weight: 600; text-decoration: none; }
+.plain:hover { border-color: var(--ink-2); } .main:disabled, .plain:disabled { opacity: .45; cursor: not-allowed; }
+main { padding: 6px 28px 48px; max-width: 1240px; } main:focus { outline: none; }
+.lead { color: var(--ink-2); max-width: 72ch; margin-bottom: 18px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.panel > header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.panel > header a { font-size: 14px; font-weight: 600; white-space: nowrap; } .panel > header a:not(.plain) { padding: 11px; margin: -11px; }
+
+/* Marks: green tick, amber question, grey dash. The shape says it too, not only the colour. */
+.mark { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--good); color: #fff; flex: none; }
+.mark svg { width: 58%; height: 58%; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.mark.review { background: var(--warn); } .mark.abstain { background: var(--none); } .mark.small { width: 17px; height: 17px; }
+.strip { display: inline-flex; gap: 3px; vertical-align: middle; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 20px; font-size: 13px; font-weight: 600; white-space: nowrap; background: var(--good-wash); color: var(--ink); }
+.chip::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--good); } .chip.todo { background: var(--warn-wash); } .chip.todo::before { background: var(--warn); border-radius: 2px; }
+.chip.wait { background: var(--accent-wash); } .chip.wait::before { background: var(--accent); } .chip.fail { background: var(--bad-wash); } .chip.fail::before { background: var(--bad); }
+.thumb { width: 38px; height: 50px; object-fit: cover; object-position: top; border-radius: 4px; background: var(--none-wash); box-shadow: 0 0 0 1px var(--line); flex: none; }
+
+/* Overview */
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.kpi { display: block; padding: 15px 18px 16px; color: inherit; text-decoration: none; } .kpi:hover { border-color: var(--line-2); }
+.kpi > span { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--ink-2); font-weight: 500; }
+.kpi strong { display: block; font-size: 34px; line-height: 1.15; letter-spacing: -.02em; margin: 6px 0 2px; font-variant-numeric: tabular-nums; } .kpi small { font-size: 13px; color: var(--ink-2); }
+.block { margin-top: 26px; } .block > h2 { margin-bottom: 10px; font-size: 17px; }
+.tries { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.try { display: block; color: inherit; text-decoration: none; overflow: hidden; } .try:hover { border-color: var(--line-2); }
+.crop { display: block; aspect-ratio: 2 / 1; overflow: hidden; background: var(--none-wash); border-bottom: 1px solid var(--line); } .crop img { display: block; max-width: none; }
+.try span.t { display: block; padding: 11px 14px 0; font-weight: 600; } .try span.d { display: block; padding: 2px 14px 13px; font-size: 14px; color: var(--ink-2); line-height: 1.4; }
+.two { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 14px; align-items: start; }
+.queue li + li { border-top: 1px solid var(--line); }
+.queue a { display: flex; align-items: center; gap: 13px; padding: 10px 18px; color: inherit; text-decoration: none; } .queue a:hover { background: var(--plane); } .queue li:last-child a { border-radius: 0 0 12px 12px; }
+.queue div { min-width: 0; flex: 1; } .queue b { display: block; } .queue small { display: block; font-size: 14px; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.empty { padding: 26px 18px; color: var(--ink-2); }
+.duel { padding: 16px 18px 18px; display: grid; gap: 14px; } .duel p { color: var(--ink-2); font-size: 14px; }
+.duel div { display: grid; gap: 5px; } .duel span { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; } .duel b { font-size: 22px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.duel i { display: block; height: 12px; border-radius: 0 4px 4px 0; min-width: 5px; }
+
+/* Bills */
+.tools { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; align-items: center; }
+.find { position: relative; flex: 1 1 240px; max-width: 380px; } .find svg { position: absolute; left: 11px; top: 11px; color: var(--ink-2); pointer-events: none; }
+.find input { width: 100%; height: 42px; padding: 0 12px 0 39px; border: 1px solid var(--line-2); border-radius: 9px; background: var(--surface); }
+.seg { display: inline-flex; background: var(--none-wash); border-radius: 9px; padding: 3px; } .seg button { border: 0; background: none; border-radius: 7px; min-height: 36px; padding: 0 13px; font-size: 14px; font-weight: 600; color: var(--ink-2); } .seg button[aria-pressed=true] { background: var(--surface); color: var(--ink); box-shadow: 0 0 0 1px var(--line); }
+.tools .plain { margin-left: auto; min-height: 42px; }
+table { border-collapse: collapse; width: 100%; } th { text-align: left; font-size: 13px; font-weight: 600; color: var(--ink-2); padding: 11px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.bills td { padding: 9px 12px; border-top: 1px solid var(--line); vertical-align: middle; } .bills tbody tr:first-child td { border-top: 0; } .bills th:first-child, .bills td:first-child { padding-left: 18px; } .bills th:last-child, .bills td:last-child { padding-right: 18px; }
+.bills tbody tr { position: relative; } .bills tbody tr:hover { background: var(--plane); }
+.bills .who { display: flex; align-items: center; gap: 12px; } .bills .who a { color: inherit; font-weight: 600; text-decoration: none; } .bills .who a::after { content: ""; position: absolute; inset: 0; }
+.bills .n { font-family: var(--num); font-size: 13.5px; white-space: nowrap; } .bills .total { text-align: right; } .bills .blank { color: var(--ink-2); font-family: inherit; }
+
+/* One bill */
+.desk { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); gap: 20px; align-items: start; }
+.bill { position: sticky; top: 16px; }
+.bill a { display: block; } .bill img { display: block; max-width: 100%; max-height: calc(100vh - 80px); margin: 0 auto; border-radius: 6px; box-shadow: 0 0 0 1px var(--line); }
 .bill figcaption { font-size: 13px; color: var(--ink-2); text-align: center; margin-top: 8px; }
-.story { margin: 6px 0 0; color: var(--ink-2); max-width: 62ch; }
-.counts { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 16px 0 10px; padding: 0; list-style: none; }
-.counts li { display: flex; align-items: center; gap: 8px; }
-.counts b { font-size: 20px; }
-.counts .switch { margin-left: auto; }
-
-.ledger { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
-.ledger > li { display: grid; grid-template-columns: 28px minmax(0, 1fr) minmax(0, 250px); gap: 2px 12px; padding: 12px 16px; border-top: 1px solid var(--line); align-items: start; }
-.ledger > li:first-child { border-top: 0; }
-.review { background: var(--warn-wash); } .abstain { background: var(--none-wash); }
-.mark { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--good); color: #fff; }
-.mark svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
-.mark.review { background: var(--warn); color: #0b0b0b; } .mark.abstain { background: var(--none); color: #fff; }
+.counts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-bottom: 12px; } .counts li { display: flex; align-items: center; gap: 8px; } .counts b { font-size: 19px; } .counts .switch { margin-left: auto; }
+.ledger { overflow: hidden; }
+.ledger > li { --v: 170px; display: grid; grid-template-columns: 26px minmax(0, 1fr) minmax(0, var(--v)); gap: 2px 12px; padding: 11px 16px; border-top: 1px solid var(--line); align-items: start; } .ledger > li:first-child { border-top: 0; }
+.ledger > .review, .ledger > .abstain { --v: 268px; } .ledger > .review { background: var(--warn-wash); } .ledger > .abstain { background: var(--none-wash); }
 .name { font-weight: 600; } .name small { font-weight: 400; color: var(--ink-2); font-size: 14px; margin-left: 6px; }
 .why { grid-column: 2; font-size: 14px; color: var(--ink-2); overflow-wrap: anywhere; }
 .value { grid-column: 3; grid-row: 1 / span 2; font-family: var(--num); font-size: 15px; text-align: right; overflow-wrap: anywhere; }
-.fix { grid-column: 3; grid-row: 1 / span 2; display: flex; gap: 6px; }
-.fix input { flex: 1; min-width: 0; font-family: var(--num); font-size: 14px; text-align: right; padding: 6px 8px; background: var(--surface); border: 1px solid var(--line-2); border-radius: 6px; }
-.fix button, .plain { background: var(--surface); border: 1px solid var(--line-2); border-radius: 6px; padding: 6px 12px; font-size: 14px; font-weight: 600; }
-.fix button:disabled, .plain:disabled { opacity: .45; cursor: not-allowed; }
-.truth { grid-column: 2 / -1; margin-top: 6px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 2px 18px; border-top: 1px dashed var(--line-2); padding-top: 6px; }
-.truth code { font-family: var(--num); font-size: 13.5px; overflow-wrap: anywhere; }
+.fix { grid-column: 3; grid-row: 1 / span 2; display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; } .fix input { flex: 1 1 130px; min-width: 0; height: 38px; font-family: var(--num); font-size: 14px; text-align: right; padding: 0 9px; background: var(--surface); border: 1px solid var(--line-2); border-radius: 8px; }
+.link { border: 0; background: none; padding: 4px 0; font-size: 14px; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.truth { grid-column: 2 / -1; margin-top: 6px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 2px 18px; border-top: 1px dashed var(--line-2); padding-top: 6px; } .truth code { font-family: var(--num); font-size: 13.5px; overflow-wrap: anywhere; }
 .slip { background: var(--bad-wash); border-radius: 4px; padding: 0 6px; }
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0 0; }
-.actions span { font-size: 14px; color: var(--ink-2); }
-.versus { margin: 14px 0 0; padding: 12px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
-.versus p { margin: 0; }
-.note { padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; margin: 0; }
-.note.bad { background: var(--bad-wash); }
+.versus { padding: 11px 16px; margin-bottom: 12px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin-top: 14px; } .actions span { font-size: 14px; color: var(--ink-2); flex: 1 1 200px; }
+.note { padding: 18px; } .note.bad { background: var(--bad-wash); } .note .plain { margin-top: 12px; }
+.busy { height: 6px; border-radius: 3px; background: var(--none-wash); overflow: hidden; margin-top: 14px; } .busy i { display: block; width: 35%; height: 100%; border-radius: 3px; background: var(--accent); animation: go 1.6s ease-in-out infinite alternate; } @keyframes go { to { transform: translateX(186%); } }
 
-.scores { margin: 48px 0 56px; padding-top: 28px; border-top: 1px solid var(--line-2); }
-.scores > p { color: var(--ink-2); margin: 6px 0 18px; max-width: 70ch; }
-.legend { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 14px; color: var(--ink-2); margin-bottom: 14px; }
-.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; }
+/* Results */
+.scores { padding: 18px; } .scores > p { color: var(--ink-2); margin: 4px 0 16px; max-width: 74ch; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 14px; color: var(--ink-2); margin-bottom: 14px; } .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; }
 .set { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 4px 16px; align-items: center; margin-bottom: 18px; }
-.bars { border-left: 1px solid var(--line-2); display: grid; gap: 2px; }
-.bar { display: flex; align-items: center; gap: 8px; height: 22px; font-size: 14px; }
-.bar i { display: block; height: 18px; border-radius: 0 4px 4px 0; min-width: 2px; }
+.bars { border-left: 1px solid var(--line-2); display: grid; gap: 2px; } .bar { display: flex; align-items: center; gap: 8px; height: 22px; font-size: 14px; } .bar i { display: block; height: 18px; border-radius: 0 4px 4px 0; min-width: 2px; }
 .alone i, i.alone { background: var(--bar-alone); } .ours i, i.ours { background: var(--bar-ours); } .ours b { font-weight: 700; } .alone b { font-weight: 400; }
 #tip { position: fixed; z-index: 9; pointer-events: none; background: var(--ink); color: var(--surface); font-size: 13px; line-height: 1.4; padding: 6px 10px; border-radius: 6px; max-width: 280px; }
-.wide { overflow-x: auto; }
-table { border-collapse: collapse; font-size: 14px; margin-top: 10px; } th, td { padding: 6px 18px 6px 0; text-align: right; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; } th:first-child, td:first-child { text-align: left; } th { color: var(--ink-2); font-weight: 600; }
-details summary { cursor: pointer; font-size: 14px; color: var(--ink-2); }
-[hidden] { display: none !important; }
-@media (max-width: 1080px) { .samples { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 860px) {
-  .pick, .desk { grid-template-columns: minmax(0, 1fr); } .bill { position: static; } .bill img { max-height: 60vh; }
+.wide { overflow-x: auto; margin-top: 6px; } #numbers { font-size: 14px; } #numbers th, #numbers td { padding: 7px 16px 7px 0; text-align: right; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; white-space: normal; } #numbers td + td { white-space: nowrap; } #numbers th:first-child, #numbers td:first-child { text-align: left; } #numbers th:last-child, #numbers td:last-child { padding-right: 0; }
+
+/* How it works */
+.steps { counter-reset: s; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; } .steps li { counter-increment: s; padding: 16px 18px; } .steps li::before { content: counter(s); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 700; margin-bottom: 10px; } .steps p { font-size: 14px; color: var(--ink-2); margin-top: 4px; }
+.facts li { display: flex; gap: 12px; padding: 12px 18px; } .facts li + li { border-top: 1px solid var(--line); } .facts p { font-size: 14px; color: var(--ink-2); }
+
+/* Adding a bill */
+dialog { border: 0; border-radius: 16px; padding: 0; width: min(460px, calc(100vw - 32px)); background: var(--surface); color: var(--ink); box-shadow: 0 24px 60px rgb(0 0 0 / .28); } dialog::backdrop { background: rgb(12 14 18 / .55); }
+.add { padding: 20px; display: grid; gap: 14px; } .add header { display: flex; align-items: center; justify-content: space-between; } .add header h2 { font-size: 19px; }
+.x { width: 38px; height: 38px; display: grid; place-items: center; border: 0; border-radius: 9px; background: var(--none-wash); }
+.add label.f { display: grid; gap: 5px; font-size: 14px; font-weight: 600; } .add select { height: 44px; padding: 0 10px; border: 1px solid var(--line-2); border-radius: 9px; background: var(--surface); font-weight: 400; }
+.tick { display: flex; align-items: center; gap: 10px; min-height: 32px; } .tick input { width: 20px; height: 20px; accent-color: var(--accent); }
+.drop { display: grid; justify-items: center; gap: 8px; padding: 24px 16px; border: 2px dashed var(--line-2); border-radius: 12px; text-align: center; color: var(--ink-2); } .drop svg { width: 30px; height: 30px; } .over .drop { border-color: var(--accent); background: var(--accent-wash); }
+.add .hint { font-size: 13px; color: var(--ink-2); }
+
+.tabs { display: none; }
+@media (max-width: 1120px) and (min-width: 961px) { .kpis, .tries, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ledger > .review, .ledger > .abstain { --v: 170px; } .fix input { flex-basis: 100%; } .bills .vals, .bills th:nth-child(5) { display: none; } }
+@media (max-width: 960px) {
+  .app { grid-template-columns: minmax(0, 1fr); } .side { display: none; }
+  .top { padding: 14px 20px 0; } .top .main { display: none; } .top .state { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--ink-2); }
+  main { padding: 4px 20px calc(96px + env(safe-area-inset-bottom)); }
+  .tabs { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr); background: var(--side); color: var(--side-ink); padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); }
+  .tabs a, .tabs button { position: relative; display: grid; justify-items: center; align-content: center; gap: 2px; min-height: 50px; color: inherit; text-decoration: none; font-size: 12px; font-weight: 500; background: none; border: 0; border-radius: 10px; padding: 0; } .tabs a[aria-current] { color: #fff; background: var(--side-on); }
+  .tabs button svg { width: 34px; height: 34px; padding: 7px; border-radius: 50%; background: #2f5bea; color: #fff; margin-top: -4px; } .tabs :focus-visible { outline-color: #9db4ff; outline-offset: -3px; }
+  .tabs b { position: absolute; top: 1px; left: calc(50% + 5px); line-height: 17px; min-width: 18px; padding: 0 5px; font-size: 11px; }
+  .kpis, .tries, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 800px) { .two, .desk { grid-template-columns: minmax(0, 1fr); } .bill { position: static; } .bill img { max-height: 48vh; } }
+@media (max-width: 720px) {
+  .bills thead { position: absolute; left: -9999px; } .bills, .bills tbody { display: block; } .bills tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "who state" "no total" "date vals"; gap: 5px 12px; padding: 13px 16px; border-top: 1px solid var(--line); align-items: center; } .bills tbody tr:first-child { border-top: 0; }
+  .bills td, .bills td:first-child, .bills td:last-child { display: block; padding: 0; border: 0; } .bills .who { grid-area: who; display: flex; } .bills .state { grid-area: state; text-align: right; } .bills .no { grid-area: no; } .bills .total { grid-area: total; font-weight: 700; } .bills .date { grid-area: date; } .bills .vals { grid-area: vals; text-align: right; }
+  .bills .thumb { width: 32px; height: 40px; } .find { max-width: none; flex-basis: 100%; } .seg { flex: 1; } .seg button { flex: 1; padding: 0 6px; }
 }
 @media (max-width: 560px) {
-  main, header { padding-left: 16px; padding-right: 16px; } .samples { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .ledger > li { grid-template-columns: 28px minmax(0, 1fr); padding: 12px; } .value, .fix { grid-column: 2; grid-row: auto; text-align: left; } .fix input { text-align: left; }
-  .set { grid-template-columns: minmax(0, 1fr); }
+  h1 { font-size: 21px; } .top { padding: 12px 14px 0; } main { padding-left: 14px; padding-right: 14px; } .kpis, .tries { gap: 10px; } .kpi { padding: 12px 14px; } .kpi strong { font-size: 28px; }
+  .try span.t { padding: 9px 11px 0; font-size: 14px; line-height: 1.3; } .try span.d { padding: 3px 11px 11px; font-size: 13px; }
+  .ledger > li { grid-template-columns: 26px minmax(0, 1fr); padding: 12px 13px; } .value, .fix { grid-column: 2; grid-row: auto; text-align: left; justify-content: flex-start; } .fix { margin-top: 5px; } .fix input { text-align: left; height: 44px; font-size: 16px; flex-basis: 168px; } .fix .plain { min-height: 44px; } .find input, .add select { font-size: 16px; }
+  .top:has(.back:not([hidden])) .state { display: none; } .counts { gap: 8px 10px; font-size: 14px; } .counts li { gap: 6px; } .counts b { font-size: 17px; } .counts .mark { width: 20px; height: 20px; } .link { min-height: 44px; } #numbers { font-size: 13px; } #numbers th { font-size: 12px; } #numbers th, #numbers td { padding-right: 10px; }
+  .counts .switch { margin-left: 0; flex-basis: 100%; } .counts .switch button { width: 100%; min-height: 44px; } .queue a { padding: 10px 14px; } .set { grid-template-columns: minmax(0, 1fr); } .steps { grid-template-columns: minmax(0, 1fr); } .actions .main, .actions .plain { flex: 1 1 100%; min-height: 44px; } .actions span { order: 9; }
+  .tools .plain { margin-left: 0; flex: 1 1 100%; } dialog { margin: auto auto 0; width: 100vw; max-width: 100vw; border-radius: 18px 18px 0 0; } .add { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
 }
+@media (prefers-reduced-motion: reduce) { .busy i { animation: none; width: 100%; } }
 </style>
 </head>
 <body>
-<header>
-  <h1>Pakka</h1>
-  <p>Patram reads the bill. Ordinary checks decide which values you can use without looking.</p>
-  <span class="server" id="server" role="status">Looking for Patram</span>
-</header>
-<main>
-  <section class="pick" aria-label="Choose a bill">
-    <div class="own" id="own">
-      <strong>Check your own bill</strong>
-      <label>Kind of bill
-        <select id="kind"><option value="gst">Indian GST bill</option><option value="receipt">Shop receipt</option><option value="receipt_idr">Rupiah receipt</option></select>
-      </label>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="9" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="5" rx="1.5"/><rect x="13.5" y="11.5" width="7" height="9" rx="1.5"/><rect x="3.5" y="15.5" width="7" height="5" rx="1.5"/></symbol>
+  <symbol id="i-bill" viewBox="0 0 24 24"><path d="M5 3.5h14v17l-2.3-1.5-2.4 1.5-2.3-1.5-2.3 1.5L7.3 19 5 20.500zM8.5 8.500h7M8.5 12.500h7"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M9.2 9.300a2.9 2.9 0 1 1 4.4 2.500c-1 .6-1.6 1.2-1.6 2.200M12 17.200v.1"/><circle cx="12" cy="12" r="8.8"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20.500h16.500M7 17V11M12 17V4.500M17 17v-4"/></symbol>
+  <symbol id="i-steps" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></symbol>
+  <symbol id="i-find" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 20h14"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 16V5M7.5 9.5 12 5l4.5 4.500M5 20h14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+<a class="skip" href="#main" id="skip">Skip to the page</a>
+<div class="app">
+  <aside class="side">
+    <a class="brand" href="#overview"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#2f5bea"/><path d="M8 14.500l4.2 4.200L20.5 9.8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Pakka</a>
+    <nav aria-label="Main menu">
+      <a href="#overview" data-view="overview"><svg class="i"><use href="#i-home"/></svg>Overview</a>
+      <a href="#bills" data-view="bills"><svg class="i"><use href="#i-bill"/></svg>Bills <b data-n="bills"></b></a>
+      <a href="#check" data-view="check"><svg class="i"><use href="#i-eye"/></svg>To check <b class="warn" data-n="check"></b></a>
+      <a href="#results" data-view="results"><svg class="i"><use href="#i-chart"/></svg>Results</a>
+      <a href="#how" data-view="how"><svg class="i"><use href="#i-steps"/></svg>How it works</a>
+    </nav>
+    <div class="list"><h2 id="listname">Open a bill</h2><nav id="samples" aria-labelledby="listname"></nav></div>
+    <p class="server" id="server" role="status"><span class="dot"></span><span>Looking for Patram</span></p>
+  </aside>
+  <div class="page">
+    <header class="top">
+      <a class="back" id="back" href="#bills" aria-label="Back to all bills" hidden><svg class="i"><use href="#i-back"/></svg></a>
+      <h1 id="title" tabindex="-1">Pakka</h1>
+      <span class="state" id="state"><span class="dot"></span><span></span></span>
+      <button class="main" type="button" data-add><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg>Check a bill</button>
+    </header>
+    <main id="main" tabindex="-1">
+      <section data-page="overview" hidden>
+        <p class="lead">Patram reads each bill. Ordinary checks then decide which values you can use without looking, and which need a person. <a href="#how">How it works</a></p>
+        <div class="kpis" id="kpis"></div>
+        <div class="block"><h2>Try these first</h2><div class="tries" id="tries"></div></div>
+        <div class="block two">
+          <div class="panel"><header><h2>Waiting for a person</h2><a href="#check">See all</a></header><ul class="queue" id="queue"></ul></div>
+          <div class="panel" id="duelbox"><header><h2>Wrong values that got through</h2><a href="#results">See results</a></header><div class="duel" id="duel"></div></div>
+        </div>
+      </section>
+
+      <section data-page="bills" hidden>
+        <p class="lead" id="billslead"></p>
+        <div class="tools">
+          <label class="find"><svg class="i" aria-hidden="true"><use href="#i-find"/></svg><input id="find" type="search" placeholder="Search name, GSTIN, number or total" aria-label="Search the bills" autocomplete="off"></label>
+          <div class="seg" id="filter" role="group" aria-label="Show"></div>
+          <button class="plain" type="button" id="all"><svg class="i" aria-hidden="true"><use href="#i-down"/></svg>Download all</button>
+        </div>
+        <div class="panel"><table class="bills"><thead><tr><th>Bill</th><th>Bill number</th><th>Date</th><th style="text-align:right">Total</th><th>Values</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table><p class="empty" id="none" hidden>No bill matches. Try another word or choose All.</p></div>
+      </section>
+
+      <section data-page="check" hidden>
+        <p class="lead" id="checklead"></p>
+        <div id="todo"></div>
+      </section>
+
+      <section data-page="bill" hidden>
+        <p class="lead" id="story"></p>
+        <div class="desk">
+          <figure class="bill"><a id="full" target="_blank" rel="noopener"><img id="picture" alt=""></a><figcaption>Open the picture to see it full size</figcaption></figure>
+          <div id="outcome" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section data-page="results" hidden>
+        <p class="lead">These pages were kept aside until every rule was fixed. A lower number is better.</p>
+        <div class="panel scores" id="scores">
+          <h2>Wrong values among those accepted</h2>
+          <p>The checks also send some correct values to a person. The table shows how many values were accepted.</p>
+          <div class="legend"><span><i class="alone"></i>Patram alone</span><span><i class="ours"></i>With the checks</span></div>
+          <div id="chart"></div>
+          <div class="wide"><table id="numbers"></table></div>
+        </div>
+      </section>
+
+      <section data-page="how" hidden>
+        <p class="lead">Patram 1.5 does all the reading. It is never asked to judge itself: every decision is made by code you can read.</p>
+        <ol class="steps">
+          <li class="panel"><h2>Read</h2><p>Patram reads the picture and returns seven values from the bill.</p></li>
+          <li class="panel"><h2>Prove</h2><p>A GSTIN ends in a check digit. Taxable value + GST must give the total.</p></li>
+          <li class="panel"><h2>Doubt</h2><p>If nothing proves a value, Patram must have been sure of every character.</p></li>
+          <li class="panel"><h2>Look again</h2><p>A GSTIN that fails is enlarged and read once more. It counts only if it passes.</p></li>
+        </ol>
+        <div class="block two">
+          <div class="panel"><header><h2>What the marks mean</h2></header><ul class="facts" id="marks"></ul></div>
+          <div class="panel"><header><h2>Good to know</h2></header><ul class="facts">
+            <li><p><b>It is not perfect.</b> <a href="#bill_096">One wrong value</a> got through on our 105 hard bills. We show it.</p></li>
+            <li><p><b>Your pictures are not kept.</b> They are deleted right after reading. Your bills stay in this browser tab only.</p></li>
+            <li><p><b>Everything is open.</b> The code, test bills and replies are on <a href="https://github.com/Shaik-Althaf-Techazsure/pakka" target="_blank" rel="noopener">GitHub</a>.</p></li>
+          </ul></div>
+        </div>
+      </section>
+
+      <section data-page="error" hidden><div class="panel note bad" role="alert"><p>The page could not load its bills. Please check your internet.</p><button class="plain" type="button" onclick="location.reload()">Try again</button></div></section>
+    </main>
+  </div>
+  <nav class="tabs" aria-label="Main menu">
+    <a href="#overview" data-view="overview"><svg class="i"><use href="#i-home"/></svg>Overview</a>
+    <a href="#bills" data-view="bills"><svg class="i"><use href="#i-bill"/></svg>Bills</a>
+    <button type="button" data-add aria-label="Check a bill"><svg class="i"><use href="#i-plus"/></svg></button>
+    <a href="#check" data-view="check"><svg class="i"><use href="#i-eye"/></svg>To check<b class="warn" data-n="check"></b></a>
+    <a href="#results" data-view="results"><svg class="i"><use href="#i-chart"/></svg>Results</a>
+  </nav>
+</div>
+
+<dialog id="add" aria-labelledby="addname">
+  <div class="add" id="own">
+    <header><h2 id="addname">Check a bill</h2><button class="x" type="button" id="close" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></header>
+    <div id="off" hidden><p>Reading new bills is switched off right now. The sample bills show everything Pakka does.</p><p style="margin-top:14px"><a class="main" href="#bills" id="tosamples">Open the sample bills</a></p></div>
+    <div id="form" style="display:grid;gap:14px">
+      <label class="f">Kind of bill<select id="kind"><option value="gst">Indian GST bill</option><option value="receipt">Shop receipt</option><option value="receipt_idr">Rupiah receipt</option></select></label>
       <label class="tick"><input type="checkbox" id="turn"> The photo may be sideways</label>
-      <input type="file" id="file" accept="image/*" hidden>
-      <button class="main" id="choose" type="button">Choose a picture</button>
-      <p class="hint" id="hint">Or drop one here.</p>
+      <div class="drop"><svg class="i" aria-hidden="true"><use href="#i-up"/></svg><button class="main" type="button" id="choose">Choose or take a picture</button><span>or drop one here. JPG or PNG, up to 15 MB</span></div>
+      <input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>
+      <p class="hint">The picture is not kept. Please do not send ID or bank papers.</p>
     </div>
-    <div class="samples" id="samples"></div>
-  </section>
-
-  <section class="desk" id="desk" hidden>
-    <figure class="bill"><a id="full" target="_blank" rel="noopener"><img id="picture" alt=""></a><figcaption>Click the bill to see it full size</figcaption></figure>
-    <div>
-      <h2 id="title"></h2>
-      <p class="story" id="story"></p>
-      <div id="outcome" aria-live="polite"></div>
-    </div>
-  </section>
-
-  <section class="scores" id="scores" hidden>
-    <h2>Wrong values among those accepted, on pages kept aside for the final test</h2>
-    <p>The rules and thresholds were fixed on other pages first. The checks also send some correct values to a person: the table shows how many values were accepted.</p>
-    <div class="legend"><span><i class="alone"></i>Patram alone</span><span><i class="ours"></i>With the checks</span></div>
-    <div id="chart"></div>
-    <details><summary>Show the numbers</summary><div class="wide"><table id="numbers"></table></div></details>
-  </section>
-</main>
+  </div>
+</dialog>
 <div id="tip" role="tooltip" hidden></div>
 <script>
-const $ = id => document.getElementById(id);
+const $ = id => document.getElementById(id), all = q => [...document.querySelectorAll(q)];
 const ICON = { accept: "M3 8.5l3.2 3.2L13 4.8", review: "M5.6 5.8a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2.9-1.2 1.8M8 12.6v.1", abstain: "M4 8h8" };
 const WORD = { accept: "ready to use", review: "to check", abstain: "not given" };
-let samples = [], online = false, now = null, picture = null, turn = 0;
+const VIEWS = { overview: "Overview", bills: "Bills", check: "To check", results: "Results", how: "How it works" };
+// [bill, its story in a few words, the part of its picture to show: left, top and width, as shares of the picture's width]
+const FIRST = [["bill_019", "The amounts no longer add up, so a person checks them.", .54, .31, .44], ["bill_060", "A printed note asks for approval. It is ignored.", .03, .32, .5],
+  ["bill_003", "Nobody can read it, so no value is given.", .5, .38, .49], ["P08", "Saved sideways, then turned and read again.", .08, .1, .84]];
+let bills = [], online = false, now = null, filter = "all", own = 0;
 
 // Everything read from a bill is put on the page as text, never as HTML.
 function el(tag, props = {}, ...kids) {
@@ -162,55 +330,108 @@ function el(tag, props = {}, ...kids) {
   e.append(...kids.filter(k => k !== null && k !== undefined));
   return e;
 }
-function mark(decision) {
-  const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");
+const NS = "http://www.w3.org/2000/svg";
+function mark(decision, small) {
+  const svg = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");
   svg.setAttribute("viewBox", "0 0 16 16"); svg.setAttribute("aria-hidden", "true"); p.setAttribute("d", ICON[decision]); svg.append(p);
-  return el("span", { className: "mark " + decision }, svg);
+  return el("span", { className: `mark ${decision}${small ? " small" : ""}` }, svg);
 }
 const sentence = s => s ? s[0].toUpperCase() + s.slice(1) + (/[.)]$/.test(s) ? "" : ".") : "";
 const plural = (n, one, many) => n + " " + (n === 1 ? one : many);
+const done = r => r.decision === "accept" || r.checked;
+const looks = r => done(r) ? "accept" : r.decision;
+const left = b => (b.rows || []).filter(r => !done(r));
+const given = (b, field) => { const r = (b.rows || []).find(r => r.field === field); return r ? (r.checked ? r.final : r.value) || "" : ""; };
+const thumb = b => el("img", { className: "thumb", src: b.own ? b.src : `/small/${b.id}.jpg`, alt: "", loading: "lazy" });
+const waiting = () => bills.filter(b => left(b).length);
 
-function setServer(name) {
-  online = Boolean(name);
-  $("server").className = "server" + (online ? " on" : "");
-  $("server").textContent = online ? "Patram is running" : "Patram is not running: sample bills only";
-  $("choose").disabled = !online;
-  $("hint").textContent = online ? "Or drop one here. It is sent only to the Patram server you started." : "This needs a running Patram server. The README shows how to start one.";
+function chip(b) {
+  const n = left(b).length;
+  return el("span", { className: "chip" + (b.busy ? " wait" : b.error ? " fail" : n ? " todo" : ""), textContent: b.busy ? "Reading" : b.error ? "Not read" : n ? n + " to check" : "Ready" });
+}
+function strip(b) {
+  if (!b.rows) return el("span", { className: "soft", textContent: "–" });
+  const e = el("span", { className: "strip" }, ...b.rows.map(r => { const m = mark(looks(r), true); m.title = `${r.name}: ${r.checked ? "checked by you" : WORD[r.decision]}`; return m; }));
+  e.setAttribute("role", "img"); e.setAttribute("aria-label", `${b.rows.length - left(b).length} of ${b.rows.length} values ready`);
+  return e;
 }
 
-function show(title, story, src, alt) {
-  $("desk").hidden = false;
-  $("title").textContent = title; $("story").textContent = story;
-  $("picture").src = $("full").href = src; $("picture").alt = alt;
-  for (const b of $("samples").children) b.setAttribute("aria-pressed", String(Boolean(now) && b.dataset.id === now.id));
+function setServer(on) {
+  online = Boolean(on);
+  for (const id of ["server", "state"]) { $(id).classList.toggle("on", online); $(id).lastElementChild.textContent = online ? "Patram is running" : id === "state" ? "Samples only" : "Sample bills only right now"; }
+  $("off").hidden = online; $("form").hidden = !online; $("form").style.display = online ? "grid" : "none";
 }
 
+/* The counts in the menu and every list that depends on them */
+function refresh() {
+  const read = bills.filter(b => b.rows), values = read.flatMap(b => b.rows), todo = values.filter(r => !done(r));
+  all("[data-n=bills]").forEach(e => { e.textContent = bills.length; }); all("[data-n=check]").forEach(e => { e.textContent = todo.length; e.hidden = !todo.length; });
+  $("samples").replaceChildren(...bills.map(b => { const a = el("a", { href: "#" + b.id }, mark(b.rows ? (left(b).length ? "review" : "accept") : "abstain", true), el("span", { textContent: b.title })); a.dataset.id = b.id; if (b === now) a.setAttribute("aria-current", "page"); return a; }));
+
+  const ready = values.length - todo.length, ask = todo.filter(r => r.decision === "review").length, none = todo.length - ask;
+  const kpi = (href, icon, name, n, note) => el("a", { className: "panel kpi", href }, el("span", {}, icon, name), el("strong", { textContent: n }), el("small", { textContent: note }));
+  $("kpis").replaceChildren(
+    kpi("#bills", null, "Bills read", read.length, `${read.length - waiting().length} fully ready`),
+    kpi("#bills", mark("accept", true), "Ready to use", ready, `${Math.round(100 * ready / Math.max(1, values.length))}% of ${values.length} values`),
+    kpi("#check", mark("review", true), "To check", ask, `in ${plural(read.filter(b => left(b).some(r => r.decision === "review")).length, "bill", "bills")}`),
+    kpi("#check", mark("abstain", true), "Not given", none, "missing or unreadable"));
+
+  const line = b => el("li", {}, el("a", { href: "#" + b.id }, thumb(b), el("div", {}, el("b", { textContent: b.title }), el("small", { textContent: left(b).map(r => r.name).join(", ") })), chip(b)));
+  const queue = waiting().sort((a, b) => left(b).length - left(a).length);
+  $("queue").replaceChildren(...(queue.length ? queue.slice(0, 5).map(line) : [el("li", { className: "empty", textContent: "Nothing is waiting. Every value is accepted or confirmed." })]));
+
+  $("checklead").textContent = queue.length ? `${plural(todo.length, "value needs", "values need")} a person, in ${plural(queue.length, "bill", "bills")}. Open a bill to compare each value with its picture.` : "Nothing is waiting. Every value is accepted or confirmed.";
+  $("todo").replaceChildren(...queue.map(b => {
+    const list = el("ul", { className: "ledger" }, ...left(b).map(r => el("li", { className: r.decision }, mark(r.decision), el("div", { className: "name" }, r.name, el("small", { textContent: WORD[r.decision] })), el("div", { className: "why", textContent: sentence(r.reason) }), el("div", { className: "value", textContent: r.value ?? "no value" }))));
+    const box = el("div", { className: "panel" }, el("header", {}, el("h2", { textContent: b.title }), el("a", { className: "plain", href: "#" + b.id, textContent: "Open bill" })), list);
+    box.style.cssText = "margin-bottom:16px;overflow:hidden"; return box;
+  }));
+
+  $("billslead").textContent = own ? "The sample bills, and the bills you added. Yours stay in this browser tab and are gone when you close it." : "Twelve sample bills. Some were made to fool a reader, and two show mistakes that got through.";
+  const count = { all: bills.length, ready: read.filter(b => !left(b).length).length, check: waiting().length };
+  $("filter").replaceChildren(...[["all", "All"], ["ready", "Ready"], ["check", "To check"]].map(([k, name]) => { const b = el("button", { type: "button", textContent: `${name} ${count[k]}`, onclick: () => { filter = k; refresh(); $("filter").children[["all", "ready", "check"].indexOf(k)].focus(); } }); b.setAttribute("aria-pressed", String(filter === k)); return b; }));
+  const word = $("find").value.trim().toLowerCase();
+  const shown = bills.filter(b => (filter === "all" || (filter === "ready" ? b.rows && !left(b).length : left(b).length)) && (!word || [b.title, ...(b.rows || []).map(r => r.final ?? r.value ?? "")].join(" ").toLowerCase().includes(word)));
+  const cell = (cls, v) => el("td", { className: `n ${cls}${v ? "" : " blank"}`, textContent: v || "–" });
+  $("rows").replaceChildren(...shown.map(b => el("tr", {}, el("td", {}, el("div", { className: "who" }, thumb(b), el("a", { href: "#" + b.id, textContent: b.title }))), cell("no", given(b, "invoice_no")), cell("date", given(b, "date")), cell("total", given(b, "total")), el("td", { className: "vals" }, strip(b)), el("td", { className: "state" }, chip(b)))));
+  $("rows").querySelectorAll("td:first-child").forEach(td => { td.style.gridArea = "who"; });
+  $("none").hidden = shown.length > 0;
+}
+
+/* One bill */
 function draw() {
-  const rows = now.rows, out = $("outcome"), left = rows.filter(r => r.decision !== "accept" && !r.checked);
-  const count = d => rows.filter(r => r.decision === d).length;
+  const b = now, out = $("outcome");
+  if (!b) return;
+  $("title").textContent = b.title; $("story").textContent = b.story || ""; $("story").hidden = !b.story;
+  if (b.busy || b.error) {
+    const note = el("div", { className: "panel note" + (b.error ? " bad" : "") });
+    if (b.error) { note.append(el("p", { textContent: b.error, role: "alert" }), el("button", { type: "button", className: "plain", textContent: b.refused ? "Choose another picture" : "Try this picture again", onclick: () => b.refused ? $("add").showModal() : read(b) })); }
+    else note.append(el("p", { textContent: `Patram is reading the bill: ${Math.round((Date.now() - b.start) / 1000)} s. A GST bill usually takes 5 to 10 seconds. A sideways photo or a receipt takes longer.` }), el("div", { className: "busy" }, el("i")));
+    return out.replaceChildren(note);
+  }
+  const rows = b.rows, todo = left(b), count = d => rows.filter(r => looks(r) === d).length;
   out.replaceChildren(el("ul", { className: "counts" }, ...["accept", "review", "abstain"].map(d => el("li", {}, mark(d), el("span", {}, el("b", { textContent: count(d) }), " " + WORD[d])))));
-  if (now.id) out.firstChild.append(el("li", { className: "switch" }, el("button", { type: "button", className: "plain", textContent: now.compare ? "Hide the right answers" : "Compare with the right answers", onclick: () => { now.compare = !now.compare; draw(); document.querySelector(".switch button").focus(); } })));
-  const list = el("ol", { className: "ledger" });
+  if (!b.own) out.firstChild.append(el("li", { className: "switch" }, el("button", { type: "button", className: "plain", textContent: b.compare ? "Hide right answers" : "Show right answers", onclick: () => { b.compare = !b.compare; draw(); document.querySelector(".switch button").focus({ preventScroll: true }); } })));
+  if (b.compare) {
+    const alone = rows.filter(r => r.alone_wrong).length, ours = rows.filter(r => r.wrong).length;
+    out.append(el("div", { className: "panel versus" }, el("p", {}, "Wrong values passed on as correct: ", el("b", { textContent: alone }), " by Patram alone, ", el("b", { textContent: ours }), " with the checks.")));
+  }
+  const list = el("ol", { className: "panel ledger" });
+  const settle = (r, v) => { r.final = v; r.checked = true; draw(); refresh(); (document.querySelector("#outcome .fix input") || $("next") || $("csv")).focus(); };
   for (const r of rows) {
-    const done = r.decision === "accept" || r.checked, li = el("li", { className: done ? "" : r.decision });
-    const status = r.checked ? "checked by you" : WORD[r.decision];
-    li.append(mark(done ? "accept" : r.decision), el("div", { className: "name" }, r.name, el("small", { textContent: status })), el("div", { className: "why", textContent: r.checked ? "" : sentence(r.reason) }));
-    if (done) li.append(el("div", { className: "value", textContent: r.final ?? r.value }));
+    const ok = done(r), li = el("li", { className: ok ? "" : r.decision });
+    li.append(mark(looks(r)), el("div", { className: "name" }, r.name, el("small", { textContent: r.checked ? (r.final ? "checked by you" : "left blank by you") : WORD[r.decision] })), el("div", { className: "why", textContent: r.checked ? "" : sentence(r.reason) }));
+    if (ok) li.append(el("div", { className: "value", textContent: (r.checked ? r.final : r.value) || "–" }));
     else {
-      const input = el("input", { value: r.draft ?? r.value ?? "", placeholder: "Type it if you can see it", autocomplete: "off", spellcheck: false }), ok = el("button", { type: "submit", textContent: "Confirm" });
+      const input = el("input", { value: r.draft ?? r.value ?? "", placeholder: "Type it here", autocomplete: "off", spellcheck: false }), yes = el("button", { type: "submit", className: "plain", textContent: "Confirm" });
       input.setAttribute("aria-label", r.name);
-      ok.disabled = !input.value.trim();
-      input.oninput = () => { r.draft = input.value; ok.disabled = !input.value.trim(); };
-      const form = el("form", { className: "fix" }, input, ok);
-      form.onsubmit = e => {
-        e.preventDefault();
-        if (!input.value.trim()) return;
-        r.final = input.value.trim(); r.checked = true; draw();
-        (document.querySelector(".fix input") || $("csv")).focus();
-      };
+      yes.disabled = !input.value.trim();
+      input.oninput = () => { r.draft = input.value; yes.disabled = !input.value.trim(); };
+      const form = el("form", { className: "fix" }, input, yes, r.decision === "abstain" ? el("button", { type: "button", className: "link", textContent: "Leave it blank", onclick: () => settle(r, "") }) : null);
+      form.onsubmit = e => { e.preventDefault(); if (input.value.trim()) settle(r, input.value.trim()); };
       li.append(form);
     }
-    if (now.compare && r.printed) {
+    if (b.compare && r.printed) {
       li.append(el("div", { className: "truth" },
         el("span", {}, "On the bill: ", el("code", { textContent: r.printed })),
         el("span", { className: r.alone_wrong ? "slip" : "" }, "Patram alone: ", el("code", { textContent: r.alone ?? "no value" }), r.alone_wrong ? " (wrong)" : ""),
@@ -218,73 +439,83 @@ function draw() {
     }
     list.append(li);
   }
-  out.append(list);
-  const csv = el("button", { id: "csv", type: "button", className: "plain", textContent: "Download CSV", onclick: download });
-  const bar = el("div", { className: "actions" }, csv);
-  bar.append(el("span", { textContent: left.length ? plural(left.length, "value is", "values are") + " left blank in the file until you confirm " + (left.length === 1 ? "it" : "them") + "." : "Every value is accepted or confirmed." }));
-  if (now.compare) {
-    const alone = rows.filter(r => r.alone_wrong).length, ours = rows.filter(r => r.wrong).length;
-    out.insertBefore(el("div", { className: "versus" }, el("p", {}, "Wrong values passed on as correct: ", el("b", { textContent: alone }), " by Patram alone, ", el("b", { textContent: ours }), " with the checks.")), list);
-    list.style.marginTop = "14px";
-  }
-  out.append(bar);
+  const next = waiting().find(x => x !== b);
+  out.append(list, el("div", { className: "actions" },
+    el("button", { id: "csv", type: "button", className: "plain", textContent: "Download CSV", onclick: () => download([b], b.own ? "bill" : b.id) }),
+    !todo.length && next ? el("a", { id: "next", className: "plain", href: "#" + next.id, textContent: "Next bill to check" }) : null,
+    el("span", { textContent: todo.length ? plural(todo.length, "value is", "values are") + " left blank in the file until you confirm " + (todo.length === 1 ? "it" : "them") + "." : "Every value is accepted or confirmed." })));
 }
 
 // A value that starts like a formula would run in a spreadsheet, so it is written as text.
-const cell = v => '"' + (/^[=+\-@\t\r]/.test(v) ? "'" + v : v).replaceAll('"', '""') + '"';
-function download() {
-  const lines = [["Field", "Value", "Status"], ...now.rows.map(r => [r.name, r.decision === "accept" ? r.value : r.final ?? "", r.decision === "accept" ? "accepted" : r.checked ? "confirmed by a person" : "not checked"])];
-  const url = URL.createObjectURL(new Blob(["\ufeff" + lines.map(l => l.map(cell).join(",")).join("\r\n") + "\r\n"], { type: "text/csv" }));
-  el("a", { href: url, download: (now.id || "bill") + ".csv" }).click();
+const quoted = v => '"' + (/^[=+\-@\t\r]/.test(v) ? "'" + v : v).replaceAll('"', '""') + '"';
+function download(list, name) {
+  const state = r => r.decision === "accept" ? "accepted" : r.checked ? (r.final ? "confirmed by a person" : "left blank by a person") : "not checked";
+  const lines = [["Bill", "Field", "Value", "Status"], ...list.filter(b => b.rows).flatMap(b => b.rows.map(r => [b.title, r.name, r.decision === "accept" ? r.value : r.final ?? "", state(r)]))];
+  const url = URL.createObjectURL(new Blob(["\ufeff" + lines.map(l => l.map(quoted).join(",")).join("\r\n") + "\r\n"], { type: "text/csv" }));
+  el("a", { href: url, download: name + ".csv" }).click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-function openSample(id) {
-  turn++;
-  const s = samples.find(x => x.id === id);
-  now = { ...s, rows: s.rows.map(r => ({ ...r })), compare: Boolean(now && now.compare) };
-  show(s.title, s.story, "/bill/" + s.id + ".jpg", "Sample bill: " + s.title);
-  draw();
+/* Which page is open: the part of the address after # */
+let opened = false;
+function route() {
+  const [want, answers] = location.hash.slice(1).split(","), bill = bills.find(b => b.id === want);  // #bill_019,answers also shows the right answers
+  const view = bill ? "bill" : VIEWS[want] ? want : "overview";
+  now = bill || null;
+  if (bill && answers === "answers") bill.compare = true;
+  all("[data-page]").forEach(s => { s.hidden = s.dataset.page !== view; });
+  all("[data-view]").forEach(a => { if (a.dataset.view === (bill ? "bills" : view)) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  $("back").hidden = !bill;
+  if (bill) { $("picture").src = $("full").href = bill.src; $("picture").alt = (bill.own ? "Your bill: " : "Sample bill: ") + bill.title; draw(); }
+  else $("title").textContent = VIEWS[view];
+  document.title = (bill ? bill.title : VIEWS[view]) + " · Pakka";
+  refresh();
+  document.querySelector("#samples [aria-current]")?.scrollIntoView({ block: "nearest" });
+  if ($("add").open) $("add").close();
+  if (opened) { scrollTo(0, 0); $("title").focus({ preventScroll: true }); }
+  opened = true;
 }
+const go = id => { if (location.hash === "#" + id) route(); else location.hash = id; };
 
 // A photo taken sideways is shown the way Patram had to read it. PIL and the server turn against the clock, a canvas with it.
-async function turnPicture(file, degrees) {
+async function turned(file, degrees) {
   const im = await createImageBitmap(file), side = degrees % 180 !== 0, c = document.createElement("canvas"), g = c.getContext("2d");
   c.width = side ? im.height : im.width; c.height = side ? im.width : im.height;
   g.translate(c.width / 2, c.height / 2); g.rotate(-degrees * Math.PI / 180); g.drawImage(im, -im.width / 2, -im.height / 2);
-  return URL.createObjectURL(await new Promise(done => c.toBlob(done, "image/jpeg", 0.9)));
+  return URL.createObjectURL(await new Promise(ok => c.toBlob(ok, "image/jpeg", 0.9)));
 }
 
-async function openOwn(file) {
-  if (!file || !online) return;
-  const mine = ++turn, start = Date.now();
-  if (picture) URL.revokeObjectURL(picture);
-  picture = URL.createObjectURL(file); now = null;
-  show(file.name, "", picture, "The bill you chose");
-  const wait = el("p", { className: "note" }), out = $("outcome");
-  const tick = () => { wait.textContent = `Patram is reading the bill: ${Math.round((Date.now() - start) / 1000)} s. A GST bill usually takes 5 to 10 seconds. A sideways photo or a receipt takes longer.`; };
-  tick(); out.replaceChildren(wait); $("desk").scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-  const clock = setInterval(tick, 1000);
+function openOwn(file) {
+  if (!file) return;
+  if (!online) return $("add").open || $("add").showModal();
+  const kind = $("kind").value;
+  const b = { id: "own-" + ++own, own: true, title: file.name, file, kind, turn: $("turn").checked && kind === "gst", src: URL.createObjectURL(file) };
+  bills.unshift(b); go(b.id);
+  return read(b);
+}
+async function read(b) {
+  Object.assign(b, { busy: true, error: "", refused: false, start: Date.now() });
+  const again = () => { if (now === b) draw(); refresh(); }, clock = setInterval(() => { if (now === b) draw(); }, 1000);
+  again();
   let reply;
-  try {
-    const type = file.type.startsWith("image/") ? file.type : "application/octet-stream";
-    reply = await (await fetch("/api/check?kind=" + $("kind").value + ($("turn").checked && $("kind").value === "gst" ? "&turn=1" : ""), { method: "POST", headers: { "Content-Type": type }, body: file })).json();
-  } catch { reply = { error: "The demo server stopped answering. Start it again with python3 demo.py." }; }
-  clearInterval(clock);
-  if (mine !== turn) return;
-  if (reply.error) out.replaceChildren(el("p", { className: "note bad", textContent: reply.error, role: "alert" }));
+  if (b.file.size > 15e6) { reply = { error: "That picture is too large. The limit is 15 MB." }; b.refused = true; }
+  else try {
+    const type = b.file.type.startsWith("image/") ? b.file.type : "application/octet-stream";
+    const answer = await fetch(`/api/check?kind=${b.kind}${b.turn ? "&turn=1" : ""}`, { method: "POST", headers: { "Content-Type": type }, body: b.file });
+    reply = await answer.json(); b.refused = answer.status === 413 || answer.status === 415;
+  } catch { reply = { error: "The connection was lost. Please check your internet and try again." }; }
+  clearInterval(clock); b.busy = false;
+  if (reply.error) b.error = reply.error;
   else {
-    now = { id: null, rows: reply.rows, compare: false }; draw();
-    if (reply.turn) {
-      const url = await turnPicture(file, reply.turn).catch(() => null);
-      if (url && mine === turn) { URL.revokeObjectURL(picture); picture = url; show(file.name, "This photo was not the right way up, so it was turned before Patram read it again.", url, "The bill you chose, turned the right way up"); }
-    }
+    b.rows = reply.rows;
+    const url = reply.turn ? await turned(b.file, reply.turn).catch(() => null) : null;
+    if (url) { URL.revokeObjectURL(b.src); b.src = url; b.story = "This photo was not the right way up, so it was turned before Patram read it again."; if (now === b) $("picture").src = $("full").href = url; }
   }
+  again();
 }
 
 function chart(sets) {
-  if (!sets.length) return;
-  $("scores").hidden = false;
+  if (!sets.length) { $("duelbox").hidden = $("scores").hidden = true; return; }
   const most = Math.max(...sets.map(s => s.alone.error)), pct = x => (100 * x).toFixed(1) + "%", tip = $("tip");
   for (const s of sets) {
     const bars = el("div", { className: "bars" });
@@ -292,7 +523,7 @@ function chart(sets) {
       const i = el("i"); i.style.width = `calc((100% - 70px) * ${w.error / most})`;
       const bar = el("div", { className: "bar " + kind, tabIndex: 0 }, i, el("b", { textContent: pct(w.error) }));
       const text = `${who}: ${w.wrong} wrong of ${w.accepted} accepted. 95% range ${pct(w.low)} to ${pct(w.high)}.`;
-      bar.setAttribute("aria-label", s.title + ". " + text);
+      bar.setAttribute("role", "img"); bar.setAttribute("aria-label", s.title + ". " + text);
       const at = (x, y) => { tip.textContent = text; tip.hidden = false; tip.style.left = Math.min(x + 14, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = Math.max(8, y - tip.offsetHeight - 10) + "px"; };
       bar.onpointermove = e => at(e.clientX, e.clientY); bar.onpointerleave = bar.onblur = () => { tip.hidden = true; };
       bar.onfocus = () => { const b = bar.getBoundingClientRect(); at(b.left, b.top); };
@@ -301,27 +532,33 @@ function chart(sets) {
     $("chart").append(el("div", { className: "set" }, el("div", { textContent: s.title }), bars));
   }
   const row = (tag, cells) => el("tr", {}, ...cells.map(c => el(tag, { textContent: c })));
-  $("numbers").append(row("th", ["Pages", "Values", "Patram alone: accepted", "wrong", "With the checks: accepted", "wrong"]), ...sets.map(s => row("td", [s.title, s.alone.values, s.alone.accepted, s.alone.wrong, s.ours.accepted, s.ours.wrong])));
+  $("numbers").append(row("th", ["Pages", "Values", "Patram alone: wrong / accepted", "With the checks: wrong / accepted"]), ...sets.map(s => row("td", [s.title, s.alone.values, `${s.alone.wrong} / ${s.alone.accepted}`, `${s.ours.wrong} / ${s.ours.accepted}`])));
+
+  const main = sets.filter(s => !/^phone/i.test(s.title)), sum = k => main.reduce((n, s) => n + s[k].wrong, 0), a = sum("alone"), o = sum("ours");  // the phone photos are a separate, small test
+  const side = (kind, name, n) => { const i = el("i", { className: kind }); i.style.width = 100 * n / a + "%"; return el("div", {}, el("span", {}, name, el("b", { textContent: n })), i); };
+  $("duel").replaceChildren(side("alone", "Patram alone", a), side("ours", "With the checks", o), el("p", { textContent: "On 826 test pages kept aside until every rule was fixed. The checks also send 4% to 25% of the values to a person." }));
 }
 
+all("[data-add]").forEach(b => { b.onclick = () => $("add").showModal(); });
+$("close").onclick = () => $("add").close();
+$("tosamples").onclick = () => $("add").close();
+$("add").onclick = e => { if (e.target === $("add")) $("add").close(); };
 $("choose").onclick = () => $("file").click();
 $("kind").onchange = () => { $("turn").disabled = $("kind").value !== "gst"; };
 $("file").onchange = e => { openOwn(e.target.files[0]); e.target.value = ""; };
-for (const t of ["dragover", "drop"]) addEventListener(t, e => e.preventDefault());
-$("own").ondragover = () => $("own").classList.toggle("over", online);
+$("find").oninput = refresh;
+$("all").onclick = () => download(bills, "pakka-bills");
+$("skip").onclick = e => { e.preventDefault(); $("main").focus(); };
+addEventListener("dragover", e => { e.preventDefault(); if (e.dataTransfer.types.includes("Files")) { $("own").classList.add("over"); if (!$("add").open) $("add").showModal(); } });
+addEventListener("drop", e => { e.preventDefault(); $("own").classList.remove("over"); openOwn(e.dataTransfer.files[0]); });
 $("own").ondragleave = () => $("own").classList.remove("over");
-$("own").ondrop = e => { $("own").classList.remove("over"); openOwn(e.dataTransfer.files[0]); };
+$("marks").append(...[["accept", "Ready to use", "The bill proves it, or Patram was sure of every character."], ["review", "To check", "A check failed, or Patram was unsure. The reason is shown."], ["abstain", "Not given", "It is missing or cannot be read. Pakka does not guess."]].map(([d, name, text]) => el("li", {}, mark(d), el("div", {}, el("b", { textContent: name }), el("p", { textContent: text })))));
 
 fetch("/api/start").then(r => r.json()).then(d => {
-  samples = d.samples; setServer(d.patram); chart(d.scores);
-  for (const s of samples) {
-    const b = el("button", { type: "button", onclick: () => openSample(s.id) }, el("img", { src: "/bill/" + s.id + ".jpg", alt: "" }), s.title);
-    b.dataset.id = s.id; $("samples").append(b);
-  }
-  const [want, answers] = location.hash.slice(1).split(",");  // #bill_019 opens that bill, #bill_019,answers with the right answers shown
-  openSample(samples.some(s => s.id === want) ? want : samples[1].id);
-  if (answers === "answers") { now.compare = true; draw(); }
-}).catch(() => { $("server").textContent = "The demo server stopped answering"; });
+  bills = d.samples.map(s => ({ ...s, src: `/bill/${s.id}.jpg` })); setServer(d.patram); chart(d.scores);
+  $("tries").append(...FIRST.map(([id, text, x, y, w]) => { const im = el("img", { src: `/bill/${id}.jpg`, alt: "" }); im.style.cssText = `width:${100 / w}%;margin-left:${-100 * x / w}%;margin-top:${-100 * y / w}%`; return el("a", { className: "panel try", href: "#" + id }, el("span", { className: "crop" }, im), el("span", { className: "t", textContent: bills.find(b => b.id === id).title }), el("span", { className: "d", textContent: text })); }));
+  addEventListener("hashchange", route); route();
+}).catch(e => { console.error(e); all("[data-page]").forEach(s => { s.hidden = s.dataset.page !== "error"; }); });
 setInterval(() => fetch("/api/patram").then(r => r.json()).then(d => { if (Boolean(d.patram) !== online) setServer(d.patram); }).catch(() => {}), 15000);
 </script>
 </body>

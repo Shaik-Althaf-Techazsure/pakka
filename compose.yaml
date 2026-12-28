@@ -1,0 +1,34 @@
+# Puts the demo page on a Linux server.
+#   docker compose up -d --build                                   the page on this machine only: http://127.0.0.1:8600
+#   DOMAIN=pakka.example.com docker compose --profile https up -d --build     the page on your own address, with HTTPS
+# Both use the server's own network, so the page can reach a Patram server through an SSH tunnel on this machine.
+services:
+  pakka:
+    build: .
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      HOST: 127.0.0.1
+      PORT: ${PORT:-8600}
+      PATRAM_URL: ${PATRAM_URL:-http://127.0.0.1:8001/v1}
+      PATRAM_KEY: ${PATRAM_KEY:-}
+      PATRAM_TIMEOUT: 120
+    read_only: true
+    tmpfs: /tmp
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    logging: {options: {max-size: 5m, max-file: "3"}}
+  web:
+    image: caddy:2-alpine
+    profiles: [https]
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      DOMAIN: ${DOMAIN:-localhost}
+      PORT: ${PORT:-8600}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy:/data
+volumes:
+  caddy:

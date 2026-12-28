@@ -1,0 +1,19 @@
+# Only what the demo page needs goes into the container.
+*
+!*.py
+!policy.json
+!policy_trained.json
+!requirements.txt
+!LICENSE
+!NOTICE
+!demo/index.html
+!prompts
+!results/results.json
+!runs/bills_final.*
+!runs/gst_public.*
+!runs/bills_photo.*
+!data/bills_final
+!data/bills_photo
+!data/gst_public/answers.json
+!data/gst_public/reg_010.jpg
+**/__pycache__

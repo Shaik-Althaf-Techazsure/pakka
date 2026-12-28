@@ -62,12 +62,12 @@ python3 evaluate.py
 That prints every table and every silent error, and needs only Python 3.10 or newer. For the demo page:
 
 ```bash
-python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python demo.py
+python3 -m venv .venv && .venv/bin/pip install pillow==13.0.0 && .venv/bin/python demo.py
 ```
 
 On Ubuntu, run `sudo apt install python3-venv` first if the first step fails.
 
-Then open <http://localhost:8600>. Twelve sample bills show what the checks catch and two mistakes that got through. Two of them are real phone photos.
+Then open <http://localhost:8600>. It is a dashboard for a computer or a phone: the bills, the values waiting for a person, and the test results. Twelve sample bills show what the checks catch and two mistakes that got through. Two of them are real phone photos.
 
 ![The demo page showing a real phone photo that was saved sideways: Patram alone got four values wrong, and with the checks all seven are right](demo/screenshot.png)
 
@@ -91,6 +91,27 @@ When the server is up, the demo page also takes your own pictures (JPG or PNG). 
 ```
 
 Add `--turn` for a phone photo that may be sideways, `--kind receipt` for other shop receipts, `--kind receipt_idr` for receipts in rupiah, and `--url` if Patram runs elsewhere.
+
+## Put the demo page on a server
+
+Any small Linux server with Docker will do: the page needs no GPU and about 200 MB of memory. Point your domain name at the server,
+open ports 80 and 443, and run this in the project folder:
+
+```bash
+DOMAIN=pakka.example.com docker compose --profile https up -d --build
+```
+
+HTTPS is set up by itself. Without a `DOMAIN` and `--profile https`, the page stays on <http://127.0.0.1:8600> for a web server you
+already have. That server must allow 16 MB uploads, wait 300 seconds for an answer, and send the visitor's address in `X-Forwarded-For`.
+
+The sample bills then work for everyone. To let visitors check their own bills, Patram must also be running on a GPU. Connect it from the server:
+
+```bash
+ssh -N -L 8001:localhost:8000 USER@GPU-MACHINE
+```
+
+The page notices within 20 seconds that Patram is running or has stopped, and says so. Two bills are read at a time, up to 20 per visitor in
+10 minutes and 300 a day. An uploaded picture is deleted as soon as it has been read.
 
 ## How a value is decided
 
@@ -212,7 +233,7 @@ This reads every page again with Patram. It takes about 5¼ hours on one L4 (rou
 differ slightly from ours, because the server handles several pages at a time.
 
 ```bash
-.venv/bin/python prepare_public.py && .venv/bin/python prepare_gst_public.py
+.venv/bin/pip install -r requirements.txt && .venv/bin/python prepare_public.py && .venv/bin/python prepare_gst_public.py
 ```
 
 ```bash
@@ -244,6 +265,7 @@ Malaysian registration number, such as (519537-X), on both sides.
 |---|---|
 | `decide.py`, `values.py`, `policy.json` | the decision rules, how values are compared, the thresholds |
 | `check_bill.py`, `demo.py`, `demo/` | one bill on the command line, the demo page |
+| `Dockerfile`, `compose.yaml`, `Caddyfile` | the demo page on a server |
 | `read_bills.py`, `turn.py`, `recheck.py`, `prompts/` | everything that is sent to Patram |
 | `evaluate.py`, `make_charts.py`, `results/` | scoring, charts, results |
 | `run_all.sh`, `serve_l4.sh`, `runs/` | the full run, the server settings for a 24 GB GPU, Patram's saved replies |
