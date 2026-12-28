@@ -1,0 +1,5056 @@
+[
+ {
+  "file": "X00016469670.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "OJC MARKETING SDN BHD",
+   "date": "15/01/2019",
+   "total": "193.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X00016469671.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "OJC MARKETING SDN BHD",
+   "date": "02/01/2019",
+   "total": "170.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005200931.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PERNIAGAAN ZHENG HUI",
+   "date": "09/02/2018",
+   "total": "436.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005230605.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PETRON BKT LANJAN SB",
+   "date": "01/02/2018",
+   "total": "4.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005230616.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GERBANG ALAF RESTAURANTS SDN BHD",
+   "date": "18/01/2018",
+   "total": "38.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005230621.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SIN LIANHAP SDN BHD",
+   "date": "05/02/2018",
+   "total": "7.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005230648.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "CROSS CHANNEL NETWORK SDN. BHD.",
+   "date": "29/01/2018",
+   "total": "6.35"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005230657.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "CROSS CHANNEL NETWORK SDN. BHD.",
+   "date": "31/12/2017",
+   "total": "7.95"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005230659.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SWC ENTERPRISE SDN BHD",
+   "date": "08/01/2018",
+   "total": "8.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005268275.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "LIGHTROOM GALLERY SDN BHD",
+   "date": "20/11/2017",
+   "total": "278.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005268408.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "20-11-17",
+   "total": "169.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005288570.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SECURE PARKING CORPORATION S/B",
+   "date": "23.03.18",
+   "total": "1.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005301666.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "LIGHTROOM GALLERY SDN BHD",
+   "date": "20/11/2017",
+   "total": "278.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005337867.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "OLD TOWN KOPITAM SND BHD",
+   "date": "22 MAR 18",
+   "total": "30.25"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005337877.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UROKO JAPANESE CUISINE SDN BHD",
+   "date": "20/03/2018",
+   "total": "53.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005361906.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "TED HENG STATIONERY & BOOKS",
+   "date": "27/01/2018",
+   "total": "27.35"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005361908.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "TEO HENG STATIONERY & BOOKS",
+   "date": "15/03/2018",
+   "total": "127.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005361912.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "TEO HENG STATIONERY & BOOKS",
+   "date": "29/01/2018",
+   "total": "1.05"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005361923.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SWC ENTERPRISE SDN BHD",
+   "date": "02/01/2018",
+   "total": "4.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005365187.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "F&P PHARMACY",
+   "date": "02/03/2018",
+   "total": "31.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005433518.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "07 MAR 2018",
+   "total": "$8.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005433543.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "13 MAR 2018",
+   "total": "$8.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005433548.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PASAR MINI JIN SENG",
+   "date": "03/03/18",
+   "total": "33.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005433556.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "YHM AEON TEBRAU CITY",
+   "date": "11/03/2018",
+   "total": "49.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005442322.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GRAND COMPANIONS SDN BHD",
+   "date": "03 MAR 19",
+   "total": "269.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005442334.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "26 MAR 2018",
+   "total": "$8.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005442343.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "YONG TAT HARDWARE TRADING",
+   "date": "13/03/2018",
+   "total": "72.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005442366.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "TRIPLE SIX POINT ENTERPRISE 666",
+   "date": "22-03-2018",
+   "total": "22.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005442375.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "25 MAR 2018",
+   "total": "$8.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005442382.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "20 MAR 2018",
+   "total": "$6.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005442388.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "CONTENTO",
+   "date": "20/03/18",
+   "total": "21.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005444040.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BENS INDEPENDENT GROCER SDN. BHD",
+   "date": "09/03/18",
+   "total": "133.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005444041.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BENS INDEPENDENT GROCER SDN. BHD",
+   "date": "08/03/18",
+   "total": "81.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005444044.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "10-03-18",
+   "total": "5.35"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005444046.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "STAR GROCER SDN BHD",
+   "date": "25/03/18",
+   "total": "66.15"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005447841.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "09/03/2018",
+   "total": "10.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005447842.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "14/03/2018",
+   "total": "0.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005447844.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTAURANT JIAWEI JIAWEI HOUSE",
+   "date": "23/2/2018",
+   "total": "110.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005447851.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "30/01/2018",
+   "total": "1.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005447859.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "14/02/2018",
+   "total": "1.45"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005568855.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "23/12/17",
+   "total": "140.65"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005568866.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "20/08/17",
+   "total": "5.05"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005568885.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "EVERGREEN LIGHT SDN BHD",
+   "date": "10/07/2017",
+   "total": "56.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005568887.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "HON HWA HARDWARE TRADING",
+   "date": "26/04/2017",
+   "total": "7.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005568889.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "HON HWA HARDWARE TRADING",
+   "date": "11/02/2017",
+   "total": "19.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005568890.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "HON HWA HARDWARE TRADING",
+   "date": "05/01/2017",
+   "total": "5.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005568892.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "EVERGREEN LIGHT SDN BHD",
+   "date": "18/09/2017",
+   "total": "26.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005568894.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "VIVOPAC MARKETING SDN BHD",
+   "date": "17/01/2017",
+   "total": "46.65"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005568895.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "VIVOPAC MARKETING SDN BHD",
+   "date": "13/09/2017",
+   "total": "52.45"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005577191.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "FY EAGLE ENTERPRISE",
+   "date": "07/12/2017",
+   "total": "10.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005582745.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MODERN DEPOT SDN BHD",
+   "date": "04/12/2016",
+   "total": "150.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005587261.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "CHOP YEW LIAN",
+   "date": "23/03/17",
+   "total": "30.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005605287.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AEON CO. (M) BHD",
+   "date": "14/03/2018",
+   "total": "12.25"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005605295.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "ECONSAVE CASH & CARRY (FC) S/B",
+   "date": "22/03/18",
+   "total": "5.15"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005605332.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "14/03/18",
+   "total": "7.95"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005621482.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PREMIO STATIONERY SDN BHD",
+   "date": "20/03/2018",
+   "total": "13.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005663274.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "LIM SENG THO HARDWARE TRADING",
+   "date": "08/02/2018",
+   "total": "10.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005663300.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "LIM SENG THO HARDWARE TRADING",
+   "date": "02/02/2018",
+   "total": "7.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005663307.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "LA STATIONERY SDN BHD",
+   "date": "09/02/2018",
+   "total": "56.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005663309.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KOH SENG HARDWARE",
+   "date": "01/02/2018",
+   "total": "5.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005663310.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "LIM SENG THO HARDWARE TRADING",
+   "date": "09/02/2018",
+   "total": "8.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005663323.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KOH SENG HARDWARE",
+   "date": "04/12/2017",
+   "total": "848.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005675099.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SUPER TERMINAL SDN BHD",
+   "date": "20/01/2018",
+   "total": "132.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005675103.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "04/01/2018",
+   "total": "100.17"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005675104.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "25/01/2018",
+   "total": "190.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005675914.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BEYOND BROTHERS HARDWARE",
+   "date": "10/11/2017",
+   "total": "67.85"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005676534.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "03/01/2018",
+   "total": "72.08"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005676535.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "30/12/2017",
+   "total": "89.04"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005676537.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "03/01/2018",
+   "total": "94.34"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005676542.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "29/12/2017",
+   "total": "10.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005676548.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "15/01/2018",
+   "total": "11.13"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005677327.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "01/02/2018",
+   "total": "36.04"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005677333.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "31/01/2018",
+   "total": "101.76"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005677336.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "27/01/2018",
+   "total": "22.26"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005677337.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT PERNIAGAAN GIN KEE",
+   "date": "02/02/2018",
+   "total": "94.13"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X510056849111.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "WESTERN EASTERN STATIONERY SDN. BHD",
+   "date": "26-02-2018",
+   "total": "RM7.42"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005684949.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "WESTERN EASTERN STATIONERY SDN. BHD",
+   "date": "26-02-2018",
+   "total": "7.42"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005705727.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI BUKU NEW ACHEIVERS",
+   "date": "28/12/2017",
+   "total": "38.15"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005705729.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "ASO ELECTRICAL TRADING SDN BHD",
+   "date": "13/10/2017",
+   "total": "94.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005705759.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MYDIN MART SRI MUDA",
+   "date": "1/08/2017",
+   "total": "109.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005705784.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI BUKU NEW ACHEIVERS",
+   "date": "15/09/2017",
+   "total": "48.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005710963.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "TS TOOLS HARDWARE & MACHINERY SDN BHD",
+   "date": "21/03/2018",
+   "total": "7.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005711402.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "17-03-2018",
+   "total": "9.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005711443.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "23-03-2018",
+   "total": "6.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005711444.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "21-03-2018",
+   "total": "4.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005711446.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "10-03-2018",
+   "total": "7.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005711449.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "07-03-2018",
+   "total": "4.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005715006.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GM RACK ENTERPRISE",
+   "date": "20/03/2018",
+   "total": "160.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005715007.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KAISON FURNISHING SDN BHD",
+   "date": "25-03-18",
+   "total": "18.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005715455.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "26-03-18",
+   "total": "RM 10.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005719823.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AA PHARMACY",
+   "date": "29/01/2018",
+   "total": "46.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005719855.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "CPI ROCKU SDN. BHD.",
+   "date": "19/02/2018",
+   "total": "181.55"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005719857.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "ALI BABA INTERNATIONAL SDN BHD",
+   "date": "19-02-2018",
+   "total": "23.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005719863.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SEN LEE HEONG RESTAURANT",
+   "date": "12-01-2018",
+   "total": "77.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005719888.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "POTTERS GARDEN SDN BHD",
+   "date": "04/01/2018",
+   "total": "39.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005719889.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "HENG KEE DELIGHTS BAK KUT TEH.",
+   "date": "04/01/2018",
+   "total": "42.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005719895.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GREEN LANE PHARMACY SDN BHD",
+   "date": "1/8/2018",
+   "total": "34.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005719898.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D. I. Y. (KUCHAI) SDN BHD",
+   "date": "19-03-18",
+   "total": "11.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005719903.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GERBANG ALAF RESTAURANTS SDN BHD",
+   "date": "11/03/2018",
+   "total": "8.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005719905.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SAINT HEART PASTRY",
+   "date": "25/03/2018",
+   "total": "8.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005724552.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI PAPAN YEW CHUAN",
+   "date": "21/03/2018",
+   "total": "68.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005724609.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BAKALIMA SDN BHD",
+   "date": "14/03/18",
+   "total": "100.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005724611.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI PAPAN YEW CHUAN",
+   "date": "21/03/2018",
+   "total": "144.16"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005724622.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI PAPAN YEW CHUAN",
+   "date": "07/03/2018",
+   "total": "91.16"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005724623.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDA PAPAN YEW CHJAN",
+   "date": "08/03/2018",
+   "total": "312.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005724624.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI PAPAN YEW CHUAN",
+   "date": "16/03/2018",
+   "total": "135.68"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005724625.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI PAPAN YEW CHUAN",
+   "date": "12/03/2018",
+   "total": "283.55"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005724626.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI PAPAN YEW CHUAN",
+   "date": "02/04/2018",
+   "total": "270.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005724628.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI PAPAN YEW CHUAN",
+   "date": "10/03/2018",
+   "total": "84.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005741929.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MY MYDIN SDN BHD",
+   "date": "15/01/2018",
+   "total": "5.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005742110.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "YONG CEN ENTERPRISE",
+   "date": "06/01/2018",
+   "total": "65.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005745213.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MUN HENG ELECTRICAL & HARDWARE SUPPLY",
+   "date": "01/02/2018",
+   "total": "7.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005745244.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "URBAN IDEA SDN BHD",
+   "date": "14/02/2018",
+   "total": "RM11.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005745298.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "31-03-18",
+   "total": "4.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005746203.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SUPER SEVEN CASH & CARRY SDN BHD",
+   "date": "01-03-2018",
+   "total": "RM408.45"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005746204.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BEMED (SP) SDN BHD.",
+   "date": "27/MAR/2018",
+   "total": "308.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005746206.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PANA JAYA ENTERPRISE",
+   "date": "21-03-2018",
+   "total": "105.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005746207.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SUPER SEVEN CASH & CARRY SDN BHD",
+   "date": "21-03-2018",
+   "total": "RM18.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005746210.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SEGI CASH & CARRY SDN. BHD.",
+   "date": "12 MAR 2018",
+   "total": "145.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005749904.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SWC ENTERPRISE SDN BHD",
+   "date": "06/03/2018",
+   "total": "4.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005757220.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AEON CO. (M) BHD",
+   "date": "05/03/2018",
+   "total": "81.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005757233.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+   "date": "09/03/18",
+   "total": "9.95"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005757282.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "TSH POWER HARDWARE TRADING",
+   "date": "12/09/2017",
+   "total": "24.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005757292.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "18-03-18",
+   "total": "6.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005757308.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "21-03-18",
+   "total": "21.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005757342.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "23-03-18",
+   "total": "6.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005763958.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SUPER SEVEN CASH & CARRY SDN BHD",
+   "date": "27-01-2018",
+   "total": "RM59.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005763964.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "YONG CEN ENTERPRISE",
+   "date": "06/01/2018",
+   "total": "65.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005763999.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SEGI CASH & CARRY SDN. BHD.",
+   "date": "06 JAN 2018",
+   "total": "674.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005764031.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SUPER SEVEN CASH & CARRY SDN BHD",
+   "date": "01-02-2018",
+   "total": "RM42.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005764154.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PANA JAYA ENTERPRISE",
+   "date": "25-01-2018",
+   "total": "205.5"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005764161.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "28-01-18",
+   "total": "98.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005806692.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GREAT ZONE HOUSEHOLD CENTRE SDN BHD",
+   "date": "18/02/2018",
+   "total": "367.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005806695.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SAYANG YOU STATION SDN BHD",
+   "date": "28-FEB-2018",
+   "total": "4.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005806696.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "IMAGE PRINTEC (M) SDN BHD",
+   "date": "23/02/2018",
+   "total": "7.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005806718.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "HUGO TRADING SDN BHD",
+   "date": "13/01/2018",
+   "total": "40.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005806719.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SATU KAMPUNG ENTERPRISE SDN BHD",
+   "date": "13/01/2018",
+   "total": "63.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51005806720.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SATU KAMPUNG ENTERPRISE SDN BHD",
+   "date": "13/01/2018",
+   "total": "20.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006008081.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PRINT EXPERT SDN BHD",
+   "date": "19/03/2018",
+   "total": "226.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006008082.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PRINT EXPERT SDN BHD",
+   "date": "25/03/2018",
+   "total": "204.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006008083.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PRINT EXPERT SDN BHD",
+   "date": "25/03/2018",
+   "total": "119.55"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006008090.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "05/03/18",
+   "total": "30.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006008092.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "06/03/18",
+   "total": "30.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006008093.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "06/03/18",
+   "total": "12.15"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006008105.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AEON CO. (M) BHD",
+   "date": "21/03/2018",
+   "total": "65.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006008166.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "FLORISM DE ART",
+   "date": "14/01/2018",
+   "total": "750.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006008206.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "DEWINA HOST SDN BHD",
+   "date": "2018/03/27",
+   "total": "RM63.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006248253.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "DREAM ARTS",
+   "date": "29/03/2018",
+   "total": "15.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006311714.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+   "date": "01/01/18",
+   "total": "22.45"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006327953.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MEI LET RESTAURANT",
+   "date": "03/02/2017",
+   "total": "68.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006327960.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KING'S CONFECTIONERY S/B",
+   "date": "07/02/17",
+   "total": "9.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006328345.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KING'S CONFECTIONERY S/B",
+   "date": "23/02/17",
+   "total": "7.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006328937.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "OLIVE9 PHARMACY SDN BHD",
+   "date": "31/03/2017",
+   "total": "12.15"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006328967.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "TANJONGMAS BOOKCENTRE (PJ) SDN BHD",
+   "date": "17/03/2017",
+   "total": "62.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006329183.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SEMBOYAN TEGAS SDN BHD",
+   "date": "06-03-2018",
+   "total": "27.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006329388.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BEMED (SP) SDN. BHD.",
+   "date": "02/JAN/2017",
+   "total": "165.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006332641.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "YONG CEN ENTERPRISE",
+   "date": "11/02/2017",
+   "total": "19.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006334139.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "FIVE STAR CASH & CARRY",
+   "date": "05/01/17",
+   "total": "90.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006334742.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "THE CUT STEAKHOUSE &BURGERS",
+   "date": "01-01-2017",
+   "total": "167.55"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006334766.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MEI LET RESTAURANT",
+   "date": "12/01/2017",
+   "total": "59.35"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006334770.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "S&Y STATIONERY",
+   "date": "09-JAN-2017",
+   "total": "1.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006334819.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BEMED (SP) SDN. BHD.",
+   "date": "20/JAN/2017",
+   "total": "203.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006334927.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BIRU PETROLEUM",
+   "date": "11/11/16",
+   "total": "6.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006335818.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SEGI CASH & CARRY SDN.BHD",
+   "date": "06 FEB 2017",
+   "total": "27.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006349081.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "C W KHOO HARDWARE SDN BHD",
+   "date": "26/04/2018",
+   "total": "84.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006349083.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "CHA FOR TEA",
+   "date": "19/04/2018",
+   "total": "RM46.25"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006349085.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PLATINUM RACKING SDN BHD",
+   "date": "22/04/2018",
+   "total": "23.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006350737.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "C W KHOO HARDWARE SDN BHD",
+   "date": "31/03/2018",
+   "total": "14.65"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006387660.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "TANJONGMAS BOOKCENTRE (PJ) SDN BHD",
+   "date": "02/04/2017",
+   "total": "4.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006387737.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BEMED (SP) SDN. BHD.",
+   "date": "01/APR/2017",
+   "total": "165.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006387931.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AMANO MALAYSIA SDN BHD",
+   "date": "30/04/2017",
+   "total": "RM3.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006387950.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AMANO MALAYSIA SDN BHD",
+   "date": "30/04/2017",
+   "total": "RM1.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006387973.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GERBANG ALAF RESTAURANTS SDN BHD",
+   "date": "30/04/2017",
+   "total": "47.15"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006388068.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SEGI CASH & CARRY SDN. BHD.",
+   "date": "11/05/17",
+   "total": "83.55"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006388081.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KING'S CONFECTIONERY S/B",
+   "date": "21/05/17",
+   "total": "27.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006388089.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "YONG CEN ENTERPRISE",
+   "date": "21/05/2017",
+   "total": "108.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006389894.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KING'S CONFECTIONERY S/B",
+   "date": "10/10/17",
+   "total": "70.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006389898.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHE",
+   "date": "29-09-2017",
+   "total": "164.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006392167.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "ANEKA INTERTRADE MARKETING SDN BHD",
+   "date": "19/06/17",
+   "total": "23.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006401845.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BUY SELL TRADE SDN. BHD.",
+   "date": "04/02/2017",
+   "total": "26.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006401853.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "07-02-17",
+   "total": "37.45"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006401940.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "ARTRANGE STATIONERS & PRINT SDN BHD",
+   "date": "10/04/2017",
+   "total": "15.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006401977.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "B & BEST RESTAURANT",
+   "date": "19/04/2017",
+   "total": "14.85"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414425.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "05 APR 2018",
+   "total": "$6.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414427.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "04 APR 2018",
+   "total": "$7.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414433.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "06 APR 2018",
+   "total": "$7.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414512.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BHPETROL PERMAS JAYA 2",
+   "date": "03-04-2018",
+   "total": "50.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414532.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "FREEDOM OPTIMUM SDN BHD",
+   "date": "6/4/2018",
+   "total": "98.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414592.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "13 APR 2018",
+   "total": "7.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414593.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "14 APR 2018",
+   "total": "$8.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414600.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AEON CO. (M) SDN BHD",
+   "date": "14/04/2018",
+   "total": "50.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414632.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "17 APR 2018",
+   "total": "10.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414702.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "TRIPLE SIX POINT ENTERPRISE 666",
+   "date": "23-04-2018",
+   "total": "157.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414708.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN HWA MUI SUTERA SDN BHD",
+   "date": "29/04/2018",
+   "total": "91.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414715.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SECRET RECIPE RESTAURANT",
+   "date": "4/22/2018",
+   "total": "RM41.81"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414717.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AEON CO. (M) BHD",
+   "date": "12/04/2018",
+   "total": "24.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006414728.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "FOODELICO SDN. BHD.",
+   "date": "29-APR-2018",
+   "total": "13.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006438346.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "HIGH FIVE ENTERPRISE",
+   "date": "05/04/18",
+   "total": "95.48"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006466070.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "WESTERN EASTERN STATIONERY SDN. BHD",
+   "date": "26-04-2018",
+   "total": "RM42.88"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006502534.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MAXINCOME RESOURCES SDN BHD",
+   "date": "10/04/2018",
+   "total": "5.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006502535.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MAXINCOME RESOURCES SDN BHD",
+   "date": "16/04/2018",
+   "total": "2.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006502540.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GERBANG ALAF RESTAURANTS SDN BHD",
+   "date": "27/04/2018",
+   "total": "109.05"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006554841.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "NSK TRADE CITY-SELAYANG",
+   "date": "27-10-2017",
+   "total": "RM9.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006555819.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "23/07/2017",
+   "total": "26.58"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006555833.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "31/08/2017",
+   "total": "1.52"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006555835.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "29/08/2017",
+   "total": "37.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556603.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "27/08/2017",
+   "total": "35.03"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556610.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PINGHWAI TRADING SDN BHD",
+   "date": "22/08/2017",
+   "total": "393.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556648.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "20/08/2017",
+   "total": "55.14"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556654.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "18/08/2017",
+   "total": "-6.42"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556657.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "16/08/2017",
+   "total": "59.31"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556658.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "15/08/2017",
+   "total": "32.13"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556723.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "03/08/2017",
+   "total": "-5.09"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556728.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "07/08/2017",
+   "total": "60.26"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556734.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "04/08/2017",
+   "total": "32.46"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556740.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "01/08/2017",
+   "total": "23.35"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556806.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "23/09/2017",
+   "total": "14.47"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556808.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "22/09/2017",
+   "total": "79.26"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556809.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "21/09/2017",
+   "total": "43.36"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556810.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "20/09/2017",
+   "total": "23.02"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556812.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "14/09/2017",
+   "total": "25.84"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556821.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "02/09/2017",
+   "total": "48.57"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556826.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "27/09/2017",
+   "total": "28.98"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556827.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "26/09/2017",
+   "total": "53.96"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556829.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "24/09/2017",
+   "total": "38.55"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556851.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "12/09/2017",
+   "total": "84.78"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006556865.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "06/09/2017",
+   "total": "62.82"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006557115.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "02/10/2017",
+   "total": "35.58"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006557169.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "01/09/2017",
+   "total": "5.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006557173.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "28/10/2017",
+   "total": "32.26"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006557187.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "16/10/2017",
+   "total": "42.25"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006557194.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "13/10/2017",
+   "total": "39.77"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006557196.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "11/10/2017",
+   "total": "27.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006557208.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "07/10/2017",
+   "total": "32.12"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006557209.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "06/10/2017",
+   "total": "33.84"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006557507.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GARDENIA BAKERIES (KL) SDN BHD",
+   "date": "27/10/2017",
+   "total": "35.88"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619328.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "YIN MA (M) SDN.BHD.",
+   "date": "31 JAN 2016",
+   "total": "5.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619338.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "31-01-16",
+   "total": "262.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619345.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "THE STORE (MALAYSIA) SDN. BHD.",
+   "date": "06-02-2016",
+   "total": "9.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619346.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "18-04-16",
+   "total": "RM 96.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619503.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+   "date": "21/12/16",
+   "total": "8.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619506.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+   "date": "24/12/16",
+   "total": "25.55"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619507.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GOLDEN ARCHES RESTAURANTS SDN BHD",
+   "date": "03/12/2016",
+   "total": "14.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619509.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GUDANG HASIL RESTAURANT SDN BHD",
+   "date": "02-12-2016",
+   "total": "RM15.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619564.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "06-12-16",
+   "total": "85.45"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619567.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+   "date": "02/02/16",
+   "total": "676.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619569.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (KUCHAI) SDN BHD",
+   "date": "01-02-16",
+   "total": "RM 26.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619570.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "21-02-16",
+   "total": "RM 30.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619700.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (KUCHAI) SDN BHD",
+   "date": "10-01-16",
+   "total": "RM 8.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619703.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (KUCHAI) SDN BHD",
+   "date": "11-01-16",
+   "total": "RM 7.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619704.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "11-01-16",
+   "total": "RM 32.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619757.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "13-01-16",
+   "total": "71.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619760.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+   "date": "02/01/16",
+   "total": "29.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619764.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (KUCHAI) SDN BHD",
+   "date": "05-01-16",
+   "total": "RM 34.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619766.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "10-01-16",
+   "total": "RM 59.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619779.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "YAM FRESH",
+   "date": "2016-07-31",
+   "total": "RM7.95"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619782.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "19-08-16",
+   "total": "4.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619784.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SECURITY & OA TRADING",
+   "date": "7/6/2016",
+   "total": "399.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619790.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "YIN MA (M) SDN.BHD.",
+   "date": "19 JUL 2016",
+   "total": "14.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619842.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "YIN MA (M) SDN.BHD.",
+   "date": "03 JUN 2016",
+   "total": "32.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619863.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "08-06-16",
+   "total": "2.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006619869.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MONSIEUR ( M ) SDN. BHD.",
+   "date": "12/06/2016",
+   "total": "23.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006620175.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "06-05-16",
+   "total": "RM 26.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006620182.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PACIFIC ASIAN FOOD DELIGHTS S/B",
+   "date": "08/05/2016",
+   "total": "78.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006620192.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MONSIEUR ( M ) SDN. BHD.",
+   "date": "01/05/2016",
+   "total": "8.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006620437.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "20-09-16",
+   "total": "14.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006647933.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN HOETIM",
+   "date": "28/05/2018",
+   "total": "RM83.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006647984.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KECHARA VEGETARIAN RESTAURANT S/B",
+   "date": "15/05/18",
+   "total": "64.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006714066.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "ANN GIAP TRADING SDN BHD",
+   "date": "30-09-2017",
+   "total": "47.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006733495.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "19-10-16",
+   "total": "14.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006828199.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PU TIEN (M) SDN BHD",
+   "date": "12/10/2017",
+   "total": "RM36.96"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006828200.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "YHM MID VALLEY",
+   "date": "15/12/2017",
+   "total": "21.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006828201.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "THE COFFEE BEAN & TEA LEAF (M) SDN. BHD.",
+   "date": "15/12/2017",
+   "total": "39.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006856982.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+   "date": "16/08/17",
+   "total": "108.21"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006857126.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SKL DAMANSARA ENTERPRISE",
+   "date": "28/07/17",
+   "total": "28.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006857132.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AEON CO. (M) BHD",
+   "date": "09/07/2017",
+   "total": "23.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006857137.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "99 SPEED MART S/B",
+   "date": "14-08-17",
+   "total": "3.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006857540.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BECON ENTERPRISE SDN BHD",
+   "date": "13-11-2017",
+   "total": "270.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006912959.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "ROYALTEA",
+   "date": "09/05/2018",
+   "total": "10.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006912976.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "THE TOAST F&B SDN BHD",
+   "date": "19/05/2018",
+   "total": "71.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006912998.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BHPETROL PERMAS JAYA 2",
+   "date": "08-05-2018",
+   "total": "RM 50.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006913018.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AEON CO. (M) BHD",
+   "date": "11/05/2018",
+   "total": "458.55"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006913032.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "10 MAY 2018",
+   "total": "$12.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006913060.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "21 MAY 2018",
+   "total": "$8.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006913061.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "23 MAY 2018",
+   "total": "$9.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51006913067.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "28 MAY 2018",
+   "total": "7.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007103597.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GOLDEN KEY MAKER",
+   "date": "11-APR-2018",
+   "total": "10.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007103610.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "14-04-18",
+   "total": "RM 5.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007103649.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "21-04-18",
+   "total": "RM 48.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007103668.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "22-04-18",
+   "total": "RM 27.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007103687.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MR. D.I.Y. (M) SDN BHD",
+   "date": "27-04-18",
+   "total": "1.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007225406.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIPHARM PHARMACY",
+   "date": "05/APR/2018",
+   "total": "24.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007231274.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "06 MAY 2018",
+   "total": "$7.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007231275.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "12 MAY 2018",
+   "total": "$6.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007231276.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "02 MAY 2018",
+   "total": "$8.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007231331.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "11 MAY 2018",
+   "total": "$7.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007231341.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "03 MAY 2018",
+   "total": "$8.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007231343.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "04 MAY 2018",
+   "total": "$6.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007231346.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "DE JELITA STESEN MINYAK",
+   "date": "02/05/18",
+   "total": "60.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007231364.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GERBANG ALAF RESTAURANTS SDN BHD",
+   "date": "26/05/2018",
+   "total": "32.25"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007231372.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GLOBAL FOOD EMPIRE SDN BHD",
+   "date": "2018-05-01",
+   "total": "38.35"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339105.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "05/04/2017",
+   "total": "3.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339109.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "27/03/2017",
+   "total": "8.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339116.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "28/10/2017",
+   "total": "21.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339119.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "17/11/2017",
+   "total": "2.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339121.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "12/09/2017",
+   "total": "8.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339122.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "14/10/2017",
+   "total": "8.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339125.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "24/09/2017",
+   "total": "8.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339127.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "24/10/2017",
+   "total": "3.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339134.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "06/10/2017",
+   "total": "8.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339159.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "16/12/2017",
+   "total": "8.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339160.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "21/12/2017",
+   "total": "3.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339161.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "29/11/2017",
+   "total": "2.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339163.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SANYU STATIONERY SHOP",
+   "date": "23/11/2017",
+   "total": "10.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007339638.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD",
+   "date": "22/09/2017",
+   "total": "28.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007391390.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SUPER NINETY NINE SDN.BHD.",
+   "date": "31/05/2018",
+   "total": "3.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007433809.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SYARIKAT KAM LAI SEONG SDN BHD",
+   "date": "08-03-2018",
+   "total": "190.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007579714.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PELITA SAMUDRA PERTAMA (M) SDN BHD.",
+   "date": "03/06/2018",
+   "total": "61.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007579719.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "SOUP & PORRIDGE",
+   "date": "05-06-2018",
+   "total": "20.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007579725.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "THONG RECIPE",
+   "date": "27/06/18",
+   "total": "58.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846266.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "01 JUN 2018",
+   "total": "RM8.75"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846268.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "02 JUN 2018",
+   "total": "RM10.35"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846282.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MOONLIGHT CAKE HOUSE SDN BHD",
+   "date": "02/06/2018",
+   "total": "RM16.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846283.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AEON CO. (M) BHD",
+   "date": "03/06/2018",
+   "total": "147.45"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846288.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "06 JUN 2018",
+   "total": "RM7.25"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846289.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MOONLIGHT CAKE HOUSE SDN BHD",
+   "date": "07/06/2018",
+   "total": "RM15.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846290.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "07 JUN 2018",
+   "total": "RM8.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846303.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "08 JUN 2018",
+   "total": "RM6.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846304.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "05 JUN 2018",
+   "total": "RM7.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846310.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "MOONLIGHT CAKE HOUSE SDN BHD",
+   "date": "11/06/2018",
+   "total": "RM28.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846321.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "CHEF HENRY RIBS HOUSE",
+   "date": "05/06/2018",
+   "total": "103.85"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846355.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AEON CO. (M) BHD",
+   "date": "17/06/2018",
+   "total": "8.95"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846358.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "EXQUISITE GARDEN SDN BHD",
+   "date": "03 JUN 18",
+   "total": "28.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846360.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "IKANO HANDEL SDN BHD",
+   "date": "09/06/18",
+   "total": "46.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846361.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "118 MJ MOOKATA HOUSE",
+   "date": "11-06-2018",
+   "total": "102.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846371.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "13 JUN 2018",
+   "total": "RM8.85"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846372.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "14 JUN 2018",
+   "total": "RM10.15"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846379.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "AEON CO. (M) BHD",
+   "date": "03/06/2018",
+   "total": "79.45"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846387.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BOOK TALK (MUTIARA RINI) SDN BHD",
+   "date": "21/6/2018",
+   "total": "9.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846392.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "19 JUN 2018",
+   "total": "RM8.45"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846396.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GERBANG ALAF RESTAURANTS SDN BHD",
+   "date": "24/06/2018",
+   "total": "7.35"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846397.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "UNIHAKKA INTERANTIONAL SDN BHD",
+   "date": "21 JUN 2018",
+   "total": "RM7.70"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846400.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "KOREAN DINE SDN BHD",
+   "date": "19/06/2018",
+   "total": "152.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51007846403.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "ROYALTEA",
+   "date": "02/06/2018",
+   "total": "13.10"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008030561.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "09-04-2018",
+   "total": "17.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008030563.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "02-04-2018",
+   "total": "6.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008042779.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "05-05-2018",
+   "total": "7.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008042780.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "10-05-2018",
+   "total": "7.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008042781.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "11-05-2018",
+   "total": "1.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008042786.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "GERBANG ALAF RESTAURANTS SDN BHD",
+   "date": "30/05/2018",
+   "total": "19.00"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008042787.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "VEG FISH FARM THAI RESTAURANT S/B",
+   "date": "01/05/2018",
+   "total": "412.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008099047.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "21-06-2018",
+   "total": "4.60"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008099086.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "29-06-2018",
+   "total": "7.20"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008099088.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "27-06-2018",
+   "total": "2.30"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008099090.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "RESTORAN WAN SHENG",
+   "date": "01-06-2018",
+   "total": "4.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51008099100.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PAPPARICH BMC",
+   "date": "29 JUN 18",
+   "total": "46.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51009008091.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "05/03/18",
+   "total": "9.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51009008095.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "BOON SENG PAPER SDN BHD",
+   "date": "19/03/2018",
+   "total": "31.80"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51009447842.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "14/03/2018",
+   "total": "0.90"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51009453729.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "LIAN HING STATIONERY SDN BHD",
+   "date": "27/03/2018",
+   "total": "79.50"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "X51009568881.jpg",
+  "case": "sroie",
+  "values": {
+   "company": "HON HWA HARDWARE TRADING",
+   "date": "21/09/2017",
+   "total": "10.40"
+  },
+  "expected": {
+   "company": "read",
+   "date": "read",
+   "total": "read"
+  }
+ }
+]

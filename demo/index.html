@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pakka: bills you can trust</title>
+<style>
+:root {
+  color-scheme: light;
+  --plane: #f3f4f2; --surface: #ffffff; --ink: #191919; --ink-2: #5c605c; --line: #dfe2de; --line-2: #b9beb8;
+  --accent: #1b64be; --good: #0aac23; --warn: #fbb315; --bad: #dc3c3d; --none: #8b908a;
+  --good-wash: #eef9ef; --warn-wash: #fff7e3; --none-wash: #f1f2f0; --bad-wash: #fdeeee;
+  --bar-ours: #257de0; --bar-alone: #a9aea8;
+  --num: ui-monospace, "SF Mono", "Cascadia Mono", "Segoe UI Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --plane: #101210; --surface: #191b19; --ink: #efefef; --ink-2: #a5aaa4; --line: #2f332f; --line-2: #4c524c;
+    --accent: #84b9f3; --good-wash: #15251a; --warn-wash: #2b2412; --none-wash: #232623; --bad-wash: #311a1a;
+    --bar-ours: #338ced; --bar-alone: #6d736c;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--plane); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main, header { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; padding-top: 24px; }
+h1 { font-size: 26px; margin: 0; letter-spacing: -.01em; }
+header p { margin: 0; color: var(--ink-2); flex: 1 1 380px; }
+h2 { font-size: 20px; margin: 0; text-wrap: balance; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.server { font-size: 14px; color: var(--ink-2); display: inline-flex; align-items: center; gap: 8px; }
+.server::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--none); }
+.server.on::before { background: var(--good); }
+
+.pick { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 16px; margin-top: 20px; }
+.own { background: var(--surface); border: 2px dashed var(--line-2); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+.own.over { border-color: var(--accent); }
+.own strong { font-size: 15px; }
+.own label { font-size: 14px; color: var(--ink-2); display: grid; gap: 4px; }
+.own select { width: 100%; padding: 6px 8px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--surface); color: var(--ink); }
+.own .tick { display: flex; align-items: center; gap: 8px; }
+.own .hint { font-size: 13px; color: var(--ink-2); margin: 0; }
+.main { background: var(--ink); color: var(--surface); border: 0; border-radius: 7px; padding: 9px 14px; font-weight: 600; }
+.main:disabled { opacity: .45; cursor: not-allowed; }
+.samples { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; align-content: start; }
+.samples button { display: flex; align-items: center; gap: 10px; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px; font-size: 14px; line-height: 1.3; min-height: 76px; }
+.samples button:hover { border-color: var(--line-2); }
+.samples button[aria-pressed=true] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.samples img { width: 42px; height: 58px; object-fit: cover; object-position: top; border-radius: 3px; background: var(--none-wash); flex: none; }
+
+.desk { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; margin-top: 24px; align-items: start; }
+.bill { position: sticky; top: 16px; margin: 0; }
+.bill a { display: block; }
+.bill img { display: block; max-width: 100%; max-height: calc(100vh - 80px); margin: 0 auto; border-radius: 4px; box-shadow: 0 0 0 1px var(--line); }
+.bill figcaption { font-size: 13px; color: var(--ink-2); text-align: center; margin-top: 8px; }
+.story { margin: 6px 0 0; color: var(--ink-2); max-width: 62ch; }
+.counts { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 16px 0 10px; padding: 0; list-style: none; }
+.counts li { display: flex; align-items: center; gap: 8px; }
+.counts b { font-size: 20px; }
+.counts .switch { margin-left: auto; }
+
+.ledger { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.ledger > li { display: grid; grid-template-columns: 28px minmax(0, 1fr) minmax(0, 250px); gap: 2px 12px; padding: 12px 16px; border-top: 1px solid var(--line); align-items: start; }
+.ledger > li:first-child { border-top: 0; }
+.review { background: var(--warn-wash); } .abstain { background: var(--none-wash); }
+.mark { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--good); color: #fff; }
+.mark svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.mark.review { background: var(--warn); color: #0b0b0b; } .mark.abstain { background: var(--none); color: #fff; }
+.name { font-weight: 600; } .name small { font-weight: 400; color: var(--ink-2); font-size: 14px; margin-left: 6px; }
+.why { grid-column: 2; font-size: 14px; color: var(--ink-2); overflow-wrap: anywhere; }
+.value { grid-column: 3; grid-row: 1 / span 2; font-family: var(--num); font-size: 15px; text-align: right; overflow-wrap: anywhere; }
+.fix { grid-column: 3; grid-row: 1 / span 2; display: flex; gap: 6px; }
+.fix input { flex: 1; min-width: 0; font-family: var(--num); font-size: 14px; text-align: right; padding: 6px 8px; background: var(--surface); border: 1px solid var(--line-2); border-radius: 6px; }
+.fix button, .plain { background: var(--surface); border: 1px solid var(--line-2); border-radius: 6px; padding: 6px 12px; font-size: 14px; font-weight: 600; }
+.fix button:disabled, .plain:disabled { opacity: .45; cursor: not-allowed; }
+.truth { grid-column: 2 / -1; margin-top: 6px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 2px 18px; border-top: 1px dashed var(--line-2); padding-top: 6px; }
+.truth code { font-family: var(--num); font-size: 13.5px; overflow-wrap: anywhere; }
+.slip { background: var(--bad-wash); border-radius: 4px; padding: 0 6px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0 0; }
+.actions span { font-size: 14px; color: var(--ink-2); }
+.versus { margin: 14px 0 0; padding: 12px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.versus p { margin: 0; }
+.note { padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; margin: 0; }
+.note.bad { background: var(--bad-wash); }
+
+.scores { margin: 48px 0 56px; padding-top: 28px; border-top: 1px solid var(--line-2); }
+.scores > p { color: var(--ink-2); margin: 6px 0 18px; max-width: 70ch; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 14px; color: var(--ink-2); margin-bottom: 14px; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; }
+.set { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 4px 16px; align-items: center; margin-bottom: 18px; }
+.bars { border-left: 1px solid var(--line-2); display: grid; gap: 2px; }
+.bar { display: flex; align-items: center; gap: 8px; height: 22px; font-size: 14px; }
+.bar i { display: block; height: 18px; border-radius: 0 4px 4px 0; min-width: 2px; }
+.alone i, i.alone { background: var(--bar-alone); } .ours i, i.ours { background: var(--bar-ours); } .ours b { font-weight: 700; } .alone b { font-weight: 400; }
+#tip { position: fixed; z-index: 9; pointer-events: none; background: var(--ink); color: var(--surface); font-size: 13px; line-height: 1.4; padding: 6px 10px; border-radius: 6px; max-width: 280px; }
+.wide { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 14px; margin-top: 10px; } th, td { padding: 6px 18px 6px 0; text-align: right; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; } th:first-child, td:first-child { text-align: left; } th { color: var(--ink-2); font-weight: 600; }
+details summary { cursor: pointer; font-size: 14px; color: var(--ink-2); }
+[hidden] { display: none !important; }
+@media (max-width: 1080px) { .samples { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 860px) {
+  .pick, .desk { grid-template-columns: minmax(0, 1fr); } .bill { position: static; } .bill img { max-height: 60vh; }
+}
+@media (max-width: 560px) {
+  main, header { padding-left: 16px; padding-right: 16px; } .samples { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ledger > li { grid-template-columns: 28px minmax(0, 1fr); padding: 12px; } .value, .fix { grid-column: 2; grid-row: auto; text-align: left; } .fix input { text-align: left; }
+  .set { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Pakka</h1>
+  <p>Patram reads the bill. Ordinary checks decide which values you can use without looking.</p>
+  <span class="server" id="server" role="status">Looking for Patram</span>
+</header>
+<main>
+  <section class="pick" aria-label="Choose a bill">
+    <div class="own" id="own">
+      <strong>Check your own bill</strong>
+      <label>Kind of bill
+        <select id="kind"><option value="gst">Indian GST bill</option><option value="receipt">Shop receipt</option><option value="receipt_idr">Rupiah receipt</option></select>
+      </label>
+      <label class="tick"><input type="checkbox" id="turn"> The photo may be sideways</label>
+      <input type="file" id="file" accept="image/*" hidden>
+      <button class="main" id="choose" type="button">Choose a picture</button>
+      <p class="hint" id="hint">Or drop one here.</p>
+    </div>
+    <div class="samples" id="samples"></div>
+  </section>
+
+  <section class="desk" id="desk" hidden>
+    <figure class="bill"><a id="full" target="_blank" rel="noopener"><img id="picture" alt=""></a><figcaption>Click the bill to see it full size</figcaption></figure>
+    <div>
+      <h2 id="title"></h2>
+      <p class="story" id="story"></p>
+      <div id="outcome" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="scores" id="scores" hidden>
+    <h2>Wrong values among those accepted, on pages kept aside for the final test</h2>
+    <p>The rules and thresholds were fixed on other pages first. The checks also send some correct values to a person: the table shows how many values were accepted.</p>
+    <div class="legend"><span><i class="alone"></i>Patram alone</span><span><i class="ours"></i>With the checks</span></div>
+    <div id="chart"></div>
+    <details><summary>Show the numbers</summary><div class="wide"><table id="numbers"></table></div></details>
+  </section>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<script>
+const $ = id => document.getElementById(id);
+const ICON = { accept: "M3 8.5l3.2 3.2L13 4.8", review: "M5.6 5.8a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2.9-1.2 1.8M8 12.6v.1", abstain: "M4 8h8" };
+const WORD = { accept: "ready to use", review: "to check", abstain: "not given" };
+let samples = [], online = false, now = null, picture = null, turn = 0;
+
+// Everything read from a bill is put on the page as text, never as HTML.
+function el(tag, props = {}, ...kids) {
+  const e = Object.assign(document.createElement(tag), props);
+  e.append(...kids.filter(k => k !== null && k !== undefined));
+  return e;
+}
+function mark(decision) {
+  const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");
+  svg.setAttribute("viewBox", "0 0 16 16"); svg.setAttribute("aria-hidden", "true"); p.setAttribute("d", ICON[decision]); svg.append(p);
+  return el("span", { className: "mark " + decision }, svg);
+}
+const sentence = s => s ? s[0].toUpperCase() + s.slice(1) + (/[.)]$/.test(s) ? "" : ".") : "";
+const plural = (n, one, many) => n + " " + (n === 1 ? one : many);
+
+function setServer(name) {
+  online = Boolean(name);
+  $("server").className = "server" + (online ? " on" : "");
+  $("server").textContent = online ? "Patram is running" : "Patram is not running: sample bills only";
+  $("choose").disabled = !online;
+  $("hint").textContent = online ? "Or drop one here. It is sent only to the Patram server you started." : "This needs a running Patram server. The README shows how to start one.";
+}
+
+function show(title, story, src, alt) {
+  $("desk").hidden = false;
+  $("title").textContent = title; $("story").textContent = story;
+  $("picture").src = $("full").href = src; $("picture").alt = alt;
+  for (const b of $("samples").children) b.setAttribute("aria-pressed", String(Boolean(now) && b.dataset.id === now.id));
+}
+
+function draw() {
+  const rows = now.rows, out = $("outcome"), left = rows.filter(r => r.decision !== "accept" && !r.checked);
+  const count = d => rows.filter(r => r.decision === d).length;
+  out.replaceChildren(el("ul", { className: "counts" }, ...["accept", "review", "abstain"].map(d => el("li", {}, mark(d), el("span", {}, el("b", { textContent: count(d) }), " " + WORD[d])))));
+  if (now.id) out.firstChild.append(el("li", { className: "switch" }, el("button", { type: "button", className: "plain", textContent: now.compare ? "Hide the right answers" : "Compare with the right answers", onclick: () => { now.compare = !now.compare; draw(); document.querySelector(".switch button").focus(); } })));
+  const list = el("ol", { className: "ledger" });
+  for (const r of rows) {
+    const done = r.decision === "accept" || r.checked, li = el("li", { className: done ? "" : r.decision });
+    const status = r.checked ? "checked by you" : WORD[r.decision];
+    li.append(mark(done ? "accept" : r.decision), el("div", { className: "name" }, r.name, el("small", { textContent: status })), el("div", { className: "why", textContent: r.checked ? "" : sentence(r.reason) }));
+    if (done) li.append(el("div", { className: "value", textContent: r.final ?? r.value }));
+    else {
+      const input = el("input", { value: r.draft ?? r.value ?? "", placeholder: "Type it if you can see it", autocomplete: "off", spellcheck: false }), ok = el("button", { type: "submit", textContent: "Confirm" });
+      input.setAttribute("aria-label", r.name);
+      ok.disabled = !input.value.trim();
+      input.oninput = () => { r.draft = input.value; ok.disabled = !input.value.trim(); };
+      const form = el("form", { className: "fix" }, input, ok);
+      form.onsubmit = e => {
+        e.preventDefault();
+        if (!input.value.trim()) return;
+        r.final = input.value.trim(); r.checked = true; draw();
+        (document.querySelector(".fix input") || $("csv")).focus();
+      };
+      li.append(form);
+    }
+    if (now.compare && r.printed) {
+      li.append(el("div", { className: "truth" },
+        el("span", {}, "On the bill: ", el("code", { textContent: r.printed })),
+        el("span", { className: r.alone_wrong ? "slip" : "" }, "Patram alone: ", el("code", { textContent: r.alone ?? "no value" }), r.alone_wrong ? " (wrong)" : ""),
+        r.wrong ? el("span", { className: "slip", textContent: "Accepted, but wrong" }) : null));
+    }
+    list.append(li);
+  }
+  out.append(list);
+  const csv = el("button", { id: "csv", type: "button", className: "plain", textContent: "Download CSV", onclick: download });
+  const bar = el("div", { className: "actions" }, csv);
+  bar.append(el("span", { textContent: left.length ? plural(left.length, "value is", "values are") + " left blank in the file until you confirm " + (left.length === 1 ? "it" : "them") + "." : "Every value is accepted or confirmed." }));
+  if (now.compare) {
+    const alone = rows.filter(r => r.alone_wrong).length, ours = rows.filter(r => r.wrong).length;
+    out.insertBefore(el("div", { className: "versus" }, el("p", {}, "Wrong values passed on as correct: ", el("b", { textContent: alone }), " by Patram alone, ", el("b", { textContent: ours }), " with the checks.")), list);
+    list.style.marginTop = "14px";
+  }
+  out.append(bar);
+}
+
+// A value that starts like a formula would run in a spreadsheet, so it is written as text.
+const cell = v => '"' + (/^[=+\-@\t\r]/.test(v) ? "'" + v : v).replaceAll('"', '""') + '"';
+function download() {
+  const lines = [["Field", "Value", "Status"], ...now.rows.map(r => [r.name, r.decision === "accept" ? r.value : r.final ?? "", r.decision === "accept" ? "accepted" : r.checked ? "confirmed by a person" : "not checked"])];
+  const url = URL.createObjectURL(new Blob(["\ufeff" + lines.map(l => l.map(cell).join(",")).join("\r\n") + "\r\n"], { type: "text/csv" }));
+  el("a", { href: url, download: (now.id || "bill") + ".csv" }).click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function openSample(id) {
+  turn++;
+  const s = samples.find(x => x.id === id);
+  now = { ...s, rows: s.rows.map(r => ({ ...r })), compare: Boolean(now && now.compare) };
+  show(s.title, s.story, "/bill/" + s.id + ".jpg", "Sample bill: " + s.title);
+  draw();
+}
+
+// A photo taken sideways is shown the way Patram had to read it. PIL and the server turn against the clock, a canvas with it.
+async function turnPicture(file, degrees) {
+  const im = await createImageBitmap(file), side = degrees % 180 !== 0, c = document.createElement("canvas"), g = c.getContext("2d");
+  c.width = side ? im.height : im.width; c.height = side ? im.width : im.height;
+  g.translate(c.width / 2, c.height / 2); g.rotate(-degrees * Math.PI / 180); g.drawImage(im, -im.width / 2, -im.height / 2);
+  return URL.createObjectURL(await new Promise(done => c.toBlob(done, "image/jpeg", 0.9)));
+}
+
+async function openOwn(file) {
+  if (!file || !online) return;
+  const mine = ++turn, start = Date.now();
+  if (picture) URL.revokeObjectURL(picture);
+  picture = URL.createObjectURL(file); now = null;
+  show(file.name, "", picture, "The bill you chose");
+  const wait = el("p", { className: "note" }), out = $("outcome");
+  const tick = () => { wait.textContent = `Patram is reading the bill: ${Math.round((Date.now() - start) / 1000)} s. A GST bill usually takes 5 to 10 seconds. A sideways photo or a receipt takes longer.`; };
+  tick(); out.replaceChildren(wait); $("desk").scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  const clock = setInterval(tick, 1000);
+  let reply;
+  try {
+    const type = file.type.startsWith("image/") ? file.type : "application/octet-stream";
+    reply = await (await fetch("/api/check?kind=" + $("kind").value + ($("turn").checked && $("kind").value === "gst" ? "&turn=1" : ""), { method: "POST", headers: { "Content-Type": type }, body: file })).json();
+  } catch { reply = { error: "The demo server stopped answering. Start it again with python3 demo.py." }; }
+  clearInterval(clock);
+  if (mine !== turn) return;
+  if (reply.error) out.replaceChildren(el("p", { className: "note bad", textContent: reply.error, role: "alert" }));
+  else {
+    now = { id: null, rows: reply.rows, compare: false }; draw();
+    if (reply.turn) {
+      const url = await turnPicture(file, reply.turn).catch(() => null);
+      if (url && mine === turn) { URL.revokeObjectURL(picture); picture = url; show(file.name, "This photo was not the right way up, so it was turned before Patram read it again.", url, "The bill you chose, turned the right way up"); }
+    }
+  }
+}
+
+function chart(sets) {
+  if (!sets.length) return;
+  $("scores").hidden = false;
+  const most = Math.max(...sets.map(s => s.alone.error)), pct = x => (100 * x).toFixed(1) + "%", tip = $("tip");
+  for (const s of sets) {
+    const bars = el("div", { className: "bars" });
+    for (const [kind, w, who] of [["alone", s.alone, "Patram alone"], ["ours", s.ours, "With the checks"]]) {
+      const i = el("i"); i.style.width = `calc((100% - 70px) * ${w.error / most})`;
+      const bar = el("div", { className: "bar " + kind, tabIndex: 0 }, i, el("b", { textContent: pct(w.error) }));
+      const text = `${who}: ${w.wrong} wrong of ${w.accepted} accepted. 95% range ${pct(w.low)} to ${pct(w.high)}.`;
+      bar.setAttribute("aria-label", s.title + ". " + text);
+      const at = (x, y) => { tip.textContent = text; tip.hidden = false; tip.style.left = Math.min(x + 14, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = Math.max(8, y - tip.offsetHeight - 10) + "px"; };
+      bar.onpointermove = e => at(e.clientX, e.clientY); bar.onpointerleave = bar.onblur = () => { tip.hidden = true; };
+      bar.onfocus = () => { const b = bar.getBoundingClientRect(); at(b.left, b.top); };
+      bars.append(bar);
+    }
+    $("chart").append(el("div", { className: "set" }, el("div", { textContent: s.title }), bars));
+  }
+  const row = (tag, cells) => el("tr", {}, ...cells.map(c => el(tag, { textContent: c })));
+  $("numbers").append(row("th", ["Pages", "Values", "Patram alone: accepted", "wrong", "With the checks: accepted", "wrong"]), ...sets.map(s => row("td", [s.title, s.alone.values, s.alone.accepted, s.alone.wrong, s.ours.accepted, s.ours.wrong])));
+}
+
+$("choose").onclick = () => $("file").click();
+$("kind").onchange = () => { $("turn").disabled = $("kind").value !== "gst"; };
+$("file").onchange = e => { openOwn(e.target.files[0]); e.target.value = ""; };
+for (const t of ["dragover", "drop"]) addEventListener(t, e => e.preventDefault());
+$("own").ondragover = () => $("own").classList.toggle("over", online);
+$("own").ondragleave = () => $("own").classList.remove("over");
+$("own").ondrop = e => { $("own").classList.remove("over"); openOwn(e.dataTransfer.files[0]); };
+
+fetch("/api/start").then(r => r.json()).then(d => {
+  samples = d.samples; setServer(d.patram); chart(d.scores);
+  for (const s of samples) {
+    const b = el("button", { type: "button", onclick: () => openSample(s.id) }, el("img", { src: "/bill/" + s.id + ".jpg", alt: "" }), s.title);
+    b.dataset.id = s.id; $("samples").append(b);
+  }
+  const [want, answers] = location.hash.slice(1).split(",");  // #bill_019 opens that bill, #bill_019,answers with the right answers shown
+  openSample(samples.some(s => s.id === want) ? want : samples[1].id);
+  if (answers === "answers") { now.compare = true; draw(); }
+}).catch(() => { $("server").textContent = "The demo server stopped answering"; });
+setInterval(() => fetch("/api/patram").then(r => r.json()).then(d => { if (Boolean(d.patram) !== online) setServer(d.patram); }).catch(() => {}), 15000);
+</script>
+</body>
+</html>

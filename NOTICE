@@ -1,0 +1,21 @@
+Pakka: GST bills read by Patram 1.5, with checks that decide which values can be trusted.
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Reused from the author's earlier project GST Saathi (https://github.com/Shaik-Althaf-Techazsure/gst-saathi, Apache 2.0):
+  gst.py                 the GSTIN check digit and other GST rules
+  data/items.json        item names, tariff codes and rates, taken there from India's GST rate notifications
+  make_hard_bills.py     the made-up businesses and the three bill layouts; the damage and trap cases are new
+
+Model, not included here:
+  Patram 1.5 7B by BharatGen (https://huggingface.co/bharatgenai/Patram1.5-7B), Apache 2.0
+  training/gst_lora.safetensors holds changes to its language model, trained by us on made-up bills. It is not BharatGen's work.
+
+Public test pages. The pictures are downloaded by prepare_public.py and prepare_gst_public.py. This repository holds only the answer keys, reduced to
+the fields that are scored, and Patram's replies to the pages:
+  SROIE    ICDAR 2019 Robust Reading Challenge on Scanned Receipts OCR and Information Extraction, CC BY 4.0
+           copy used: https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE
+  CORD v2  Consolidated Receipt Dataset by Naver Clova, CC BY 4.0
+           https://huggingface.co/datasets/naver-clova-ix/cord-v2
+  Indian GST invoices (synthetic)  by Divya52, CC BY 4.0: its test split, regional and injection bills
+           https://huggingface.co/datasets/Divya52/indian-gst-invoices
+           One picture, data/gst_public/reg_010.jpg, is included unchanged as a sample for the demo page

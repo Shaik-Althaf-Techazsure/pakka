@@ -1,0 +1,17 @@
+{
+ "gst": {
+  "page_text": false,
+  "proved": 0.4,
+  "unproved": 0.99,
+  "reread": 0.7,
+  "practice": {
+   "values": 588,
+   "accepted": 495,
+   "wrong": 0,
+   "error": 0.0,
+   "low": 0.0,
+   "high": 0.0074,
+   "coverage": 0.8418
+  }
+ }
+}

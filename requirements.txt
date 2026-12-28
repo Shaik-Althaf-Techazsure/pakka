@@ -1,0 +1,4 @@
+# evaluate.py needs nothing but Python. The rest:
+pillow==13.0.0      # check_bill.py, demo.py, recheck.py, prepare_public.py, make_*.py
+pyarrow==27.0.0     # prepare_public.py
+matplotlib==3.11.2  # make_charts.py

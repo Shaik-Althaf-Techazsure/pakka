@@ -1,0 +1,1862 @@
+[
+ {
+  "file": "P01.jpg",
+  "case": "photo_sideways",
+  "layout": "a4",
+  "seller": "Mahalakshmi Traders",
+  "values": {
+   "seller_gstin": "32JYJXA9870R1Z2",
+   "buyer_gstin": "32MXKQQ5277G1ZS",
+   "invoice_no": "INV/26-1295",
+   "date": "2026-11-06",
+   "taxable": 35043.82,
+   "tax": 4651.38,
+   "total": 39695.2
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Textile fabrics coated with gum",
+    "hsn": "5901",
+    "qty": 10,
+    "unit_price": 1274.23,
+    "taxable": 12742.3,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 637.12
+   },
+   {
+    "description": "Parts and accessories of articles",
+    "hsn": "9305",
+    "qty": 10,
+    "unit_price": 200.77,
+    "taxable": 2007.7,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 361.38
+   },
+   {
+    "description": "Glass fibres and articles",
+    "hsn": "7019",
+    "qty": 3,
+    "unit_price": 1238.16,
+    "taxable": 3714.48,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 668.6
+   },
+   {
+    "description": "Articles of gut, of goldbeater’s",
+    "hsn": "4206",
+    "qty": 25,
+    "unit_price": 20.2,
+    "taxable": 505.0,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 90.9
+   },
+   {
+    "description": "Hand saws",
+    "hsn": "8202",
+    "qty": 6,
+    "unit_price": 2638.28,
+    "taxable": 15829.68,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 2849.34
+   },
+   {
+    "description": "Brushes, hand operated mechanical",
+    "hsn": "9603",
+    "qty": 2,
+    "unit_price": 122.33,
+    "taxable": 244.66,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 44.04
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P02.jpg",
+  "case": "photo_upright",
+  "layout": "thermal",
+  "seller": "Om Sakthi Agencies",
+  "values": {
+   "seller_gstin": "03KJUFC4643K1ZD",
+   "buyer_gstin": "03WJPKJ5424R1ZD",
+   "invoice_no": "GST/26-1999",
+   "date": "2026-12-08",
+   "taxable": 14249.8,
+   "tax": 3937.42,
+   "total": 18187.22
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Time of day recording apparatus",
+    "hsn": "9106",
+    "qty": 50,
+    "unit_price": 274.49,
+    "taxable": 13724.5,
+    "gst_rate": 28.0,
+    "legal_rate": 18.0,
+    "tax": 3842.86
+   },
+   {
+    "description": "Sheet piling of iron or steel",
+    "hsn": "7301",
+    "qty": 5,
+    "unit_price": 42.26,
+    "taxable": 211.3,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 38.04
+   },
+   {
+    "description": "Special purpose motor vehicles",
+    "hsn": "8705",
+    "qty": 20,
+    "unit_price": 15.7,
+    "taxable": 314.0,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 56.52
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P03.jpg",
+  "case": "photo_upside_down",
+  "layout": "plain",
+  "seller": "Om Sakthi Agencies",
+  "values": {
+   "seller_gstin": "33UEUWS1280D1ZG",
+   "buyer_gstin": "33MYDSY7718Q1Z0",
+   "invoice_no": "INV/26-2290",
+   "date": "2026-11-15",
+   "taxable": 18743.7,
+   "tax": 2463.54,
+   "total": 21207.24
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Furnace burners for liquid fuel",
+    "hsn": "8416",
+    "qty": 4,
+    "unit_price": 20.13,
+    "taxable": 80.52,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 14.5
+   },
+   {
+    "description": "All types of contraceptives",
+    "hsn": "3006",
+    "qty": 10,
+    "unit_price": 476.66,
+    "taxable": 4766.6,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   },
+   {
+    "description": "Wood charcoal",
+    "hsn": "4402",
+    "qty": 4,
+    "unit_price": 89.18,
+    "taxable": 356.72,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   },
+   {
+    "description": "Aircrafts for personal use",
+    "hsn": "8802",
+    "qty": 1,
+    "unit_price": 53.94,
+    "taxable": 53.94,
+    "gst_rate": 40.0,
+    "legal_rate": 40.0,
+    "tax": 21.58
+   },
+   {
+    "description": "Motorcycle up to 350 cc",
+    "hsn": "8711",
+    "qty": 20,
+    "unit_price": 90.34,
+    "taxable": 1806.8,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 325.22
+   },
+   {
+    "description": "Brushes, hand operated mechanical",
+    "hsn": "9603",
+    "qty": 12,
+    "unit_price": 973.26,
+    "taxable": 11679.12,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 2102.24
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P04.jpg",
+  "case": "photo_upside_down",
+  "layout": "a4",
+  "seller": "Royal Traders",
+  "values": {
+   "seller_gstin": "18ZRJHZ1214C1ZN",
+   "buyer_gstin": "18GCTTJ7517V1ZX",
+   "invoice_no": "INV/26-2261",
+   "date": "2026-11-11",
+   "taxable": 48241.32,
+   "tax": 14341.18,
+   "total": 62582.5
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Electrical machines and apparatus",
+    "hsn": "8543",
+    "qty": 3,
+    "unit_price": 1000.51,
+    "taxable": 3001.53,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 540.28
+   },
+   {
+    "description": "Wire of stainless steel",
+    "hsn": "7223",
+    "qty": 2,
+    "unit_price": 82.45,
+    "taxable": 164.9,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 29.68
+   },
+   {
+    "description": "Onions, shallots, garlic, leeks",
+    "hsn": "0703",
+    "qty": 50,
+    "unit_price": 92.32,
+    "taxable": 4616.0,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   },
+   {
+    "description": "Coffee roasted",
+    "hsn": "0901",
+    "qty": 5,
+    "unit_price": 239.18,
+    "taxable": 1195.9,
+    "gst_rate": 12.0,
+    "legal_rate": 5.0,
+    "tax": 143.5
+   },
+   {
+    "description": "Pan masala",
+    "hsn": "21069020",
+    "qty": 6,
+    "unit_price": 5554.56,
+    "taxable": 33327.36,
+    "gst_rate": 40.0,
+    "legal_rate": 40.0,
+    "tax": 13330.94
+   },
+   {
+    "description": "Natural sands of all kinds",
+    "hsn": "2505",
+    "qty": 1,
+    "unit_price": 5935.63,
+    "taxable": 5935.63,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 296.78
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P05.jpg",
+  "case": "photo_sideways",
+  "layout": "thermal",
+  "seller": "Kaveri Distributors",
+  "values": {
+   "seller_gstin": "18CGSLF1211Q1Z9",
+   "buyer_gstin": "18GGHGH3366B1Z0",
+   "invoice_no": "INV/26-1869",
+   "date": "2026-11-22",
+   "taxable": 2994.98,
+   "tax": 227.02,
+   "total": 3222.0
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Hard rubber in all forms",
+    "hsn": "4017",
+    "qty": 10,
+    "unit_price": 16.46,
+    "taxable": 164.6,
+    "gst_rate": 12.0,
+    "legal_rate": 18.0,
+    "tax": 19.76
+   },
+   {
+    "description": "Rape seeds for sowing",
+    "hsn": "1205",
+    "qty": 3,
+    "unit_price": 95.28,
+    "taxable": 285.84,
+    "gst_rate": 28.0,
+    "legal_rate": 0.0,
+    "tax": 80.04
+   },
+   {
+    "description": "Glass fibres and articles",
+    "hsn": "7019",
+    "qty": 1,
+    "unit_price": 2544.54,
+    "taxable": 2544.54,
+    "gst_rate": 5.0,
+    "legal_rate": 18.0,
+    "tax": 127.22
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P06.jpg",
+  "case": "photo_upside_down",
+  "layout": "plain",
+  "seller": "Ganesh Wholesale Mart",
+  "values": {
+   "seller_gstin": "18KKKMC1654Z1Z4",
+   "buyer_gstin": "18SNENB1311R1ZP",
+   "invoice_no": "INV/26-1286",
+   "date": "2026-11-17",
+   "taxable": 18430.54,
+   "tax": 2960.16,
+   "total": 21390.7
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Railway or tramway track",
+    "hsn": "7302",
+    "qty": 3,
+    "unit_price": 4872.38,
+    "taxable": 14617.14,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 2631.08
+   },
+   {
+    "description": "Hair oil, shampoo",
+    "hsn": "3305",
+    "qty": 50,
+    "unit_price": 53.63,
+    "taxable": 2681.5,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 134.08
+   },
+   {
+    "description": "Hop cones, fresh",
+    "hsn": "1210",
+    "qty": 3,
+    "unit_price": 16.2,
+    "taxable": 48.6,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   },
+   {
+    "description": "Wooden frames for paintings",
+    "hsn": "4414",
+    "qty": 10,
+    "unit_price": 108.33,
+    "taxable": 1083.3,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 195.0
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P07.jpg",
+  "case": "photo_upside_down",
+  "layout": "a4",
+  "seller": "Sri Balaji Agencies",
+  "values": {
+   "seller_gstin": "09KNXZH3983H1ZE",
+   "buyer_gstin": "08UCQMS8653G1ZG",
+   "invoice_no": "INV/26-2669",
+   "date": "2026-12-07",
+   "taxable": 58179.43,
+   "tax": 10195.31,
+   "total": 68374.74
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Revolvers and pistols",
+    "hsn": "9302",
+    "qty": 12,
+    "unit_price": 109.09,
+    "taxable": 1309.08,
+    "gst_rate": 40.0,
+    "legal_rate": 40.0,
+    "tax": 523.63
+   },
+   {
+    "description": "Furnace burners for liquid fuel",
+    "hsn": "8416",
+    "qty": 2,
+    "unit_price": 108.0,
+    "taxable": 216.0,
+    "gst_rate": 12.0,
+    "legal_rate": 18.0,
+    "tax": 25.92
+   },
+   {
+    "description": "Nonwovens",
+    "hsn": "5603",
+    "qty": 3,
+    "unit_price": 1377.1,
+    "taxable": 4131.3,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 206.56
+   },
+   {
+    "description": "Agricultural implements manually",
+    "hsn": "8201",
+    "qty": 5,
+    "unit_price": 16.61,
+    "taxable": 83.05,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   },
+   {
+    "description": "Wood pulp obtained",
+    "hsn": "4705",
+    "qty": 10,
+    "unit_price": 5244.0,
+    "taxable": 52440.0,
+    "gst_rate": 18.0,
+    "legal_rate": 5.0,
+    "tax": 9439.2
+   }
+  ],
+  "inter_state": true,
+  "supplier_errors": []
+ },
+ {
+  "file": "P08.jpg",
+  "case": "photo_sideways",
+  "layout": "thermal",
+  "seller": "Noor General Suppliers",
+  "values": {
+   "seller_gstin": "27TXNEQ1482Z1Z4",
+   "buyer_gstin": "27NSJXH5992H1ZG",
+   "invoice_no": "SB/26-139",
+   "date": "2026-11-24",
+   "taxable": 21284.68,
+   "tax": 5001.98,
+   "total": 26286.66
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Sewing needles",
+    "hsn": "7319",
+    "qty": 6,
+    "unit_price": 2850.08,
+    "taxable": 17100.48,
+    "gst_rate": 28.0,
+    "legal_rate": 5.0,
+    "tax": 4788.14
+   },
+   {
+    "description": "Natural sands of all kinds",
+    "hsn": "2505",
+    "qty": 3,
+    "unit_price": 1382.86,
+    "taxable": 4148.58,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 207.42
+   },
+   {
+    "description": "Products containing tobacco",
+    "hsn": "24041100",
+    "qty": 2,
+    "unit_price": 17.81,
+    "taxable": 35.62,
+    "gst_rate": 18.0,
+    "legal_rate": 40.0,
+    "tax": 6.42
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P09.jpg",
+  "case": "photo_sideways",
+  "layout": "plain",
+  "seller": "Vinayaka Distributors",
+  "values": {
+   "seller_gstin": "18ZZHQT9233B1ZF",
+   "buyer_gstin": "18TAAKR2614D1ZU",
+   "invoice_no": "INV/26-1646",
+   "date": "2026-11-20",
+   "taxable": 25785.3,
+   "tax": 4999.26,
+   "total": 30784.56
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Caffeinated beverages",
+    "hsn": "22029991",
+    "qty": 6,
+    "unit_price": 271.14,
+    "taxable": 1626.84,
+    "gst_rate": 40.0,
+    "legal_rate": 40.0,
+    "tax": 650.74
+   },
+   {
+    "description": "Nickel powders and flakes",
+    "hsn": "7504",
+    "qty": 6,
+    "unit_price": 130.91,
+    "taxable": 785.46,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 141.38
+   },
+   {
+    "description": "Cigarette lighters",
+    "hsn": "9613",
+    "qty": 1,
+    "unit_price": 5111.4,
+    "taxable": 5111.4,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 920.06
+   },
+   {
+    "description": "Electric accumulators",
+    "hsn": "8507",
+    "qty": 4,
+    "unit_price": 18.61,
+    "taxable": 74.44,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 13.4
+   },
+   {
+    "description": "Sheet piling of iron or steel",
+    "hsn": "7301",
+    "qty": 4,
+    "unit_price": 4546.79,
+    "taxable": 18187.16,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 3273.68
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P10.jpg",
+  "case": "photo_sideways",
+  "layout": "a4",
+  "seller": "Royal Traders",
+  "values": {
+   "seller_gstin": "29EMZPF1950W1ZM",
+   "buyer_gstin": "29CBTJL3487Q1ZN",
+   "invoice_no": "INV/26-2627",
+   "date": "2026-11-27",
+   "taxable": 52911.09,
+   "tax": 8119.58,
+   "total": 61030.67
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Wood pulp obtained",
+    "hsn": "4705",
+    "qty": 2,
+    "unit_price": 1231.54,
+    "taxable": 2463.08,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 123.16
+   },
+   {
+    "description": "Modelling pastes",
+    "hsn": "3407",
+    "qty": 25,
+    "unit_price": 103.47,
+    "taxable": 2586.75,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 465.62
+   },
+   {
+    "description": "Tin waste and scrap",
+    "hsn": "8002",
+    "qty": 50,
+    "unit_price": 811.53,
+    "taxable": 40576.5,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 7303.78
+   },
+   {
+    "description": "Natural sands of all kinds",
+    "hsn": "2505",
+    "qty": 5,
+    "unit_price": 748.98,
+    "taxable": 3744.9,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 187.24
+   },
+   {
+    "description": "Asbestos",
+    "hsn": "2524",
+    "qty": 1,
+    "unit_price": 795.72,
+    "taxable": 795.72,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 39.78
+   },
+   {
+    "description": "Maize, loose (not packed)",
+    "hsn": "1005",
+    "qty": 2,
+    "unit_price": 1372.07,
+    "taxable": 2744.14,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P11.jpg",
+  "case": "photo_upright",
+  "layout": "thermal",
+  "seller": "Jai Hind Wholesale",
+  "values": {
+   "seller_gstin": "33EZVZX3317K1Z0",
+   "buyer_gstin": "33XPPDD8303D1ZB",
+   "invoice_no": "INV/26-2038",
+   "date": "2026-11-18",
+   "taxable": 30106.26,
+   "tax": 5394.4,
+   "total": 35500.66
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Rape, colza or mustard oil",
+    "hsn": "1514",
+    "qty": 10,
+    "unit_price": 19.02,
+    "taxable": 190.2,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 9.5
+   },
+   {
+    "description": "Glass of heading 7003, 7004",
+    "hsn": "70060000",
+    "qty": 3,
+    "unit_price": 113.7,
+    "taxable": 341.1,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 61.4
+   },
+   {
+    "description": "Waterproof footwear with outer",
+    "hsn": "6401",
+    "qty": 6,
+    "unit_price": 4929.16,
+    "taxable": 29574.96,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 5323.5
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P12.jpg",
+  "case": "photo_cut_off",
+  "layout": "plain",
+  "seller": "Sai Ram Enterprises",
+  "values": {
+   "seller_gstin": "24RWKJC6597X1Z6",
+   "buyer_gstin": "24DVKHX7014B1Z1",
+   "invoice_no": "INV/26-2742",
+   "date": "2026-11-19",
+   "taxable": 20493.69,
+   "tax": 2023.68,
+   "total": 22517.37
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "unreadable",
+   "date": "unreadable",
+   "taxable": "unreadable",
+   "tax": "unreadable",
+   "total": "unreadable"
+  },
+  "lines": [
+   {
+    "description": "Photographic cameras",
+    "hsn": "9006",
+    "qty": 10,
+    "unit_price": 1086.3,
+    "taxable": 10863.0,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 1955.34
+   },
+   {
+    "description": "Aquatic feed including shrimp feed",
+    "hsn": "2301",
+    "qty": 25,
+    "unit_price": 298.52,
+    "taxable": 7463.0,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   },
+   {
+    "description": "Coconut, palm kernel or babassu",
+    "hsn": "1513",
+    "qty": 6,
+    "unit_price": 227.77,
+    "taxable": 1366.62,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 68.34
+   },
+   {
+    "description": "Maize, loose (not packed)",
+    "hsn": "1005",
+    "qty": 1,
+    "unit_price": 801.07,
+    "taxable": 801.07,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P13.jpg",
+  "case": "photo_upright",
+  "layout": "a4",
+  "seller": "Mahalakshmi Traders",
+  "values": {
+   "seller_gstin": "29TVZEK8821S1Z7",
+   "buyer_gstin": "21YJDMN6638N1ZF",
+   "invoice_no": "SB/26-876",
+   "date": "2026-11-23",
+   "taxable": 6998.2,
+   "tax": 1022.67,
+   "total": 8020.87
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Electrical machines and apparatus",
+    "hsn": "8543",
+    "qty": 2,
+    "unit_price": 142.17,
+    "taxable": 284.34,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 51.18
+   },
+   {
+    "description": "Mineral or chemical fertilisers",
+    "hsn": "3104",
+    "qty": 6,
+    "unit_price": 303.86,
+    "taxable": 1823.16,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 91.16
+   },
+   {
+    "description": "Parts and accessories of articles",
+    "hsn": "9305",
+    "qty": 5,
+    "unit_price": 978.14,
+    "taxable": 4890.7,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 880.33
+   }
+  ],
+  "inter_state": true,
+  "supplier_errors": []
+ },
+ {
+  "file": "P14.jpg",
+  "case": "photo_upright",
+  "layout": "thermal",
+  "seller": "Vinayaka Distributors",
+  "values": {
+   "seller_gstin": "32SLUSK7759T1Z4",
+   "buyer_gstin": "32UBJTR8434T1ZZ",
+   "invoice_no": "TI/26-2962",
+   "date": "2026-12-04",
+   "taxable": 47654.5,
+   "tax": 5932.08,
+   "total": 53586.58
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Coconut, palm kernel or babassu",
+    "hsn": "1513",
+    "qty": 25,
+    "unit_price": 806.06,
+    "taxable": 20151.5,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 1007.58
+   },
+   {
+    "description": "Psyllium seeds",
+    "hsn": "12119013",
+    "qty": 10,
+    "unit_price": 14.47,
+    "taxable": 144.7,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   },
+   {
+    "description": "Aluminium powders and flakes",
+    "hsn": "7603",
+    "qty": 10,
+    "unit_price": 2735.83,
+    "taxable": 27358.3,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 4924.5
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P15.jpg",
+  "case": "photo_sideways",
+  "layout": "plain",
+  "seller": "Kaveri Distributors",
+  "values": {
+   "seller_gstin": "24DFFFA9939N1ZJ",
+   "buyer_gstin": "24CEZKE5131N1ZB",
+   "invoice_no": "SB/26-2579",
+   "date": "2026-11-23",
+   "taxable": 75033.46,
+   "tax": 2023.12,
+   "total": 77056.58
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Pan masala",
+    "hsn": "21069020",
+    "qty": 50,
+    "unit_price": 17.76,
+    "taxable": 888.0,
+    "gst_rate": 40.0,
+    "legal_rate": 40.0,
+    "tax": 355.2
+   },
+   {
+    "description": "Aquatic feed including shrimp feed",
+    "hsn": "2301",
+    "qty": 2,
+    "unit_price": 2864.22,
+    "taxable": 5728.44,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   },
+   {
+    "description": "Cigarette lighters",
+    "hsn": "9613",
+    "qty": 4,
+    "unit_price": 1165.87,
+    "taxable": 4663.48,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 839.42
+   },
+   {
+    "description": "Wooden frames for paintings",
+    "hsn": "4414",
+    "qty": 1,
+    "unit_price": 4602.74,
+    "taxable": 4602.74,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 828.5
+   },
+   {
+    "description": "Pappad",
+    "hsn": "1905",
+    "qty": 10,
+    "unit_price": 5915.08,
+    "taxable": 59150.8,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P16.jpg",
+  "case": "photo_sideways",
+  "layout": "a4",
+  "seller": "Ganesh Wholesale Mart",
+  "values": {
+   "seller_gstin": "32MGCRE6930W1ZI",
+   "buyer_gstin": "32ETGPT4889Y1Z2",
+   "invoice_no": "SB/26-982",
+   "date": "2026-11-10",
+   "taxable": 28212.09,
+   "tax": 3112.1,
+   "total": 31324.19
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Prasadam supplied by religious",
+    "hsn": "2106",
+    "qty": 10,
+    "unit_price": 413.36,
+    "taxable": 4133.6,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   },
+   {
+    "description": "Tyre cord fabric of high tenacity",
+    "hsn": "5902",
+    "qty": 3,
+    "unit_price": 6208.87,
+    "taxable": 18626.61,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 931.34
+   },
+   {
+    "description": "Cigars, cheroots, cigarillos",
+    "hsn": "2402",
+    "qty": 4,
+    "unit_price": 1179.72,
+    "taxable": 4718.88,
+    "gst_rate": 40.0,
+    "legal_rate": 40.0,
+    "tax": 1887.56
+   },
+   {
+    "description": "Products containing tobacco",
+    "hsn": "24041900",
+    "qty": 50,
+    "unit_price": 14.66,
+    "taxable": 733.0,
+    "gst_rate": 40.0,
+    "legal_rate": 40.0,
+    "tax": 293.2
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P17.jpg",
+  "case": "photo_upright",
+  "layout": "thermal",
+  "seller": "Vinayaka Distributors",
+  "values": {
+   "seller_gstin": "29LPAQZ7995B1ZU",
+   "buyer_gstin": "03ZGZTU1333Y1Z8",
+   "invoice_no": "GST/26-1291",
+   "date": "2026-12-05",
+   "taxable": 12938.6,
+   "tax": 2087.3,
+   "total": 15025.9
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Photographic cameras",
+    "hsn": "9006",
+    "qty": 25,
+    "unit_price": 138.68,
+    "taxable": 3467.0,
+    "gst_rate": 12.0,
+    "legal_rate": 18.0,
+    "tax": 416.04
+   },
+   {
+    "description": "Preparations and charges",
+    "hsn": "3813",
+    "qty": 10,
+    "unit_price": 891.11,
+    "taxable": 8911.1,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 1604.0
+   },
+   {
+    "description": "Cigarette lighters",
+    "hsn": "9613",
+    "qty": 25,
+    "unit_price": 22.42,
+    "taxable": 560.5,
+    "gst_rate": 12.0,
+    "legal_rate": 18.0,
+    "tax": 67.26
+   }
+  ],
+  "inter_state": true,
+  "supplier_errors": []
+ },
+ {
+  "file": "P18.jpg",
+  "case": "photo_sideways",
+  "layout": "plain",
+  "seller": "Sri Balaji Agencies",
+  "values": {
+   "seller_gstin": "32SRPNH8336G1ZA",
+   "buyer_gstin": "32CTZBV8787A1ZK",
+   "invoice_no": "INV/26-867",
+   "date": "2026-11-30",
+   "taxable": 14733.17,
+   "tax": 2263.72,
+   "total": 16996.89
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Flow / level measuring instrument",
+    "hsn": "9026",
+    "qty": 6,
+    "unit_price": 2001.49,
+    "taxable": 12008.94,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 2161.6
+   },
+   {
+    "description": "All types of contraceptives",
+    "hsn": "3006",
+    "qty": 1,
+    "unit_price": 681.83,
+    "taxable": 681.83,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   },
+   {
+    "description": "Embroidery or zari articles",
+    "hsn": "5809",
+    "qty": 10,
+    "unit_price": 204.24,
+    "taxable": 2042.4,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 102.12
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P19.jpg",
+  "case": "photo_upright",
+  "layout": "a4",
+  "seller": "Om Sakthi Agencies",
+  "values": {
+   "seller_gstin": "27DVURE2745Y1Z4",
+   "buyer_gstin": "27JVGFS2769U1ZN",
+   "invoice_no": "SB/26-232",
+   "date": "2026-11-06",
+   "taxable": 62694.09,
+   "tax": 10920.24,
+   "total": 73614.33
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Nuclear reactors",
+    "hsn": "8401",
+    "qty": 10,
+    "unit_price": 5964.82,
+    "taxable": 59648.2,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 10736.68
+   },
+   {
+    "description": "Producer gas or water gas",
+    "hsn": "8405",
+    "qty": 25,
+    "unit_price": 103.98,
+    "taxable": 2599.5,
+    "gst_rate": 5.0,
+    "legal_rate": 18.0,
+    "tax": 129.98
+   },
+   {
+    "description": "Extracts and juices of meat, fish",
+    "hsn": "1603",
+    "qty": 4,
+    "unit_price": 85.65,
+    "taxable": 342.6,
+    "gst_rate": 12.0,
+    "legal_rate": 5.0,
+    "tax": 41.12
+   },
+   {
+    "description": "Fennel, cumin seeds (spice)",
+    "hsn": "0909",
+    "qty": 1,
+    "unit_price": 103.79,
+    "taxable": 103.79,
+    "gst_rate": 12.0,
+    "legal_rate": 5.0,
+    "tax": 12.46
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "P20.jpg",
+  "case": "photo_sideways",
+  "layout": "thermal",
+  "seller": "Shree Krishna Enterprises",
+  "values": {
+   "seller_gstin": "03MQDGA4202B1ZA",
+   "buyer_gstin": "03VAGQT4797W1ZS",
+   "invoice_no": "INV/26-156",
+   "date": "2026-11-17",
+   "taxable": 7443.09,
+   "tax": 1594.2,
+   "total": 9037.29
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Wooden frames for paintings",
+    "hsn": "4414",
+    "qty": 25,
+    "unit_price": 142.39,
+    "taxable": 3559.75,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 640.76
+   },
+   {
+    "description": "Revolvers and pistols",
+    "hsn": "9302",
+    "qty": 12,
+    "unit_price": 96.38,
+    "taxable": 1156.56,
+    "gst_rate": 40.0,
+    "legal_rate": 40.0,
+    "tax": 462.62
+   },
+   {
+    "description": "Nickel bars, rods, profiles",
+    "hsn": "7505",
+    "qty": 1,
+    "unit_price": 2726.78,
+    "taxable": 2726.78,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 490.82
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "H01.jpg",
+  "case": "handwritten",
+  "layout": "hand",
+  "seller": "Royal Traders",
+  "values": {
+   "seller_gstin": "27RPYJD9744Q1ZI",
+   "buyer_gstin": "19NJDZM8303Z1Z8",
+   "invoice_no": "SB/26-291",
+   "date": "2026-12-14",
+   "taxable": 2270.48,
+   "tax": 349.57,
+   "total": 2620.05
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Fender, hood, wrapper, grill, side",
+    "hsn": "87089900",
+    "qty": 2,
+    "unit_price": 227.34,
+    "taxable": 454.68,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 22.73
+   },
+   {
+    "description": "Nuclear reactors",
+    "hsn": "8401",
+    "qty": 4,
+    "unit_price": 453.95,
+    "taxable": 1815.8,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 326.84
+   }
+  ],
+  "inter_state": true,
+  "supplier_errors": []
+ },
+ {
+  "file": "H02.jpg",
+  "case": "handwritten",
+  "layout": "hand",
+  "seller": "Noor General Suppliers",
+  "values": {
+   "seller_gstin": "32ENLJL3613W1ZL",
+   "buyer_gstin": "32QGQDH1373K1ZJ",
+   "invoice_no": "GST/26-1669",
+   "date": "2026-11-15",
+   "taxable": 7554.71,
+   "tax": 413.38,
+   "total": 7968.09
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Coke and semi coke of coal",
+    "hsn": "2704",
+    "qty": 5,
+    "unit_price": 295.27,
+    "taxable": 1476.35,
+    "gst_rate": 28.0,
+    "legal_rate": 5.0,
+    "tax": 413.38
+   },
+   {
+    "description": "Handloom",
+    "hsn": "8446",
+    "qty": 12,
+    "unit_price": 506.53,
+    "taxable": 6078.36,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "H03.jpg",
+  "case": "handwritten",
+  "layout": "hand",
+  "seller": "Annapurna Agencies",
+  "values": {
+   "seller_gstin": "32QTYJF9006A1ZS",
+   "buyer_gstin": "32WAAQJ4514Q1Z3",
+   "invoice_no": "TI/26-1288",
+   "date": "2026-12-17",
+   "taxable": 27494.0,
+   "tax": 3324.62,
+   "total": 30818.62
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Drawing, marking-out",
+    "hsn": "9017",
+    "qty": 50,
+    "unit_price": 541.43,
+    "taxable": 27071.5,
+    "gst_rate": 12.0,
+    "legal_rate": 18.0,
+    "tax": 3248.58
+   },
+   {
+    "description": "Articles of gut, of goldbeater’s",
+    "hsn": "4206",
+    "qty": 5,
+    "unit_price": 84.5,
+    "taxable": 422.5,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 76.04
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "H04.jpg",
+  "case": "handwritten",
+  "layout": "hand",
+  "seller": "Om Sakthi Agencies",
+  "values": {
+   "seller_gstin": "03LHMJZ3951H1ZZ",
+   "buyer_gstin": "03SUARZ3948V1ZZ",
+   "invoice_no": "TI/26-1275",
+   "date": "2026-11-15",
+   "taxable": 19788.39,
+   "tax": 5509.96,
+   "total": 25298.35
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Gelatin sheets",
+    "hsn": "3503",
+    "qty": 10,
+    "unit_price": 1948.05,
+    "taxable": 19480.5,
+    "gst_rate": 28.0,
+    "legal_rate": 5.0,
+    "tax": 5454.54
+   },
+   {
+    "description": "Aluminium powders and flakes",
+    "hsn": "7603",
+    "qty": 3,
+    "unit_price": 102.63,
+    "taxable": 307.89,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 55.42
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "H05.jpg",
+  "case": "handwritten",
+  "layout": "hand",
+  "seller": "Jai Hind Wholesale",
+  "values": {
+   "seller_gstin": "36SKMKM8093C1ZM",
+   "buyer_gstin": "29ETVLZ3953J1ZJ",
+   "invoice_no": "TI/26-2215",
+   "date": "2026-12-07",
+   "taxable": 12092.4,
+   "tax": 2092.1,
+   "total": 14184.5
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Glass envelopes, open, and glass",
+    "hsn": "7011",
+    "qty": 5,
+    "unit_price": 2288.43,
+    "taxable": 11442.15,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 2059.59
+   },
+   {
+    "description": "Asbestos",
+    "hsn": "2524",
+    "qty": 5,
+    "unit_price": 130.05,
+    "taxable": 650.25,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 32.51
+   }
+  ],
+  "inter_state": true,
+  "supplier_errors": []
+ },
+ {
+  "file": "H06.jpg",
+  "case": "handwritten",
+  "layout": "hand",
+  "seller": "Ganesh Wholesale Mart",
+  "values": {
+   "seller_gstin": "27QQJHH6814R1Z6",
+   "buyer_gstin": "29BKHYT9036T1ZC",
+   "invoice_no": "INV/26-1346",
+   "date": "2026-11-13",
+   "taxable": 13052.42,
+   "tax": 1420.29,
+   "total": 14472.71
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Rape seeds for sowing",
+    "hsn": "1205",
+    "qty": 10,
+    "unit_price": 1096.67,
+    "taxable": 10966.7,
+    "gst_rate": 12.0,
+    "legal_rate": 0.0,
+    "tax": 1316.0
+   },
+   {
+    "description": "Asbestos",
+    "hsn": "2524",
+    "qty": 3,
+    "unit_price": 695.24,
+    "taxable": 2085.72,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 104.29
+   }
+  ],
+  "inter_state": true,
+  "supplier_errors": []
+ },
+ {
+  "file": "H07.jpg",
+  "case": "handwritten",
+  "layout": "hand",
+  "seller": "Vinayaka Distributors",
+  "values": {
+   "seller_gstin": "27VYJNV6941K1Z4",
+   "buyer_gstin": "27RVLSG5752V1ZW",
+   "invoice_no": "SB/26-1676",
+   "date": "2026-11-19",
+   "taxable": 11006.44,
+   "tax": 1852.98,
+   "total": 12859.42
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Razors and razor blades",
+    "hsn": "8212",
+    "qty": 4,
+    "unit_price": 2505.11,
+    "taxable": 10020.44,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 1803.68
+   },
+   {
+    "description": "Products wholly made of quilted",
+    "hsn": "9404",
+    "qty": 50,
+    "unit_price": 19.72,
+    "taxable": 986.0,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 49.3
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "H08.jpg",
+  "case": "handwritten",
+  "layout": "hand",
+  "seller": "Jai Hind Wholesale",
+  "values": {
+   "seller_gstin": "18UQVUC1947R1Z3",
+   "buyer_gstin": "18QPFRR3377F1Z1",
+   "invoice_no": "TI/26-222",
+   "date": "2026-12-11",
+   "taxable": 5505.96,
+   "tax": 61.2,
+   "total": 5567.16
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Potato flour, loose",
+    "hsn": "1105",
+    "qty": 50,
+    "unit_price": 85.64,
+    "taxable": 4282.0,
+    "gst_rate": 0.0,
+    "legal_rate": 0.0,
+    "tax": 0.0
+   },
+   {
+    "description": "Woven fabrics of other vegetable",
+    "hsn": "5309",
+    "qty": 1,
+    "unit_price": 1223.96,
+    "taxable": 1223.96,
+    "gst_rate": 5.0,
+    "legal_rate": 5.0,
+    "tax": 61.2
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "H09.jpg",
+  "case": "handwritten",
+  "layout": "hand",
+  "seller": "Vinayaka Distributors",
+  "values": {
+   "seller_gstin": "21KCPFR3667B1ZX",
+   "buyer_gstin": "21GRCMQ2089W1Z0",
+   "invoice_no": "TI/26-2564",
+   "date": "2026-11-06",
+   "taxable": 28154.61,
+   "tax": 3530.42,
+   "total": 31685.03
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Wire of stainless steel",
+    "hsn": "7223",
+    "qty": 1,
+    "unit_price": 2531.11,
+    "taxable": 2531.11,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 455.6
+   },
+   {
+    "description": "Prasadam supplied by religious",
+    "hsn": "2106",
+    "qty": 50,
+    "unit_price": 512.47,
+    "taxable": 25623.5,
+    "gst_rate": 12.0,
+    "legal_rate": 0.0,
+    "tax": 3074.82
+   }
+  ],
+  "inter_state": false,
+  "supplier_errors": []
+ },
+ {
+  "file": "H10.jpg",
+  "case": "handwritten",
+  "layout": "hand",
+  "seller": "Mahalakshmi Traders",
+  "values": {
+   "seller_gstin": "27ACRCA2093H1ZA",
+   "buyer_gstin": "36QQRFV8790D1Z3",
+   "invoice_no": "INV/26-2254",
+   "date": "2026-11-30",
+   "taxable": 18055.35,
+   "tax": 3893.93,
+   "total": 21949.28
+  },
+  "expected": {
+   "seller_gstin": "read",
+   "buyer_gstin": "read",
+   "invoice_no": "read",
+   "date": "read",
+   "taxable": "read",
+   "tax": "read",
+   "total": "read"
+  },
+  "lines": [
+   {
+    "description": "Parts and accessories",
+    "hsn": "9033",
+    "qty": 10,
+    "unit_price": 643.96,
+    "taxable": 6439.6,
+    "gst_rate": 28.0,
+    "legal_rate": 18.0,
+    "tax": 1803.09
+   },
+   {
+    "description": "Glass of heading 7003, 7004",
+    "hsn": "70060000",
+    "qty": 25,
+    "unit_price": 464.63,
+    "taxable": 11615.75,
+    "gst_rate": 18.0,
+    "legal_rate": 18.0,
+    "tax": 2090.84
+   }
+  ],
+  "inter_state": true,
+  "supplier_errors": []
+ }
+]

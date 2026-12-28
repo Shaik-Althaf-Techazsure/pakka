@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+# Public pages: prepare_public.py and prepare_gst_public.py download them. Their answer keys stay, so evaluate.py works straight away.
+data/cord_*/*.jpg
+data/sroie_*/*.jpg
+data/gst_public/*.jpg
+!data/gst_public/reg_010.jpg
+data/downloads/
+# The phone's own photo files: they hold the place where they were taken
+data/photos_private/
+# The first 20-bill trial, not part of the results
+data/playground_20/
+runs/bills20_*
+runs_before_*/
+
+# My own recording notes
+submission/video_script.md

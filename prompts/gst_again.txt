@@ -1,0 +1,1 @@
+From this bill, give the supplier's GSTIN, the customer's GSTIN, the bill number, the bill date, the total before GST, the total GST and the amount payable, as JSON with the keys seller_gstin, buyer_gstin, invoice_no, date, taxable, tax, total. Mark anything you cannot read clearly.

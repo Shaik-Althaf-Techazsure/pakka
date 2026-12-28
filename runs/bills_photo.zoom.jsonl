@@ -1,0 +1,3 @@
+{"file": "P01.jpg", "field": "buyer_gstin", "reply": "{\"buyer_gstin\": null}", "tokens": [["{\"", -0.0007], ["buyer", -0.0004], ["_g", -0.0], ["stin", -0.0001], ["\":", -0.0], [" null", -0.1357], ["}", -0.0], ["<|im_end|>", 0.0]]}
+{"file": "P06.jpg", "field": "seller_gstin", "reply": "{\"seller_gstin\": null}", "tokens": [["{\"", -0.0011], ["seller", -0.0001], ["_g", -0.0], ["stin", -0.0001], ["\":", -0.0], [" null", -0.1392], ["}", -0.0], ["<|im_end|>", 0.0]]}
+{"file": "P06.jpg", "field": "buyer_gstin", "reply": "{\"buyer_gstin\": null}", "tokens": [["{\"", -0.0009], ["buyer", -0.0005], ["_g", -0.0], ["stin", -0.0001], ["\":", -0.0], [" null", -0.1543], ["}", -0.0], ["<|im_end|>", 0.0]]}

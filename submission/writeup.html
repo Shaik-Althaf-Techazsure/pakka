@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pakka: GST bills with (almost) no silent errors</title>
+<!-- Print to PDF: google-chrome --headless=new --no-pdf-header-footer --print-to-pdf=submission/writeup.pdf submission/writeup.html -->
+<style>
+@page { size: A4; margin: 14mm 16mm 13mm; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #191919; font: 9.4pt/1.4 "Noto Sans", "Open Sans", Arial, sans-serif; }
+h1 { font-size: 19pt; line-height: 1.15; margin: 0 0 1.2mm; letter-spacing: -.01em; }
+.by { color: #5c605c; font-size: 8.8pt; margin: 0 0 3.2mm; }
+h2 { font-size: 11.6pt; margin: 3.6mm 0 1mm; break-after: avoid; }
+p { margin: 0 0 1.6mm; }
+ul, ol { margin: 0 0 1.6mm; padding-left: 4.6mm; } li { margin: 0 0 .7mm; }
+.short { background: #eef3fa; border-radius: 1.6mm; padding: 2.6mm 3.4mm; margin: 0 0 1mm; }
+.short p { margin: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 8.8pt; line-height: 1.3; margin: 1mm 0 2mm; break-inside: avoid; }
+th, td { padding: .85mm 2mm .85mm 0; text-align: right; border-bottom: .2mm solid #d9dcd8; vertical-align: top; }
+th { color: #5c605c; font-weight: 600; white-space: nowrap; } th:first-child, td:first-child { text-align: left; }
+.two { display: grid; grid-template-columns: 86mm 1fr; gap: 7mm; align-items: start; }
+.two table { margin-top: .4mm; }
+img { display: block; width: 100%; margin: .5mm 0 1mm; }
+a { color: #1b64be; text-decoration: none; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.4pt; white-space: nowrap; }
+</style>
+</head>
+<body>
+<h1>Pakka: GST bills with (almost) no silent errors</h1>
+<p class="by">Patram Innovision Hackathon, Track 3 (Zero silent errors) · Shaik Althaf · Code: <a href="https://github.com/Shaik-Althaf-Techazsure/pakka">github.com/Shaik-Althaf-Techazsure/pakka</a></p>
+
+<div class="short"><p>On 105 deliberately hard GST bills, Patram 1.5 gave 687 values and 63 of them were wrong, with nothing to show which.
+Pakka keeps Patram as the only reader and adds checks written in ordinary code. It accepted 576 values, and <b>1 was wrong</b>.
+On 261 public GST bills made by someone else, wrong values fell from 142 to 2. Over all 826 test pages they fell from 268 to 11.
+On 20 phone photos of printed bills, they fell from 27 to 2.</p></div>
+
+<h2>Problem</h2>
+<p>Shops and accountants copy purchase bills into GST software. If one letter of a GSTIN or one digit of the tax is wrong, the
+purchase no longer matches the GST records, and the buyer's tax credit can be delayed. A document model reads bills quickly, but its
+wrong values look exactly like its right ones. So a person still has to check everything, and most of the time saved is lost. The
+useful question is not only how often the model is right, but <b>which values can be used without looking</b>.</p>
+
+<h2>Approach</h2>
+<p>Patram 1.5 does all the reading. Code then gives every value a status: <b>accept</b>, <b>review</b> with the reason, or
+<b>abstain</b> when the value is missing or cannot be read. It does not ask the model to judge itself:</p>
+<ol>
+<li><b>Proof from the bill.</b> The last character of a GSTIN is a check digit worked out from the other 14. Taxable value plus GST
+must give the total. On receipts, cash minus change must give the total.</li>
+<li><b>Token probability.</b> The probability of the value's least certain token, not what Patram says about it.</li>
+<li><b>Form.</b> The value must look like a GSTIN, bill number, date or amount.</li>
+<li><b>A second look.</b> When a check digit fails, we enlarge the top half of the bill and Patram reads that GSTIN again, with the server
+allowing only text shaped like a GSTIN. The new reading counts only if it passes the check digit and is close to the first. On the
+final GST bills this rescued 93 GSTINs, all correct.</li>
+<li><b>The right way up, for phone photos.</b> These are often saved sideways, and Patram then misreads GSTINs. If its
+average certainty is below 97%, it reads the page the other three ways up, and the most certain reading is kept.</li>
+</ol>
+<p>If the bill itself is wrong, such as a misprinted GSTIN or a total changed by pen, Pakka does not correct it but sends it to a person.
+A demo page shows each decision with its reason and exports only accepted or confirmed values.</p>
+
+<h2>How we tested</h2>
+<ul>
+<li><b>Separate pages for tuning and scoring.</b> Rules were chosen on 304 practice pages, then locked.</li>
+<li><b>Public sets (CC BY 4.0):</b> the full SROIE (361) and CORD (100, of which 99 can be scored) receipt tests, and 261 GST bills made
+by Divya52 on Hugging Face, some with Hindi or Kannada names or hidden instructions.</li>
+<li><b>Our own hard set:</b> 105 made-up GST bills with 18 kinds of problem, among them blur, shadow, creases, photocopies,
+smudges, torn-off dates, totals changed by pen, missing values, and printed instructions to cheat.</li>
+<li><b>Real phone photos:</b> 20 new printed bills. 14 photos are sideways or upside down, and one cuts off the bill.</li>
+<li><b>Repeatable:</b> <code>python3 evaluate.py</code> scores Patram's saved replies in seconds without a GPU. <code>run_all.sh --fresh</code> reads every page again (about 5¼ hours on a 24 GB L4).</li>
+</ul>
+
+<h2>Results</h2>
+<table>
+<tr><th>Final pages</th><th>Values</th><th>Patram alone:<br>wrong / accepted</th><th>With the checks:<br>wrong / accepted</th><th>Error rate,<br>95%&nbsp;range</th><th>Sent to a person<br>or left blank</th></tr>
+<tr><td>105 hard GST bills (ours)</td><td>735</td><td>63 / 687 (9.2%)</td><td><b>1 / 576 (0.2%)</b></td><td>0.0 to 1.0%</td><td>22%</td></tr>
+<tr><td>261 GST bills by others (public)</td><td>1,827</td><td>142 / 1,822 (7.8%)</td><td><b>2 / 1,752 (0.1%)</b></td><td>0.0 to 0.4%</td><td>4%</td></tr>
+<tr><td>361 SROIE receipts (public)</td><td>1,083</td><td>54 / 1,082 (5.0%)</td><td><b>6 / 807 (0.7%)</b></td><td>0.3 to 1.6%</td><td>25%</td></tr>
+<tr><td>99 CORD receipts (public)</td><td>338</td><td>9 / 317 (2.8%)</td><td><b>2 / 268 (0.7%)</b></td><td>0.1 to 2.7%</td><td>21%</td></tr>
+<tr><td>20 phone photos of bills (ours)</td><td>140</td><td>27 / 140 (19.3%)</td><td><b>2 / 133 (1.5%)</b></td><td>0.2 to 5.3%</td><td>5%</td></tr>
+</table>
+<p>Step 5 was chosen on the practice bills, before Patram read any photo. Without it, the checks accept 110 photo values, 1 wrong.
+It is off for other bills: on the 105 hard bills it adds 3 wrong values, all on one very blurred bill.</p>
+<p>As the threshold on token probability gets stricter, fewer values are accepted (left) and fewer of those are wrong (down). On the
+GST bills and SROIE, the checks let us accept more values at the same error rate.</p>
+<img src="../results/trade_off.png" alt="Error rate against the share of values accepted, for token probability alone and for all checks, on the four sets">
+<div class="two">
+<table>
+<tr><th>On the 105 GST bills</th><th>Accepted</th><th>Wrong</th></tr>
+<tr><td>Ask Patram how confident it is</td><td>659</td><td>78</td></tr>
+<tr><td>Ask again in other words</td><td>646</td><td>42</td></tr>
+<tr><td>Compare with a full transcription</td><td>648</td><td>31</td></tr>
+<tr><td>Token probability of 0.9 or more</td><td>471</td><td>6</td></tr>
+<tr><td><b>All our checks</b></td><td><b>576</b></td><td><b>1</b></td></tr>
+</table>
+<div>
+<p><b>Asking the model about itself does not work.</b> Asked again, it repeated 42 of its 63 mistakes. Asked how confident it was, it let 78 wrong values through.
+Checks that come from the bill work much better.</p>
+<p><b>For the user,</b> 159 of 735 values on these hard bills need a person, instead of all 735. Reading the values takes about
+3.5 seconds a page on an L4 with four pages at a time: 1,000 pages an hour, for about ₹43.</p>
+</div>
+</div>
+
+<h2>Training Patram on GST bills</h2>
+<div class="two">
+<table>
+<tr><th>Wrong / accepted</th><th>As released</th><th>Trained</th></tr>
+<tr><td>Public GST bills, Patram alone</td><td>142 / 1,822</td><td><b>92 / 1,822</b></td></tr>
+<tr><td>the same, with the checks</td><td><b>2 / 1,752</b></td><td>3 / 1,744</td></tr>
+<tr><td>Our GST bills, Patram alone</td><td>63 / 687</td><td><b>37 / 695</b></td></tr>
+<tr><td>the same, with the checks</td><td>1 / 576</td><td><b>0 / 606</b></td></tr>
+</table>
+<div>
+<p>Most mistakes are misread GSTINs, so we trained a small add-on (LoRA) on 861 new made-up bills, in one hour on the L4. On bills from a
+source it never saw, it makes <b>35% fewer mistakes</b>. With the checks on, there is little left to gain, so Pakka still uses Patram as
+released, and the trained add-on is optional.</p>
+</div>
+</div>
+
+<h2>Failures</h2>
+<p>We looked at all 11 accepted values that do not match the answer key. <b>6 are real mistakes.</b> On our bill 096, Patram read a 6 as a 5
+on a poor photocopy and also filed the tax under the wrong name, so the sum was never checked. On two public GST bills it counted the
+rounding as tax, 16 and 28 paise too high. Three receipts have a wrong printed amount in a field. <b>2 are shop names</b> copied with an extra branch code. <b>3 are errors in the public answer key</b>, but we still count
+them against us. Other limits:</p>
+<ul>
+<li>A wrong value that is well formed, read confidently and not covered by a sum will still get through.</li>
+<li>The GSTIN check digit has a blind spot: it misses many swaps, such as <code>GGHGH</code> read as <code>GGGHG</code> on one phone photo.</li>
+<li>The tool is cautious: 68 of the 128 values sent for review on our hard bills were in fact correct.</li>
+<li>On CORD the checks are only slightly better than token probability alone: no sum covers 130 of its 317 values.</li>
+<li>On the photo that cuts off the bill, a cut-off bill number was accepted. The other four cut-off values were not.</li>
+</ul>
+
+<h2>Next steps</h2>
+<ul>
+<li>Check that CGST equals SGST, and that the item lines add up to the taxable value. This should catch all 3 mistakes
+in the first two rows of the table. We saw it only after scoring, so it is not in these results.</li>
+<li>Test more phone photos, worn paper, handwritten bills and bills fully in Indian languages, and measure the time saved.</li>
+</ul>
+<p style="font-size:8.6pt;color:#5c605c;margin-top:2.4mm">Reused work: the GST rules, the item list and three bill layouts come from the author's earlier project,
+<a href="https://github.com/Shaik-Althaf-Techazsure/gst-saathi">GST Saathi</a> (Apache 2.0). Everything else was made for this hackathon.
+Every business, GSTIN and amount on our bills is made up.</p>
+</body>
+</html>

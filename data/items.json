@@ -1,0 +1,9386 @@
+[
+{
+"entry_id": "9/2025/I/4",
+"name": "Milk and cream, concentrated",
+"hsn": "0402",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/14",
+"name": "Skins and other parts of birds",
+"hsn": "0505",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/26",
+"name": "Dried dates, figs, mangoes",
+"hsn": "0804",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/33",
+"name": "Coffee roasted",
+"hsn": "0901",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/41",
+"name": "Fennel, cumin seeds (spice)",
+"hsn": "0909",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/51",
+"name": "Wheat flour, packed & labelled",
+"hsn": "1101",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/52",
+"name": "Maize flour, packed & labelled",
+"hsn": "1102",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/66",
+"name": "Sunflower seeds (not for sowing)",
+"hsn": "1206",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/90",
+"name": "Coconut, palm kernel or babassu",
+"hsn": "1513",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/91",
+"name": "Rape, colza or mustard oil",
+"hsn": "1514",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/102",
+"name": "Extracts and juices of meat, fish",
+"hsn": "1603",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/110",
+"name": "Sugar confectionary",
+"hsn": "1704",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/133",
+"name": "Fruit or nut juices and vegetable",
+"hsn": "2009",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/147",
+"name": "Ice and snow",
+"hsn": "22019010",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/155",
+"name": "Rice bran",
+"hsn": "2302",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/166",
+"name": "Natural sands of all kinds",
+"hsn": "2505",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/180",
+"name": "Granite crude or roughly trimmed",
+"hsn": "25161100",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/188",
+"name": "Asbestos",
+"hsn": "2524",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/201",
+"name": "Granulated slag",
+"hsn": "2618",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/205",
+"name": "Coke and semi coke of coal",
+"hsn": "2704",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/240",
+"name": "Mineral or chemical fertilisers",
+"hsn": "3104",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/245",
+"name": "Hair oil, shampoo",
+"hsn": "3305",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/246",
+"name": "Toothpaste",
+"hsn": "3306",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/250",
+"name": "Agarbatti, lobhan, dhoop batti",
+"hsn": "33074100",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/254",
+"name": "Gelatin sheets",
+"hsn": "3503",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/259",
+"name": "Photo film, exposed & developed",
+"hsn": "3706",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/271",
+"name": "Tyre for tractors",
+"hsn": "40117000",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/278",
+"name": "Raw hides and skins of bovine",
+"hsn": "4101",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/279",
+"name": "Raw skins of sheep or lambs",
+"hsn": "4102",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/294",
+"name": "Wood in chips or particles",
+"hsn": "4401",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/301",
+"name": "Casks, barrels, vats, tubs",
+"hsn": "4416",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/315",
+"name": "Wood pulp obtained",
+"hsn": "4705",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/339",
+"name": "Woven fabrics of other vegetable",
+"hsn": "5309",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/345",
+"name": "Waste of manmade fibres",
+"hsn": "5505",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/351",
+"name": "Nonwovens",
+"hsn": "5603",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/353",
+"name": "Metallised yarn",
+"hsn": "5605",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/359",
+"name": "Carpets and other textile floor",
+"hsn": "5702",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/373",
+"name": "Embroidery or zari articles",
+"hsn": "5809",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/376",
+"name": "Textile fabrics coated with gum",
+"hsn": "5901",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/377",
+"name": "Tyre cord fabric of high tenacity",
+"hsn": "5902",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/404",
+"name": "Tableware, kitchenware",
+"hsn": "6912",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/407",
+"name": "Glasses for corrective spectacles",
+"hsn": "701510",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/413",
+"name": "Sewing needles",
+"hsn": "7319",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/418",
+"name": "Brass kerosene pressure stove",
+"hsn": "74198030",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/422",
+"name": "Aircraft engines",
+"hsn": "84071000",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/428",
+"name": "Solar water heater and system",
+"hsn": "841912",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/431",
+"name": "Sprinklers",
+"hsn": "8424",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/443",
+"name": "Following parts of tractors namely",
+"hsn": "8708",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/454",
+"name": "Fender, hood, wrapper, grill, side",
+"hsn": "87089900",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/489",
+"name": "Medical lab analysis instruments",
+"hsn": "9027",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/491",
+"name": "Coir products",
+"hsn": "9404",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/I/492",
+"name": "Products wholly made of quilted",
+"hsn": "9404",
+"rate": 5.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/54",
+"name": "Pigments dispersed in non-aqueous",
+"hsn": "3212",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/71",
+"name": "Modelling pastes",
+"hsn": "3407",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/75",
+"name": "Prepared glues and other prepared",
+"hsn": "3506",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/99",
+"name": "Prepared rubber accelerators",
+"hsn": "3812",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/100",
+"name": "Preparations and charges",
+"hsn": "3813",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/109",
+"name": "Industrial monocarboxylic fatty",
+"hsn": "3823",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/116",
+"name": "Waste, parings and scrap",
+"hsn": "3915",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/138",
+"name": "Retreaded or used pneumatic tyres",
+"hsn": "4012",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/143",
+"name": "Hard rubber in all forms",
+"hsn": "4017",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/144",
+"name": "Saddlery and harness",
+"hsn": "4201",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/148",
+"name": "Articles of gut, of goldbeater’s",
+"hsn": "4206",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/156",
+"name": "Wood continuously shaped",
+"hsn": "4409",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/157",
+"name": "Particle board, oriented strand",
+"hsn": "4410",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/161",
+"name": "Wooden frames for paintings",
+"hsn": "4414",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/193",
+"name": "Printed or illustrated postcards",
+"hsn": "4909",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/194",
+"name": "Calendars of any kind, printed",
+"hsn": "4910",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/202",
+"name": "Waterproof footwear with outer",
+"hsn": "6401",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/204",
+"name": "Footwear with outer soles",
+"hsn": "6403",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/231",
+"name": "Articles of stone",
+"hsn": "6815",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/238",
+"name": "Ceramic flags and paving, hearth",
+"hsn": "6907",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/244",
+"name": "Drawn glass and blown glass",
+"hsn": "7004",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/246",
+"name": "Glass of heading 7003, 7004",
+"hsn": "70060000",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/251",
+"name": "Glass envelopes, open, and glass",
+"hsn": "7011",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/258",
+"name": "Glass fibres and articles",
+"hsn": "7019",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/261",
+"name": "Ferro-alloys",
+"hsn": "7202",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/274",
+"name": "Wire of stainless steel",
+"hsn": "7223",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/279",
+"name": "Sheet piling of iron or steel",
+"hsn": "7301",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/280",
+"name": "Railway or tramway track",
+"hsn": "7302",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/285",
+"name": "Tube or pipe fittings, of iron",
+"hsn": "7307",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/293",
+"name": "Chain and parts thereof, of iron",
+"hsn": "7315",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/325",
+"name": "Nickel powders and flakes",
+"hsn": "7504",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/326",
+"name": "Nickel bars, rods, profiles",
+"hsn": "7505",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/332",
+"name": "Aluminium powders and flakes",
+"hsn": "7603",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/353",
+"name": "Zinc bars, rods, profiles and wire",
+"hsn": "7904",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/356",
+"name": "Unwrought tin",
+"hsn": "8001",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/357",
+"name": "Tin waste and scrap",
+"hsn": "8002",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/362",
+"name": "Hand saws",
+"hsn": "8202",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/372",
+"name": "Razors and razor blades",
+"hsn": "8212",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/388",
+"name": "Nuclear reactors",
+"hsn": "8401",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/392",
+"name": "Producer gas or water gas",
+"hsn": "8405",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/405",
+"name": "Furnace burners for liquid fuel",
+"hsn": "8416",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/465",
+"name": "Moulding boxes for metal foundry",
+"hsn": "8480",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/480",
+"name": "Electric accumulators",
+"hsn": "8507",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/482",
+"name": "Electro-mechanical domestic",
+"hsn": "8509",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/510",
+"name": "Parts suitable for use",
+"hsn": "8538",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/515",
+"name": "Electrical machines and apparatus",
+"hsn": "8543",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/541",
+"name": "Special purpose motor vehicles",
+"hsn": "8705",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/543",
+"name": "Bodies, for the motor vehicles",
+"hsn": "8707",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/546",
+"name": "Motorcycle up to 350 cc",
+"hsn": "8711",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/551",
+"name": "Parachutes and rotochutes",
+"hsn": "8804",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/560",
+"name": "Photographic cameras",
+"hsn": "9006",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/567",
+"name": "Direction finding compasses",
+"hsn": "9014",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/570",
+"name": "Drawing, marking-out",
+"hsn": "9017",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/575",
+"name": "Flow / level measuring instrument",
+"hsn": "9026",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/576",
+"name": "Chemical analysis instrument",
+"hsn": "9027",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/582",
+"name": "Parts and accessories",
+"hsn": "9033",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/588",
+"name": "Time of day recording apparatus",
+"hsn": "9106",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/604",
+"name": "Military weapons",
+"hsn": "9301",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/607",
+"name": "Parts and accessories of articles",
+"hsn": "9305",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/611",
+"name": "Medical, surgical, dental",
+"hsn": "9402",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/623",
+"name": "Brushes, hand operated mechanical",
+"hsn": "9603",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/628",
+"name": "Date, sealing or numbering stamps",
+"hsn": "9611",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/II/630",
+"name": "Cigarette lighters",
+"hsn": "9613",
+"rate": 18.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/III/3",
+"name": "Caffeinated beverages",
+"hsn": "22029991",
+"rate": 40.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/III/9",
+"name": "Aircrafts for personal use",
+"hsn": "8802",
+"rate": 40.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "9/2025/III/78",
+"name": "Revolvers and pistols",
+"hsn": "9302",
+"rate": 40.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/4",
+"name": "Live sheep and goat",
+"hsn": "0104",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/29",
+"name": "Onions, shallots, garlic, leeks",
+"hsn": "0703",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/31",
+"name": "Lettuce and chicory, fresh",
+"hsn": "0705",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/58",
+"name": "Unprocessed green leaves of tea",
+"hsn": "0902",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/66",
+"name": "Maize, loose (not packed)",
+"hsn": "1005",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/74",
+"name": "Potato flour, loose",
+"hsn": "1105",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/81",
+"name": "Rape seeds for sowing",
+"hsn": "1205",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/85",
+"name": "Hop cones, fresh",
+"hsn": "1210",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/99",
+"name": "Pappad",
+"hsn": "1905",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/102",
+"name": "Prasadam supplied by religious",
+"hsn": "2106",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/105",
+"name": "Aquatic feed including shrimp feed",
+"hsn": "2301",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/115",
+"name": "All types of contraceptives",
+"hsn": "3006",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/119",
+"name": "Plastic bangles",
+"hsn": "3926",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/123",
+"name": "Wood charcoal",
+"hsn": "4402",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/130",
+"name": "Exercise book, graph book",
+"hsn": "4820",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/140",
+"name": "Silk waste",
+"hsn": "5003",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/155",
+"name": "Agricultural implements manually",
+"hsn": "8201",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/158",
+"name": "Handloom",
+"hsn": "8446",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "19/2025/II/4A",
+"name": "Biris",
+"hsn": "24031921",
+"rate": 18.0,
+"prev": 28.0,
+"split": "final"
+},
+{
+"entry_id": "19/2025/III/14",
+"name": "Pan masala",
+"hsn": "21069020",
+"rate": 40.0,
+"prev": 28.0,
+"split": "final"
+},
+{
+"entry_id": "19/2025/III/15",
+"name": "Tobacco refuse",
+"hsn": "2401",
+"rate": 40.0,
+"prev": 28.0,
+"split": "final"
+},
+{
+"entry_id": "19/2025/III/16",
+"name": "Cigars, cheroots, cigarillos",
+"hsn": "2402",
+"rate": 40.0,
+"prev": 28.0,
+"split": "final"
+},
+{
+"entry_id": "19/2025/III/18",
+"name": "Products containing tobacco",
+"hsn": "24041100",
+"rate": 40.0,
+"prev": 28.0,
+"split": "final"
+},
+{
+"entry_id": "19/2025/III/19",
+"name": "Products containing tobacco",
+"hsn": "24041900",
+"rate": 40.0,
+"prev": 28.0,
+"split": "final"
+},
+{
+"entry_id": "02/2026/I/272A",
+"name": "Retreaded tractor tyres",
+"hsn": "4012",
+"rate": 5.0,
+"prev": 18.0,
+"split": "final"
+},
+{
+"entry_id": "03/2026/EXEMPT/87A",
+"name": "Psyllium seeds",
+"hsn": "12119013",
+"rate": 0.0,
+"prev": null,
+"split": "final"
+},
+{
+"entry_id": "10/2025/EXEMPT/1",
+"name": "Live asses, mules and hinnies",
+"hsn": "0101",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/100",
+"name": "Khakhra",
+"hsn": "1905",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/101",
+"name": "Tender coconut water",
+"hsn": "20098990",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/103",
+"name": "Water",
+"hsn": "2201",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/104",
+"name": "Non-alcoholic toddy, neera",
+"hsn": "2201",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/106",
+"name": "De-oiled rice bran",
+"hsn": "2306",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/107",
+"name": "Cotton seed oil cake",
+"hsn": "2306",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/108",
+"name": "Husk of pulses including chilka",
+"hsn": "2302",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/109",
+"name": "Salt and pure sodium chloride",
+"hsn": "2501",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/11",
+"name": "Live fish",
+"hsn": "0301",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/111",
+"name": "Electrical energy",
+"hsn": "27160000",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/112",
+"name": "Dicalcium phosphate of animal feed",
+"hsn": "2835",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/114",
+"name": "Human blood and its components",
+"hsn": "3002",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/117",
+"name": "Kajal, kumkum, bindi, sindur, alta",
+"hsn": "3304",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/118",
+"name": "Municipal waste, sewage sludge",
+"hsn": "3825",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/12",
+"name": "Fish, fresh or chilled",
+"hsn": "0302",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/120",
+"name": "Condoms and contraceptives",
+"hsn": "4014",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/121",
+"name": "Erasers",
+"hsn": "4016",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/122",
+"name": "Firewood or fuel wood",
+"hsn": "4401",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/127",
+"name": "Judicial, non-judicial stamp",
+"hsn": "4802",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/128",
+"name": "Uncoated paper and paperboard",
+"hsn": "4802",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/129",
+"name": "Postal items, like envelope, post",
+"hsn": "4817",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/131",
+"name": "Rupee notes or coins when sold",
+"hsn": "4907",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/132",
+"name": "Printed books",
+"hsn": "4901",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/133",
+"name": "Newspapers, journals",
+"hsn": "4902",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/134",
+"name": "Children’s picture, drawing",
+"hsn": "4903",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/135",
+"name": "Music, printed or in manuscript",
+"hsn": "49040000",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/136",
+"name": "Maps and hydrographic or similar",
+"hsn": "4905",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/137",
+"name": "Duty credit scrips",
+"hsn": "4907",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/138",
+"name": "Silkworm laying, cocoon",
+"hsn": "5001",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/139",
+"name": "Raw silk",
+"hsn": "5002",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/141",
+"name": "Wool",
+"hsn": "5101",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/142",
+"name": "Fine or coarse animal hair",
+"hsn": "5102",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/143",
+"name": "Waste of wool or of fine or coarse",
+"hsn": "5103",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/146",
+"name": "Jute fibres, raw or processed but",
+"hsn": "5303",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/147",
+"name": "Coconut, coir fibre",
+"hsn": "5305",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/15",
+"name": "Fresh milk and pasteurised milk",
+"hsn": "0401",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/150",
+"name": "Human hair, dressed, thinned",
+"hsn": "6703",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/151",
+"name": "Earthen pot and clay lamps",
+"hsn": "69120040",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/153",
+"name": "Glass bangles",
+"hsn": "7018",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/154",
+"name": "Bangles of lac/shellac",
+"hsn": "7117",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/156",
+"name": "Pencil sharpeners",
+"hsn": "8214",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/157",
+"name": "Charkha for hand spinning of yarns",
+"hsn": "8445",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/159",
+"name": "Spacecraft and suborbital",
+"hsn": "88026000",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/16",
+"name": "Curd, lassi, butter milk",
+"hsn": "0403",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/160",
+"name": "Hearing aids",
+"hsn": "9021",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/162",
+"name": "Muddhas made of sarkanda, brooms",
+"hsn": "9603",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/163",
+"name": "Pencils, crayons, pastels, drawing",
+"hsn": "9608",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/164",
+"name": "Slates",
+"hsn": "96100000",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/165",
+"name": "Sanitary towels or sanitary",
+"hsn": "96190010",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/166",
+"name": "Passenger baggage",
+"hsn": "9803",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/17",
+"name": "Chena or paneer",
+"hsn": "0406",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/18",
+"name": "Birds’ eggs, in shell, fresh",
+"hsn": "0407",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/19",
+"name": "Natural honey",
+"hsn": "0409",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/2",
+"name": "Live bovine animals",
+"hsn": "0102",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/20",
+"name": "Human hair, unworked",
+"hsn": "0501",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/25",
+"name": "Semen including frozen semen",
+"hsn": "0511",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/27",
+"name": "Potatoes, fresh or chilled",
+"hsn": "0701",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/28",
+"name": "Tomatoes, fresh or chilled",
+"hsn": "0702",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/3",
+"name": "Live swine",
+"hsn": "0103",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/30",
+"name": "Cabbages, cauliflowers, kohlrabi",
+"hsn": "0704",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/32",
+"name": "Carrots, turnips, salad beetroot",
+"hsn": "0706",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/33",
+"name": "Cucumbers and gherkins, fresh",
+"hsn": "0707",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/34",
+"name": "Leguminous vegetables, shelled",
+"hsn": "0708",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/36",
+"name": "Vegetables, frozen",
+"hsn": "0710",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/37",
+"name": "Vegetables provisionally preserved",
+"hsn": "0711",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/38",
+"name": "Dried vegetables, whole, cut",
+"hsn": "0712",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/39",
+"name": "Dried leguminous vegetables",
+"hsn": "0713",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/40",
+"name": "Manioc, arrowroot, salep",
+"hsn": "0714",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/41",
+"name": "Manioc, arrowroot, salep",
+"hsn": "0714",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/43",
+"name": "Coconuts, fresh or dried",
+"hsn": "0801",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/44",
+"name": "Brazil nuts, fresh",
+"hsn": "0801",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/46",
+"name": "Bananas",
+"hsn": "0803",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/47",
+"name": "Dates, figs, pineapples, avocados",
+"hsn": "0804",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/48",
+"name": "Citrus fruit, such as oranges",
+"hsn": "0805",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/49",
+"name": "Grapes, fresh",
+"hsn": "0806",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/5",
+"name": "Live poultry, that is to say",
+"hsn": "0105",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/50",
+"name": "Melons and papaws, fresh",
+"hsn": "0807",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/51",
+"name": "Apples, pears and quinces, fresh",
+"hsn": "0808",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/52",
+"name": "Apricots, cherries, peaches, plums",
+"hsn": "0809",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/54",
+"name": "Tamarind dried",
+"hsn": "0813",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/55",
+"name": "Peel of citrus fruit or melons",
+"hsn": "0814",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/57",
+"name": "Coffee beans",
+"hsn": "0901",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/59",
+"name": "Seeds of anise, badian, fennel",
+"hsn": "0909",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/60",
+"name": "Fresh ginger",
+"hsn": "09101110",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/61",
+"name": "Fresh turmeric",
+"hsn": "09103010",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/62",
+"name": "Wheat and meslin",
+"hsn": "1001",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/64",
+"name": "Barley",
+"hsn": "1003",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/65",
+"name": "Oats",
+"hsn": "1004",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/67",
+"name": "Rice",
+"hsn": "1006",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/68",
+"name": "Grain sorghum",
+"hsn": "1007",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/69",
+"name": "Buckwheat, millet and canary seed",
+"hsn": "1008",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/7",
+"name": "Meat of bovine animals, fresh",
+"hsn": "0201",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/70",
+"name": "Wheat or meslin flour",
+"hsn": "1101",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/71",
+"name": "Cereal flours other than of wheat",
+"hsn": "1102",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/72",
+"name": "Cereal groats, meal and pellets",
+"hsn": "1103",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/73",
+"name": "Cereal grains hulled",
+"hsn": "1104",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/75",
+"name": "Flour, meal, powder of the dried",
+"hsn": "1106",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/76",
+"name": "Guar meal",
+"hsn": "11061010",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/78",
+"name": "Soya beans",
+"hsn": "1201",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/79",
+"name": "Ground-nuts",
+"hsn": "1202",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/80",
+"name": "Linseed",
+"hsn": "1204",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/82",
+"name": "Sunflower seeds",
+"hsn": "1206",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/84",
+"name": "Seeds, fruit and spores",
+"hsn": "1209",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/86",
+"name": "Hop cones, neither ground",
+"hsn": "12101000",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/87",
+"name": "Plants and parts of plants",
+"hsn": "1211",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/88",
+"name": "Locust beans, seaweeds",
+"hsn": "1212",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/89",
+"name": "Cereal straw and husks, unprepared",
+"hsn": "1213",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/90",
+"name": "Swedes, mangolds, fodder roots",
+"hsn": "1214",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/91",
+"name": "Lac and shellac",
+"hsn": "1301",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/92",
+"name": "Sal leaves, siali leaves, sisal",
+"hsn": "1401",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/93",
+"name": "Betel leaves",
+"hsn": "14049040",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/94",
+"name": "Coconut shell, unworked",
+"hsn": "14049060",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/95",
+"name": "Vegetable materials",
+"hsn": "14049090",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/96",
+"name": "Jaggery of all types",
+"hsn": "1701",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/97",
+"name": "Food preparation of millet flour",
+"hsn": "1901",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "10/2025/EXEMPT/98",
+"name": "Puffed rice, commonly known",
+"hsn": "1904",
+"rate": 0.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/1",
+"name": "Live horses",
+"hsn": "01012100",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/10",
+"name": "Natural honey, pre-packaged",
+"hsn": "0409",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/100",
+"name": "Sausages and similar products",
+"hsn": "1601",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/103",
+"name": "Prepared or preserved fish",
+"hsn": "1604",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/104",
+"name": "Crustaceans, molluscs",
+"hsn": "1605",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/105",
+"name": "Cane or beet sugar and chemically",
+"hsn": "1701",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/106",
+"name": "Jaggery of all types",
+"hsn": "1701",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/107",
+"name": "Palmyra sugar, mishri, batasha",
+"hsn": "1702",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/109",
+"name": "Molasses",
+"hsn": "1703",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/11",
+"name": "Insects and other edible products",
+"hsn": "0410",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/111",
+"name": "Cocoa beans whole or broken, raw",
+"hsn": "1801",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/112",
+"name": "Cocoa shells, husks, skins",
+"hsn": "1802",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/113",
+"name": "Cocoa paste",
+"hsn": "1803",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/114",
+"name": "Cocoa butter, fat and oil",
+"hsn": "1804",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/115",
+"name": "Cocoa powder",
+"hsn": "1805",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/116",
+"name": "Chocolates and other food",
+"hsn": "1806",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/117",
+"name": "Mixes and doughs",
+"hsn": "19012000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/118",
+"name": "Food preparation of millet flour",
+"hsn": "1901",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/119",
+"name": "Seviyan",
+"hsn": "1902",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/12",
+"name": "Pigs’, hogs’ or boars’ bristles",
+"hsn": "0502",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/120",
+"name": "Tapioca and substitutes therefor",
+"hsn": "1903",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/121",
+"name": "Puffed rice, commonly known",
+"hsn": "1904",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/123",
+"name": "Pastry, cakes, biscuits",
+"hsn": "1905",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/124",
+"name": "Rusks, toasted bread and similar",
+"hsn": "19054000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/125",
+"name": "Vegetables, fruit, nuts",
+"hsn": "2001",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/126",
+"name": "Tomatoes prepared or preserved",
+"hsn": "2002",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/127",
+"name": "Mushrooms and truffles, prepared",
+"hsn": "2003",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/130",
+"name": "Vegetables, fruit, nuts",
+"hsn": "2006",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/131",
+"name": "Jams, fruit jellies, marmalades",
+"hsn": "2007",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/132",
+"name": "Fruit, nuts and other edible parts",
+"hsn": "2008",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/134",
+"name": "Tender coconut water, pre-packaged",
+"hsn": "20098990",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/135",
+"name": "Extracts, essences",
+"hsn": "210111",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/137",
+"name": "Roasted chicory and other roasted",
+"hsn": "210130",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/138",
+"name": "Yeasts",
+"hsn": "2102",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/140",
+"name": "Soups and broths and preparations",
+"hsn": "2104",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/141",
+"name": "Ice cream and other edible ice",
+"hsn": "21050000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/142",
+"name": "Texturised vegetable proteins",
+"hsn": "2106",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/143",
+"name": "Namkeens, bhujia, mixture, chabena",
+"hsn": "210690",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/144",
+"name": "Diabetic foods",
+"hsn": "21069091",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/145",
+"name": "Food preparations not elsewhere",
+"hsn": "2106",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/146",
+"name": "Waters",
+"hsn": "2201",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/148",
+"name": "Plant-based milk drinks, ready",
+"hsn": "220299",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/149",
+"name": "Soya milk drinks",
+"hsn": "22029910",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/15",
+"name": "Ivory, tortoise-shell, whalebone",
+"hsn": "0507",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/150",
+"name": "Fruit pulp or fruit juice based",
+"hsn": "22029921",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/151",
+"name": "Beverages containing milk",
+"hsn": "22029931",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/152",
+"name": "Ethyl alcohol supplied to oil",
+"hsn": "2207",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/153",
+"name": "Flours, meals and pellets, of meat",
+"hsn": "2301",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/154",
+"name": "Bran, sharps and other residues",
+"hsn": "2302",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/156",
+"name": "Residues of starch manufacture",
+"hsn": "2303",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/157",
+"name": "Oil-cake and other solid residues",
+"hsn": "2304",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/158",
+"name": "Oil-cake and other solid residues",
+"hsn": "2305",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/159",
+"name": "Oil-cake and other solid residues",
+"hsn": "2306",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/16",
+"name": "Coral and similar materials",
+"hsn": "0508",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/160",
+"name": "Wine lees",
+"hsn": "2307",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/161",
+"name": "Fish soluble paste",
+"hsn": "2309",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/162",
+"name": "Tobacco leave",
+"hsn": "2401",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/163",
+"name": "Unroasted iron pyrites",
+"hsn": "2502",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/164",
+"name": "Sulphur of all kinds",
+"hsn": "2503",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/165",
+"name": "Natural graphite",
+"hsn": "2504",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/167",
+"name": "Quartz",
+"hsn": "2506",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/168",
+"name": "Kaolin and other kaolinic clays",
+"hsn": "2507",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/17",
+"name": "Ambergris, castoreum, civet",
+"hsn": "0510",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/170",
+"name": "Chalk",
+"hsn": "2509",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/171",
+"name": "Natural calcium phosphates",
+"hsn": "2510",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/172",
+"name": "Natural barium sulphate",
+"hsn": "2511",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/173",
+"name": "Siliceous fossil meals and similar",
+"hsn": "2512",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/174",
+"name": "Pumice stone",
+"hsn": "2513",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/175",
+"name": "Slate",
+"hsn": "2514",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/176",
+"name": "Ecaussine and other calcareous",
+"hsn": "2515",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/177",
+"name": "Marble and travertine, crude",
+"hsn": "25151100",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/178",
+"name": "Marble and travertine blocks",
+"hsn": "25151210",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/179",
+"name": "Porphyry, basalt, sandstone",
+"hsn": "2516",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/18",
+"name": "Animal products not elsewhere",
+"hsn": "0511",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/181",
+"name": "Granite blocks",
+"hsn": "2516",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/182",
+"name": "Pebbles, gravel, broken or crushed",
+"hsn": "2517",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/183",
+"name": "Dolomite",
+"hsn": "2518",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/184",
+"name": "Natural magnesium carbonate",
+"hsn": "2519",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/185",
+"name": "Gypsum",
+"hsn": "2520",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/186",
+"name": "Limestone flux",
+"hsn": "2521",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/187",
+"name": "Quicklime, slaked lime",
+"hsn": "2522",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/189",
+"name": "Mica",
+"hsn": "2525",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/190",
+"name": "Natural steatite",
+"hsn": "2526",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/191",
+"name": "Natural borates and concentrates",
+"hsn": "2528",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/192",
+"name": "Feldspar",
+"hsn": "2529",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/193",
+"name": "Mineral substances not elsewhere",
+"hsn": "2530",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/194",
+"name": "Tungsten ores and concentrates",
+"hsn": "2611",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/195",
+"name": "Uranium or thorium ores",
+"hsn": "2612",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/196",
+"name": "Molybdenum ores and concentrates",
+"hsn": "2613",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/197",
+"name": "Titanium ores and concentrates",
+"hsn": "2614",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/198",
+"name": "Niobium, tantalum, vanadium",
+"hsn": "2615",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/199",
+"name": "Precious metal ores",
+"hsn": "2616",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/20",
+"name": "Dried leguminous vegetables",
+"hsn": "0713",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/202",
+"name": "Linz-donawitz slag",
+"hsn": "2619",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/203",
+"name": "Fly ash",
+"hsn": "2621",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/206",
+"name": "Coal gas, water gas, producer gas",
+"hsn": "2705",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/207",
+"name": "Kerosene oil pds, the following",
+"hsn": "2710",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/208",
+"name": "Liquefied propane and butane",
+"hsn": "27111200",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/209",
+"name": "Liquefied propane and butane",
+"hsn": "27111200",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/21",
+"name": "Manioc, arrowroot, salep",
+"hsn": "0714",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/212",
+"name": "Medical grade oxygen",
+"hsn": "28044010",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/213",
+"name": "Nuclear grade sodium",
+"hsn": "280511",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/214",
+"name": "Sulphuric acid",
+"hsn": "2807",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/215",
+"name": "Nitric acid",
+"hsn": "2808",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/216",
+"name": "Fertilizer grade phosphoric acid",
+"hsn": "2809",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/217",
+"name": "Ammonia",
+"hsn": "2814",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/218",
+"name": "Heavy water and other nuclear",
+"hsn": "2845",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/219",
+"name": "Medicinal grade hydrogen peroxide",
+"hsn": "2847",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/22",
+"name": "Cashew nuts",
+"hsn": "0801",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/220",
+"name": "Compressed air",
+"hsn": "2853",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/222",
+"name": "Gibberellic acid",
+"hsn": "380893",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/223",
+"name": "Natural menthol",
+"hsn": "29061110",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/224",
+"name": "Following goods from natural",
+"hsn": "29061110",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/23",
+"name": "Dried areca nuts",
+"hsn": "0802",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/230",
+"name": "Glands and other organs",
+"hsn": "3001",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/231",
+"name": "Animal blood prepared",
+"hsn": "3002",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/232",
+"name": "Animal or human blood vaccines",
+"hsn": "3002",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/233",
+"name": "Medicaments consisting of two",
+"hsn": "3003",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/234",
+"name": "Medicaments consisting of mixed",
+"hsn": "3004",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/235",
+"name": "Wadding, gauze, bandages",
+"hsn": "3005",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/236",
+"name": "Pharmaceutical goods specified",
+"hsn": "3006",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/238",
+"name": "Mineral or chemical fertilisers",
+"hsn": "3102",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/239",
+"name": "Mineral or chemical fertilisers",
+"hsn": "3103",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/24",
+"name": "Chestnuts, dried",
+"hsn": "0802",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/241",
+"name": "Mineral or chemical fertilisers",
+"hsn": "3105",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/243",
+"name": "Enzymatic preparations",
+"hsn": "3202",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/244",
+"name": "Talcum powder, face powder",
+"hsn": "3304",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/247",
+"name": "Tooth powder",
+"hsn": "33061010",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/248",
+"name": "Yarn used to clean between",
+"hsn": "33062000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/249",
+"name": "Shaving cream, shaving lotion",
+"hsn": "3307",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/251",
+"name": "Toilet soap in the form of bars",
+"hsn": "3401",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/252",
+"name": "Sulphonated castor oil, fish oil",
+"hsn": "3402",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/253",
+"name": "Candles, tapers and the like",
+"hsn": "3406",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/255",
+"name": "Dextrins and other modified",
+"hsn": "3505",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/257",
+"name": "Photographic plates and film",
+"hsn": "3701",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/258",
+"name": "Photographic plates and films",
+"hsn": "3705",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/261",
+"name": "Dolomite ramming mix",
+"hsn": "3816",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/262",
+"name": "Silicon wafers",
+"hsn": "3818",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/263",
+"name": "All diagnostic kits or reagents",
+"hsn": "3822",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/264",
+"name": "Bio-diesel supplied to oil",
+"hsn": "3826",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/265",
+"name": "Feeding bottles, plastic beads",
+"hsn": "3926",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/266",
+"name": "Natural rubber, balata",
+"hsn": "4001",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/267",
+"name": "Waste, parings or scrap of rubber",
+"hsn": "40040000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/268",
+"name": "Latex rubber thread",
+"hsn": "4007",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/269",
+"name": "Rear tractor tyres and rear",
+"hsn": "4011",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/27",
+"name": "Citrus fruit, such as oranges",
+"hsn": "0805",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/270",
+"name": "New pneumatic tyres, of rubber",
+"hsn": "40113000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/272",
+"name": "Pneumatic tyres or inner tubes",
+"hsn": "4011",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/273",
+"name": "Tube for tractor tyres",
+"hsn": "40139049",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/274",
+"name": "Nipples of feeding bottles",
+"hsn": "4014",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/275",
+"name": "Surgical rubber gloves or medical",
+"hsn": "4015",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/276",
+"name": "Rubber bands",
+"hsn": "4016",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/277",
+"name": "Waste or scrap of hard rubber",
+"hsn": "4017",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/28",
+"name": "Grapes, dried, and raisins",
+"hsn": "0806",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/281",
+"name": "Tanned or crust hides and skins",
+"hsn": "4104",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/282",
+"name": "Tanned or crust skins of sheep",
+"hsn": "4105",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/283",
+"name": "Tanned or crust hides and skins",
+"hsn": "4106",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/284",
+"name": "Leather further prepared after",
+"hsn": "4107",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/285",
+"name": "Leather further prepared after",
+"hsn": "4112",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/286",
+"name": "Leather further prepared after",
+"hsn": "4113",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/287",
+"name": "Chamois leather",
+"hsn": "4114",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/288",
+"name": "Composition leather with a basis",
+"hsn": "4115",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/289",
+"name": "Hand bags and shopping bags",
+"hsn": "42022220",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/29",
+"name": "Fruit and nuts, uncooked or cooked",
+"hsn": "0811",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/290",
+"name": "Hand bags and shopping bags",
+"hsn": "42022230",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/291",
+"name": "Gloves specially designed for use",
+"hsn": "4203",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/295",
+"name": "Hoopwood",
+"hsn": "4404",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/296",
+"name": "Wood wool",
+"hsn": "4405",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/297",
+"name": "Railway or tramway sleepers",
+"hsn": "4406",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/298",
+"name": "Sheets for veneering, for plywood",
+"hsn": "4408",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/299",
+"name": "Bamboo flooring",
+"hsn": "4409",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/30",
+"name": "Fruit and nuts, provisionally",
+"hsn": "0812",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/300",
+"name": "Packing cases, boxes, crates",
+"hsn": "4415",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/302",
+"name": "Tools, tool bodies, tool handles",
+"hsn": "4417",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/303",
+"name": "Bamboo wood building joinery",
+"hsn": "4418",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/304",
+"name": "Tableware and kitchenware of wood",
+"hsn": "4419",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/305",
+"name": "Wood marquetry and inlaid wood",
+"hsn": "4420",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/307",
+"name": "Natural cork, raw or simply",
+"hsn": "4501",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/308",
+"name": "Natural cork, debacked or roughly",
+"hsn": "45020000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/309",
+"name": "Articles of natural cork",
+"hsn": "4503",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/31",
+"name": "Fruit, dried",
+"hsn": "0813",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/310",
+"name": "Agglomerated cork and articles",
+"hsn": "4504",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/311",
+"name": "Manufactures of straw, of esparto",
+"hsn": "4601",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/312",
+"name": "Mechanical wood pulp",
+"hsn": "4701",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/313",
+"name": "Chemical wood pulp, soda",
+"hsn": "4703",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/314",
+"name": "Chemical wood pulp, sulphite",
+"hsn": "4704",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/316",
+"name": "Pulps of fibres derived",
+"hsn": "4706",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/317",
+"name": "Recovered waste or scrap of paper",
+"hsn": "4707",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/32",
+"name": "Peel of citrus fruit or melons",
+"hsn": "0814",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/320",
+"name": "Newsprint, in rolls or sheets",
+"hsn": "4801",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/321",
+"name": "Boxes, pouches, wallets",
+"hsn": "481730",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/322",
+"name": "Cartons, boxes and cases",
+"hsn": "481910",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/323",
+"name": "Paper pulp moulded trays",
+"hsn": "4823",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/324",
+"name": "Brochures, leaflets and similar",
+"hsn": "4901",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/325",
+"name": "Silk yarn",
+"hsn": "5004",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/326",
+"name": "Woven fabrics of silk or of silk",
+"hsn": "5007",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/327",
+"name": "Garneted stock of wool or of fine",
+"hsn": "5104",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/328",
+"name": "Wool and fine or coarse animal",
+"hsn": "5105",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/329",
+"name": "Yarn of wool or of animal hair",
+"hsn": "5106",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/330",
+"name": "Woven fabrics of wool or of animal",
+"hsn": "5111",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/331",
+"name": "Cotton and cotton waste",
+"hsn": "5201",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/332",
+"name": "Cotton sewing thread",
+"hsn": "5204",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/333",
+"name": "Cotton yarn",
+"hsn": "5205",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/334",
+"name": "Woven fabrics of cotton",
+"hsn": "5208",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/336",
+"name": "True hemp, raw or processed but",
+"hsn": "5302",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/340",
+"name": "Sewing thread of manmade filaments",
+"hsn": "5401",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/342",
+"name": "Woven fabrics of manmade textile",
+"hsn": "5407",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/343",
+"name": "Synthetic or artificial filament",
+"hsn": "5501",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/344",
+"name": "Synthetic or artificial staple",
+"hsn": "5503",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/346",
+"name": "Sewing thread of manmade staple",
+"hsn": "5508",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/347",
+"name": "Yarn of manmade staple fibres",
+"hsn": "5509",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/348",
+"name": "Woven fabrics of manmade staple",
+"hsn": "5512",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/349",
+"name": "Wadding of textile materials",
+"hsn": "5601",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/35",
+"name": "Maté",
+"hsn": "0903",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/350",
+"name": "Felt",
+"hsn": "5602",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/352",
+"name": "Rubber thread and cord, textile",
+"hsn": "5604",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/354",
+"name": "Gimped yarn, and strip",
+"hsn": "5606",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/355",
+"name": "Twine, cordage, ropes and cables",
+"hsn": "5607",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/356",
+"name": "Knotted netting of twine, cordage",
+"hsn": "5608",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/357",
+"name": "Articles of yarn, strip",
+"hsn": "5609",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/358",
+"name": "Carpets and other textile floor",
+"hsn": "5701",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/36",
+"name": "Pepper of the genus piper",
+"hsn": "0904",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/360",
+"name": "Carpets and other textile floor",
+"hsn": "5703",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/361",
+"name": "Carpets and other textile floor",
+"hsn": "5704",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/363",
+"name": "Coir mats, matting, floor covering",
+"hsn": "5702",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/365",
+"name": "Terry towelling and similar woven",
+"hsn": "5802",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/366",
+"name": "Gauze",
+"hsn": "5803",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/367",
+"name": "Tulles and other net fabrics",
+"hsn": "5804",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/368",
+"name": "Hand-woven tapestries of the type",
+"hsn": "5805",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/369",
+"name": "Narrow woven fabrics",
+"hsn": "5806",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/37",
+"name": "Vanilla",
+"hsn": "0905",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/370",
+"name": "Labels, badges and similar",
+"hsn": "5807",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/371",
+"name": "Braids in the piece",
+"hsn": "5808",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/372",
+"name": "Woven fabrics of metal thread",
+"hsn": "5809",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/374",
+"name": "Embroidery in the piece, in strips",
+"hsn": "5810",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/375",
+"name": "Quilted textile products",
+"hsn": "5811",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/378",
+"name": "Textile fabrics impregnated",
+"hsn": "5903",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/379",
+"name": "Linoleum",
+"hsn": "5904",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/38",
+"name": "Cinnamon and cinnamon-tree flowers",
+"hsn": "0906",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/380",
+"name": "Textile wall coverings",
+"hsn": "5905",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/381",
+"name": "Rubberised textile fabrics",
+"hsn": "5906",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/382",
+"name": "Textile fabrics otherwise",
+"hsn": "5907",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/383",
+"name": "Textile wicks, woven, plaited",
+"hsn": "5908",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/384",
+"name": "Textile hose piping and similar",
+"hsn": "5909",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/385",
+"name": "Transmission or conveyor belts",
+"hsn": "5910",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/386",
+"name": "Textile products and articles",
+"hsn": "5911",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/39",
+"name": "Cloves",
+"hsn": "0907",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/391",
+"name": "Worn clothing and other worn",
+"hsn": "6309",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/393",
+"name": "Textile caps",
+"hsn": "6501",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/394",
+"name": "Hats or made up from lace",
+"hsn": "6505",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/395",
+"name": "Umbrellas and sun umbrellas",
+"hsn": "6601",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/396",
+"name": "Whips, riding-crops and the like",
+"hsn": "6602",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/397",
+"name": "Walking-sticks including seat",
+"hsn": "66020000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/398",
+"name": "Parts, trimmings and accessories",
+"hsn": "6603",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/399",
+"name": "Skins and other parts of birds",
+"hsn": "6701",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/40",
+"name": "Nutmeg, mace and cardamoms",
+"hsn": "0908",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/401",
+"name": "Statues, statuettes, pedestals",
+"hsn": "6802",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/402",
+"name": "Pots, jars and similar articles",
+"hsn": "6909",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/403",
+"name": "Tableware, kitchenware",
+"hsn": "6911",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/405",
+"name": "Statues and other ornamental",
+"hsn": "6913",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/406",
+"name": "Cullet or other waste or scrap",
+"hsn": "7001",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/408",
+"name": "Glass beads",
+"hsn": "7018",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/409",
+"name": "Globes for lamps and lanterns",
+"hsn": "7020",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/410",
+"name": "Mathematical boxes, geometry boxes",
+"hsn": "7310",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/411",
+"name": "Milk cans made of iron, steel",
+"hsn": "7310",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/412",
+"name": "Animal shoe nails",
+"hsn": "7317",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/414",
+"name": "Kerosene burners, kerosene stoves",
+"hsn": "7321",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/415",
+"name": "Solar cookers",
+"hsn": "7321",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/416",
+"name": "Table, kitchen or other household",
+"hsn": "7323",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/417",
+"name": "Table, kitchen or other household",
+"hsn": "7418",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/419",
+"name": "Table, kitchen or other household",
+"hsn": "7615",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/42",
+"name": "Ginger other than fresh ginger",
+"hsn": "0910",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/420",
+"name": "Bells, gongs and the like",
+"hsn": "8306",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/421",
+"name": "Fuel elements, non-irradiated",
+"hsn": "8401",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/423",
+"name": "Fixed speed diesel engines",
+"hsn": "8408",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/424",
+"name": "Agricultural diesel engine",
+"hsn": "84082020",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/425",
+"name": "Hand pumps and parts",
+"hsn": "8413",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/426",
+"name": "Hydraulic pumps for tractors",
+"hsn": "84138190",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/429",
+"name": "Hand operated rubber roller",
+"hsn": "8420",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/43",
+"name": "Wheat and meslin, pre-packaged",
+"hsn": "1001",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/430",
+"name": "Nozzles for drip irrigation",
+"hsn": "8424",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/432",
+"name": "Agricultural, horticultural",
+"hsn": "8432",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/433",
+"name": "Harvesting or threshing machinery",
+"hsn": "8433",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/435",
+"name": "Sewing machines",
+"hsn": "8452",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/436",
+"name": "Composting machines",
+"hsn": "8479",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/438",
+"name": "Charger or charging station",
+"hsn": "8504",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/439",
+"name": "Two-way radio used by defence",
+"hsn": "852560",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/44",
+"name": "Rye, pre-packaged and labelled",
+"hsn": "1002",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/442",
+"name": "Tractors",
+"hsn": "8701",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/444",
+"name": "Bumpers and parts",
+"hsn": "87081010",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/445",
+"name": "Brakes assembly and its parts",
+"hsn": "87083000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/446",
+"name": "Gear boxes and parts",
+"hsn": "87084000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/447",
+"name": "Transaxles and its parts",
+"hsn": "87085000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/448",
+"name": "Road wheels and parts",
+"hsn": "87087000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/449",
+"name": "Radiator assembly for tractors",
+"hsn": "87089100",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/45",
+"name": "Barley, pre-packaged and labelled",
+"hsn": "1003",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/450",
+"name": "Silencer assembly for tractors",
+"hsn": "87089200",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/451",
+"name": "Clutch assembly and its parts",
+"hsn": "87089300",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/452",
+"name": "Steering wheels and its parts",
+"hsn": "87089400",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/453",
+"name": "Hydraulic and its parts",
+"hsn": "87089900",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/455",
+"name": "Tanks and other armoured fighting",
+"hsn": "8710",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/456",
+"name": "Bicycles and other cycles",
+"hsn": "8712",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/457",
+"name": "Carriages for disabled persons",
+"hsn": "8713",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/458",
+"name": "Parts and accessories of bicycles",
+"hsn": "8714",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/459",
+"name": "Parts and accessories of carriage",
+"hsn": "871420",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/46",
+"name": "Oats, pre-packaged and labelled",
+"hsn": "1004",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/460",
+"name": "Self-loading or self-unloading",
+"hsn": "87162000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/461",
+"name": "Hand propelled vehicles",
+"hsn": "871680",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/464",
+"name": "Unmanned aircraft",
+"hsn": "8806",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/465",
+"name": "Parts of goods of heading 8802",
+"hsn": "8807",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/466",
+"name": "Cruise ships, excursion boats",
+"hsn": "8901",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/467",
+"name": "Fishing vessels",
+"hsn": "8902",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/468",
+"name": "Tugs and pusher craft",
+"hsn": "8904",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/469",
+"name": "Light-vessels, fire-floats",
+"hsn": "8905",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/47",
+"name": "Maize, pre-packaged and labelled",
+"hsn": "1005",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/48",
+"name": "Rice, pre-packaged and labelled",
+"hsn": "1006",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/480",
+"name": "Contact lenses",
+"hsn": "9001",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/481",
+"name": "Frames and mountings",
+"hsn": "9003",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/482",
+"name": "Spectacles, corrective",
+"hsn": "9004",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/483",
+"name": "Instruments and appliances",
+"hsn": "9018",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/484",
+"name": "Mechano-therapy appliances",
+"hsn": "9019",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/486",
+"name": "Orthopaedic appliances",
+"hsn": "9021",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/487",
+"name": "Apparatus based on the use",
+"hsn": "9022",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/488",
+"name": "Thermometers for medical",
+"hsn": "9025",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/49",
+"name": "Grain sorghum, pre-packaged",
+"hsn": "1007",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/490",
+"name": "Furniture wholly made of bamboo",
+"hsn": "9403",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/493",
+"name": "Cotton quilts of sale value",
+"hsn": "9404",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/494",
+"name": "Aircraft seats",
+"hsn": "94011000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/495",
+"name": "Hurricane lanterns, kerosene lamp",
+"hsn": "9405",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/496",
+"name": "Toy balloons made of natural",
+"hsn": "9503",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/497",
+"name": "Toys like tricycles, scooters",
+"hsn": "9503",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/498",
+"name": "Playing cards, chess board, carom",
+"hsn": "9504",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/499",
+"name": "Sports goods other than articles",
+"hsn": "9506",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/5",
+"name": "Yoghurt",
+"hsn": "0403",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/50",
+"name": "Buckwheat, millet and canary seed",
+"hsn": "1008",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/500",
+"name": "Fishing hooks",
+"hsn": "9507",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/501",
+"name": "Fishing rods, and other line",
+"hsn": "9507",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/502",
+"name": "Worked ivory, bone, tortoise",
+"hsn": "9601",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/503",
+"name": "Broomsticks",
+"hsn": "9603",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/504",
+"name": "Tooth brushes",
+"hsn": "96032100",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/505",
+"name": "Slide fasteners and parts",
+"hsn": "9607",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/506",
+"name": "Combs, hair-slides and the like",
+"hsn": "9615",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/508",
+"name": "Paintings, drawings and pastels",
+"hsn": "9701",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/509",
+"name": "Original engravings, prints",
+"hsn": "9702",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/510",
+"name": "Original sculptures and statuary",
+"hsn": "9703",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/511",
+"name": "Postage or revenue stamps",
+"hsn": "9704",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/512",
+"name": "Collections and collectors’ pieces",
+"hsn": "9705",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/513",
+"name": "Antiques of an age exceeding one",
+"hsn": "9706",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/514",
+"name": "All drugs or medicines",
+"hsn": "9804",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/53",
+"name": "Cereal groats, meal and pellets",
+"hsn": "1103",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/54",
+"name": "Cereal grains otherwise worked",
+"hsn": "1104",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/55",
+"name": "Flour, meal, powder, flakes",
+"hsn": "1105",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/56",
+"name": "Flour, meal and powder",
+"hsn": "1106",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/57",
+"name": "Malt",
+"hsn": "1107",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/58",
+"name": "Starches",
+"hsn": "1108",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/59",
+"name": "Wheat gluten",
+"hsn": "11090000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/6",
+"name": "Whey",
+"hsn": "0404",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/61",
+"name": "Soya beans",
+"hsn": "1201",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/62",
+"name": "Ground-nuts",
+"hsn": "1202",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/63",
+"name": "Copra",
+"hsn": "1203",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/64",
+"name": "Linseed",
+"hsn": "1204",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/65",
+"name": "Rape or colza seeds",
+"hsn": "1205",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/68",
+"name": "Flour and meals of oil seeds",
+"hsn": "1208",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/69",
+"name": "Tamarind seeds meant for any use",
+"hsn": "1209",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/7",
+"name": "Butter and other fats and oils",
+"hsn": "0405",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/70",
+"name": "Hop cones, ground, powdered",
+"hsn": "12102000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/71",
+"name": "Plants and parts of plants",
+"hsn": "1211",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/72",
+"name": "Locust beans, seaweeds",
+"hsn": "1212",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/73",
+"name": "Natural gums, resins, gum-resins",
+"hsn": "1301",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/74",
+"name": "Vegetable saps and extracts",
+"hsn": "1302",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/75",
+"name": "Vegetable materials of a kind",
+"hsn": "1401",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/76",
+"name": "Vegetable products not elsewhere",
+"hsn": "1404",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/77",
+"name": "Mehendi paste in cones",
+"hsn": "1404",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/78",
+"name": "Pig fats and poultry fat",
+"hsn": "1501",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/79",
+"name": "Fats of bovine animals, sheep",
+"hsn": "1502",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/8",
+"name": "Cheese",
+"hsn": "0406",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/80",
+"name": "Lard stearin, lard oil, oleo",
+"hsn": "1503",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/81",
+"name": "Fats and oils and their fractions",
+"hsn": "1504",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/82",
+"name": "Wool grease and fatty substances",
+"hsn": "1505",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/84",
+"name": "Soya-bean oil and its fractions",
+"hsn": "1507",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/85",
+"name": "Ground-nut oil and its fractions",
+"hsn": "1508",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/86",
+"name": "Olive oil and its fractions",
+"hsn": "1509",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/88",
+"name": "Palm oil and its fractions",
+"hsn": "1511",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/89",
+"name": "Sunflower-seed, safflower",
+"hsn": "1512",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/9",
+"name": "Birds’ eggs",
+"hsn": "0408",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/93",
+"name": "Vegetable fats and oils",
+"hsn": "1516",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/94",
+"name": "Animal or microbial fats",
+"hsn": "1516",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/95",
+"name": "Margarine, linoxyn",
+"hsn": "1517",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/96",
+"name": "Animal, vegetable or microbial",
+"hsn": "1518",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/97",
+"name": "Glycerol, crude",
+"hsn": "15200000",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/98",
+"name": "Vegetable waxes, beeswax",
+"hsn": "1521",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/I/99",
+"name": "Degras, residues resulting",
+"hsn": "1522",
+"rate": 5.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/1",
+"name": "Artificial honey",
+"hsn": "1702",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/10",
+"name": "Iron ores and concentrates",
+"hsn": "2601",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/101",
+"name": "Organic composite solvents",
+"hsn": "3814",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/102",
+"name": "Reaction initiators, reaction",
+"hsn": "3815",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/103",
+"name": "Refractory cements, mortars",
+"hsn": "3816",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/104",
+"name": "Mixed alkylbenzenes and mixed",
+"hsn": "3817",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/105",
+"name": "Chemical elements doped for use",
+"hsn": "3818",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/106",
+"name": "Hydraulic brake fluids",
+"hsn": "3819",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/107",
+"name": "Anti-freezing preparations",
+"hsn": "3820",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/108",
+"name": "Prepared culture media",
+"hsn": "3821",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/11",
+"name": "Manganese ores and concentrates",
+"hsn": "2602",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/110",
+"name": "Prepared binders for foundry",
+"hsn": "3824",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/111",
+"name": "Residual products of the chemical",
+"hsn": "3825",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/112",
+"name": "Biodiesel",
+"hsn": "3826",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/113",
+"name": "Mixtures containing halogenated",
+"hsn": "3827",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/115",
+"name": "Ion exchangers based on polymers",
+"hsn": "3914",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/117",
+"name": "Monofilament of",
+"hsn": "3916",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/118",
+"name": "Tubes, pipes and hoses",
+"hsn": "3917",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/119",
+"name": "Floor coverings of plastics",
+"hsn": "3918",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/12",
+"name": "Copper ores and concentrates",
+"hsn": "2603",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/120",
+"name": "Self-adhesive plates, sheets",
+"hsn": "3919",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/123",
+"name": "Baths, shower-baths, sinks",
+"hsn": "3922",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/124",
+"name": "Articles for the conveyance",
+"hsn": "3923",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/125",
+"name": "Tableware, kitchenware",
+"hsn": "3924",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/126",
+"name": "Builders’ ware of plastics",
+"hsn": "3925",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/128",
+"name": "Synthetic rubber and factice",
+"hsn": "4002",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/129",
+"name": "Reclaimed rubber in primary forms",
+"hsn": "4003",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/13",
+"name": "Nickel ores and concentrates",
+"hsn": "2604",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/130",
+"name": "Powders and granules obtained",
+"hsn": "4004",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/131",
+"name": "Compounded rubber, unvulcanised",
+"hsn": "4005",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/133",
+"name": "Vulcanised rubber thread and cord",
+"hsn": "4007",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/134",
+"name": "Plates, sheets, strip, rods",
+"hsn": "4008",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/135",
+"name": "Tubes, pipes and hoses",
+"hsn": "4009",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/136",
+"name": "Conveyor or transmission belts",
+"hsn": "4010",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/137",
+"name": "New pneumatic tyres, of rubber",
+"hsn": "4011",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/139",
+"name": "Inner tubes of rubber",
+"hsn": "4013",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/14",
+"name": "Cobalt ores and concentrates",
+"hsn": "2605",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/140",
+"name": "Hygienic or pharmaceutical",
+"hsn": "4014",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/141",
+"name": "Articles of apparel and clothing",
+"hsn": "4015",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/145",
+"name": "Trunks, suit-cases, vanity-cases",
+"hsn": "4202",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/146",
+"name": "Articles of apparel and clothing",
+"hsn": "4203",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/149",
+"name": "Raw furskins",
+"hsn": "4301",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/15",
+"name": "Aluminium ores and concentrates",
+"hsn": "2606",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/150",
+"name": "Tanned or dressed furskins",
+"hsn": "4302",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/151",
+"name": "Articles of apparel, clothing",
+"hsn": "4303",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/152",
+"name": "Artificial fur and articles",
+"hsn": "4304",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/153",
+"name": "Wood in the rough",
+"hsn": "4403",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/154",
+"name": "Wood sawn or chipped",
+"hsn": "4407",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/155",
+"name": "Sheets for veneering, for plywood",
+"hsn": "4408",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/158",
+"name": "Fibre board of wood",
+"hsn": "4411",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/159",
+"name": "Plywood, veneered panels",
+"hsn": "4412",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/16",
+"name": "Lead ores and concentrates",
+"hsn": "2607",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/160",
+"name": "Densified wood, in blocks, plates",
+"hsn": "4413",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/162",
+"name": "Builders’ joinery and carpentry",
+"hsn": "4418",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/163",
+"name": "Wood paving blocks, articles",
+"hsn": "4421",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/165",
+"name": "Waste cork",
+"hsn": "4501",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/166",
+"name": "Chemical wood pulp, dissolving",
+"hsn": "4702",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/167",
+"name": "Uncoated paper and paperboard",
+"hsn": "4802",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/168",
+"name": "Toilet or facial tissue stock",
+"hsn": "4803",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/169",
+"name": "Uncoated kraft paper",
+"hsn": "4804",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/17",
+"name": "Zinc ores and concentrates",
+"hsn": "2608",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/171",
+"name": "Vegetable parchment, tracing",
+"hsn": "4806",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/172",
+"name": "Greaseproof papers",
+"hsn": "48062000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/173",
+"name": "Glassine papers",
+"hsn": "48064010",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/174",
+"name": "Composite paper and paperboard",
+"hsn": "4807",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/175",
+"name": "Paper and paperboard, corrugated",
+"hsn": "4808",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/176",
+"name": "Carbon paper, self-copy paper",
+"hsn": "4809",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/177",
+"name": "Paper and paperboard, coated",
+"hsn": "4810",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/178",
+"name": "Paper, paperboard, cellulose",
+"hsn": "4811",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/179",
+"name": "Filter blocks, slabs and plates",
+"hsn": "4812",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/18",
+"name": "Tin ores and concentrates",
+"hsn": "2609",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/180",
+"name": "Cigarette paper",
+"hsn": "4813",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/181",
+"name": "Wall paper and similar wall",
+"hsn": "4814",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/182",
+"name": "Carbon paper, self-copy paper",
+"hsn": "4816",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/183",
+"name": "Envelopes, letter cards, plain",
+"hsn": "4817",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/184",
+"name": "Toilet paper and similar paper",
+"hsn": "4818",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/186",
+"name": "Registers, account books, order",
+"hsn": "4820",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/187",
+"name": "Paper or paperboard labels of all",
+"hsn": "4821",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/188",
+"name": "Bobbins, spools, cops and similar",
+"hsn": "4822",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/19",
+"name": "Chromium ores and concentrates",
+"hsn": "2610",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/190",
+"name": "Plans and drawings",
+"hsn": "49060000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/191",
+"name": "Unused postage, revenue or similar",
+"hsn": "4907",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/192",
+"name": "Transfers",
+"hsn": "4908",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/196",
+"name": "Cigarette filter rods",
+"hsn": "56012200",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/2",
+"name": "Ethyl alcohol and other spirits",
+"hsn": "2207",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/20",
+"name": "Slag, dross, scalings",
+"hsn": "2619",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/200",
+"name": "Woven and non-woven bags and sacks",
+"hsn": "3923",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/201",
+"name": "Flexible intermediate bulk",
+"hsn": "63053200",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/205",
+"name": "Footwear with outer soles",
+"hsn": "6404",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/207",
+"name": "Parts of footwear",
+"hsn": "6406",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/208",
+"name": "Hat-forms, hat bodies and hoods",
+"hsn": "6501",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/209",
+"name": "Hat-shapes, plaited",
+"hsn": "6502",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/21",
+"name": "Slag, ash and residues containing",
+"hsn": "2620",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/210",
+"name": "Hats and other headgear, plaited",
+"hsn": "65040000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/213",
+"name": "Head-bands, linings, covers, hat",
+"hsn": "6507",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/214",
+"name": "Artificial flowers, foliage",
+"hsn": "6702",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/215",
+"name": "Wool or other animal hair",
+"hsn": "6703",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/216",
+"name": "Wigs, false beards, eyebrows",
+"hsn": "6704",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/217",
+"name": "Setts, curbstones and flagstones",
+"hsn": "6801",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/218",
+"name": "Worked monumental or building",
+"hsn": "6802",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/219",
+"name": "Worked slate and articles of slate",
+"hsn": "6803",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/220",
+"name": "Millstones, grindstones, grinding",
+"hsn": "6804",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/221",
+"name": "Natural or artificial abrasive",
+"hsn": "6805",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/222",
+"name": "Slag wool, rock wool and similar",
+"hsn": "6806",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/223",
+"name": "Articles of asphalt or of similar",
+"hsn": "6807",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/224",
+"name": "Panels, boards, tiles, blocks",
+"hsn": "6808",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/225",
+"name": "Articles of plaster",
+"hsn": "6809",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/226",
+"name": "Articles of cement, of concrete",
+"hsn": "6810",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/227",
+"name": "Articles of asbestos-cement",
+"hsn": "6811",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/228",
+"name": "Fabricated asbestos fibres",
+"hsn": "6812",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/229",
+"name": "Friction material and articles",
+"hsn": "6813",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/23",
+"name": "Coal",
+"hsn": "2701",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/230",
+"name": "Worked mica and articles of mica",
+"hsn": "6814",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/232",
+"name": "Blocks, tiles and other ceramic",
+"hsn": "6901",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/233",
+"name": "Refractory bricks, blocks, tiles",
+"hsn": "6902",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/235",
+"name": "Ceramic flooring blocks, support",
+"hsn": "6904",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/236",
+"name": "Chimney-pots, cowls, chimney",
+"hsn": "6905",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/237",
+"name": "Ceramic pipes, conduits, guttering",
+"hsn": "6906",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/239",
+"name": "Ceramic wares for laboratory",
+"hsn": "6909",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/24",
+"name": "Lignite",
+"hsn": "2702",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/240",
+"name": "Ceramic sinks, wash basins, wash",
+"hsn": "6910",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/242",
+"name": "Glass in balls, rods or tubes",
+"hsn": "7002",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/243",
+"name": "Cast glass and rolled glass",
+"hsn": "7003",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/245",
+"name": "Float glass and surface ground",
+"hsn": "7005",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/247",
+"name": "Safety glass, consisting",
+"hsn": "7007",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/248",
+"name": "Multiple-walled insulating units",
+"hsn": "7008",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/249",
+"name": "Glass mirrors",
+"hsn": "7009",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/25",
+"name": "Peat",
+"hsn": "2703",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/250",
+"name": "Carboys, bottles, flasks, jars",
+"hsn": "7010",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/252",
+"name": "Glassware of a kind",
+"hsn": "7013",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/253",
+"name": "Signalling glassware and optical",
+"hsn": "7014",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/254",
+"name": "Clock or watch glasses and similar",
+"hsn": "7015",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/255",
+"name": "Paving blocks, slabs, bricks",
+"hsn": "7016",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/256",
+"name": "Laboratory, hygienic",
+"hsn": "7017",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/257",
+"name": "Imitation pearls, imitation",
+"hsn": "7018",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/26",
+"name": "Tar distilled from coal",
+"hsn": "2706",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/260",
+"name": "Pig iron and spiegeleisen in pigs",
+"hsn": "7201",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/262",
+"name": "Ferrous products obtained",
+"hsn": "7203",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/263",
+"name": "Ferrous waste and scrap",
+"hsn": "7204",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/264",
+"name": "Granules and powders, of pig iron",
+"hsn": "7205",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/265",
+"name": "Iron and non-alloy steel in ingots",
+"hsn": "7206",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/266",
+"name": "Semi-finished products of iron",
+"hsn": "7207",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/267",
+"name": "All flat-rolled products of iron",
+"hsn": "7208",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/268",
+"name": "All bars and rods, of iron",
+"hsn": "7213",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/269",
+"name": "Angles, shapes and sections",
+"hsn": "7216",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/27",
+"name": "Oils and other products",
+"hsn": "2707",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/270",
+"name": "Wire of iron or non-alloy steel",
+"hsn": "7217",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/271",
+"name": "Stainless steel in ingots",
+"hsn": "7218",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/272",
+"name": "All flat-rolled products",
+"hsn": "7219",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/273",
+"name": "All bars and rods, of stainless",
+"hsn": "7221",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/276",
+"name": "All flat-rolled products",
+"hsn": "7225",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/277",
+"name": "All bars and rods of other alloy",
+"hsn": "7227",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/278",
+"name": "Wire of other alloy steel",
+"hsn": "7229",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/28",
+"name": "Pitch and pitch coke, obtained",
+"hsn": "2708",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/281",
+"name": "Tubes, pipes and hollow profiles",
+"hsn": "7303",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/282",
+"name": "Tubes, pipes and hollow profiles",
+"hsn": "7304",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/286",
+"name": "Structures and parts",
+"hsn": "7308",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/287",
+"name": "Reservoirs, tanks, vats",
+"hsn": "7309",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/288",
+"name": "Tanks, casks, drums, cans, boxes",
+"hsn": "7310",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/289",
+"name": "Containers for compressed",
+"hsn": "7311",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/29",
+"name": "Petroleum oils and oils obtained",
+"hsn": "2710",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/290",
+"name": "Stranded wire, ropes, cables",
+"hsn": "7312",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/291",
+"name": "Barbed wire of iron or steel",
+"hsn": "7313",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/292",
+"name": "Cloth, grill, netting and fencing",
+"hsn": "7314",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/294",
+"name": "Anchors, grapnels and parts",
+"hsn": "7316",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/295",
+"name": "Nails, tacks, drawing pins",
+"hsn": "7317",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/296",
+"name": "Screws, bolts, nuts, coach screws",
+"hsn": "7318",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/297",
+"name": "Knitting needles, bodkins, crochet",
+"hsn": "7319",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/298",
+"name": "Springs and leaves for springs",
+"hsn": "7320",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/299",
+"name": "Stoves, ranges, grates, cookers",
+"hsn": "7321",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/3",
+"name": "Spirits for industrial use",
+"hsn": "22071012",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/30",
+"name": "Petroleum gases and other gaseous",
+"hsn": "2711",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/300",
+"name": "Radiators for central heating",
+"hsn": "7322",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/301",
+"name": "Iron or steel wool",
+"hsn": "7323",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/302",
+"name": "Ghamella",
+"hsn": "73239410",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/303",
+"name": "Sanitary ware and parts",
+"hsn": "7324",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/306",
+"name": "Copper mattes",
+"hsn": "7401",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/307",
+"name": "Unrefined copper",
+"hsn": "7402",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/308",
+"name": "Refined copper and copper alloys",
+"hsn": "7403",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/309",
+"name": "Copper waste and scrap",
+"hsn": "7404",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/31",
+"name": "Petroleum jelly",
+"hsn": "2712",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/310",
+"name": "Master alloys of copper",
+"hsn": "7405",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/311",
+"name": "Copper powders and flakes",
+"hsn": "7406",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/312",
+"name": "Copper bars, rods and profiles",
+"hsn": "7407",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/313",
+"name": "Copper wire",
+"hsn": "7408",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/314",
+"name": "Copper plates, sheets and strip",
+"hsn": "7409",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/315",
+"name": "Copper foils",
+"hsn": "7410",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/316",
+"name": "Copper tubes and pipes",
+"hsn": "7411",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/317",
+"name": "Copper tube or pipe fittings",
+"hsn": "7412",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/318",
+"name": "Stranded wires and cables",
+"hsn": "7413",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/319",
+"name": "Nails, tacks, drawing pins",
+"hsn": "7415",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/32",
+"name": "Petroleum coke, petroleum bitumen",
+"hsn": "2713",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/322",
+"name": "Nickel mattes, nickel oxide",
+"hsn": "7501",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/323",
+"name": "Unwrought nickel",
+"hsn": "7502",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/324",
+"name": "Nickel waste and scrap",
+"hsn": "7503",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/327",
+"name": "Nickel plates, sheets, strip",
+"hsn": "7506",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/328",
+"name": "Nickel tubes, pipes and tube",
+"hsn": "7507",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/33",
+"name": "Bitumen and asphalt, natural",
+"hsn": "2714",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/330",
+"name": "Unwrought aluminium",
+"hsn": "7601",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/331",
+"name": "Aluminium waste and scrap",
+"hsn": "7602",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/333",
+"name": "Aluminium bars, rods and profiles",
+"hsn": "7604",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/334",
+"name": "Aluminium wire",
+"hsn": "7605",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/335",
+"name": "Aluminium plates, sheets",
+"hsn": "7606",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/336",
+"name": "Aluminium foil of a thickness",
+"hsn": "7607",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/337",
+"name": "Aluminium tubes and pipes",
+"hsn": "7608",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/338",
+"name": "Aluminium tube or pipe fittings",
+"hsn": "7609",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/339",
+"name": "Aluminium structures and parts",
+"hsn": "7610",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/34",
+"name": "Bituminous mixtures based",
+"hsn": "2715",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/340",
+"name": "Aluminium reservoirs, tanks, vats",
+"hsn": "7611",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/341",
+"name": "Aluminium casks, drums, cans",
+"hsn": "7612",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/342",
+"name": "Aluminium containers",
+"hsn": "7613",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/343",
+"name": "Stranded wires, cables, plaited",
+"hsn": "7614",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/346",
+"name": "Unwrought lead",
+"hsn": "7801",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/347",
+"name": "Lead waste and scrap",
+"hsn": "7802",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/348",
+"name": "Lead plates, sheets, strip",
+"hsn": "7804",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/350",
+"name": "Unwrought zinc",
+"hsn": "7901",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/351",
+"name": "Zinc waste and scrap",
+"hsn": "7902",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/352",
+"name": "Zinc dust, powders and flakes",
+"hsn": "7903",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/354",
+"name": "Zinc plates, sheets, strip",
+"hsn": "7905",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/358",
+"name": "Tin bars, rods, profiles and wire",
+"hsn": "8003",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/361",
+"name": "Cermets and articles",
+"hsn": "8113",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/363",
+"name": "Files, rasps, pliers, pincers",
+"hsn": "8203",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/364",
+"name": "Hand-operated spanners",
+"hsn": "8204",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/365",
+"name": "Hand tools",
+"hsn": "8205",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/366",
+"name": "Tools of two or more",
+"hsn": "8206",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/367",
+"name": "Interchangeable tools for hand",
+"hsn": "8207",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/368",
+"name": "Knives and cutting blades",
+"hsn": "8208",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/369",
+"name": "Plates, sticks, tips and the like",
+"hsn": "8209",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/370",
+"name": "Hand-operated mechanical",
+"hsn": "82100000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/371",
+"name": "Knives with cutting blades",
+"hsn": "8211",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/373",
+"name": "Scissors, tailors’ shears",
+"hsn": "82130000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/375",
+"name": "Spoons, forks, ladles, skimmers",
+"hsn": "8215",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/376",
+"name": "Padlocks and locks, of base metal",
+"hsn": "8301",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/377",
+"name": "Base metal mountings, fittings",
+"hsn": "8302",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/378",
+"name": "Armoured or reinforced safes",
+"hsn": "8303",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/379",
+"name": "Filing cabinets, card-index",
+"hsn": "8304",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/38",
+"name": "Following goods",
+"hsn": "29061190",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/380",
+"name": "Fittings for loose-leaf binders",
+"hsn": "8305",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/381",
+"name": "Flexible tubing of base metal",
+"hsn": "8307",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/382",
+"name": "Clasps, frames with clasps",
+"hsn": "8308",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/383",
+"name": "Stoppers, caps and lids, capsules",
+"hsn": "8309",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/384",
+"name": "Sign-plates, name-plates",
+"hsn": "8310",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/385",
+"name": "Wire, rods, tubes, plates",
+"hsn": "8311",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/389",
+"name": "Steam or other vapour generating",
+"hsn": "8402",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/39",
+"name": "Mineral or chemical fertilisers",
+"hsn": "3102",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/390",
+"name": "Central heating boilers",
+"hsn": "8403",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/391",
+"name": "Auxiliary plant for use",
+"hsn": "8404",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/393",
+"name": "Steam turbines and other vapour",
+"hsn": "8406",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/394",
+"name": "Spark-ignition reciprocating",
+"hsn": "8407",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/395",
+"name": "Compression-ignition internal",
+"hsn": "8408",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/396",
+"name": "Parts suitable for use",
+"hsn": "8409",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/397",
+"name": "Hydraulic turbines, water wheels",
+"hsn": "8410",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/398",
+"name": "Turbo-jets, turbo-propellers",
+"hsn": "8411",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/4",
+"name": "Vinegar and substitutes",
+"hsn": "2209",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/40",
+"name": "Mineral or chemical fertilisers",
+"hsn": "3103",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/400",
+"name": "Concrete pumps",
+"hsn": "8413",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/401",
+"name": "Air or vacuum pumps, air",
+"hsn": "8414",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/402",
+"name": "Bicycles pumps",
+"hsn": "84142010",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/403",
+"name": "Parts of air or vacuum pumps",
+"hsn": "84149012",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/404",
+"name": "Air-conditioning machines",
+"hsn": "8415",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/406",
+"name": "Industrial or laboratory furnaces",
+"hsn": "8417",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/407",
+"name": "Refrigerators, freezers",
+"hsn": "8418",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/408",
+"name": "Machinery, plant or laboratory",
+"hsn": "8419",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/409",
+"name": "Calendering or other rolling",
+"hsn": "8420",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/41",
+"name": "Mineral or chemical fertilisers",
+"hsn": "3104",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/410",
+"name": "Centrifuges",
+"hsn": "8421",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/411",
+"name": "Dish washing machines, household",
+"hsn": "8422",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/412",
+"name": "Weighing machinery",
+"hsn": "8423",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/413",
+"name": "Mechanical appliances",
+"hsn": "8424",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/414",
+"name": "Pulley tackle and hoists",
+"hsn": "8425",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/415",
+"name": "Ship’s derricks",
+"hsn": "8426",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/416",
+"name": "Fork-lift trucks",
+"hsn": "8427",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/418",
+"name": "Self-propelled bulldozers",
+"hsn": "8429",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/42",
+"name": "Mineral or chemical fertilisers",
+"hsn": "3105",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/420",
+"name": "Parts suitable for use",
+"hsn": "8431",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/421",
+"name": "Machines for cleaning, sorting",
+"hsn": "8433",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/422",
+"name": "Milking machines and dairy",
+"hsn": "8434",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/423",
+"name": "Presses, crushers and similar",
+"hsn": "8435",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/424",
+"name": "Machines for cleaning, sorting",
+"hsn": "8437",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/425",
+"name": "Machinery",
+"hsn": "8438",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/426",
+"name": "Machinery for making pulp",
+"hsn": "8439",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/427",
+"name": "Book-binding machinery",
+"hsn": "8440",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/429",
+"name": "Machinery, apparatus and equipment",
+"hsn": "8442",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/43",
+"name": "Tanning extracts of vegetable",
+"hsn": "3201",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/430",
+"name": "Printing machinery",
+"hsn": "8443",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/431",
+"name": "Machines for extruding, drawing",
+"hsn": "8444",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/432",
+"name": "Machines for preparing textile",
+"hsn": "8445",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/433",
+"name": "Weaving machines",
+"hsn": "8446",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/434",
+"name": "Knitting machines, stitch-bonding",
+"hsn": "8447",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/435",
+"name": "Auxiliary machinery for use",
+"hsn": "8448",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/436",
+"name": "Machinery for the manufacture",
+"hsn": "8449",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/437",
+"name": "Household or laundry-type washing",
+"hsn": "8450",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/438",
+"name": "Machinery for washing, cleaning",
+"hsn": "8451",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/439",
+"name": "Machinery for preparing, tanning",
+"hsn": "8453",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/44",
+"name": "Synthetic organic tanning",
+"hsn": "3202",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/440",
+"name": "Converters, ladles, ingot moulds",
+"hsn": "8454",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/441",
+"name": "Metal-rolling mills and rolls",
+"hsn": "8455",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/442",
+"name": "Machine-tools for working",
+"hsn": "8456",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/443",
+"name": "Machining centres, unit",
+"hsn": "8457",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/444",
+"name": "Lathes for removing metal",
+"hsn": "8458",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/445",
+"name": "Machine-tools for drilling",
+"hsn": "8459",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/446",
+"name": "Machine-tools for deburring",
+"hsn": "8460",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/447",
+"name": "Machine-tools for planing",
+"hsn": "8461",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/448",
+"name": "Machine-tools for working metal",
+"hsn": "8462",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/45",
+"name": "Colouring matter of vegetable",
+"hsn": "3203",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/450",
+"name": "Machine-tools for working stone",
+"hsn": "8464",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/451",
+"name": "Machine-tools for working wood",
+"hsn": "8465",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/452",
+"name": "Parts and accessories suitable",
+"hsn": "8466",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/453",
+"name": "Tools for working in the hand",
+"hsn": "8467",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/454",
+"name": "Machinery and apparatus",
+"hsn": "8468",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/455",
+"name": "Calculating machines",
+"hsn": "8470",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/456",
+"name": "Automatic data processing machines",
+"hsn": "8471",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/458",
+"name": "Parts and accessories suitable",
+"hsn": "8473",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/459",
+"name": "Machinery for sorting, screening",
+"hsn": "8474",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/46",
+"name": "Synthetic organic colouring matter",
+"hsn": "3204",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/460",
+"name": "Machines for assembling electric",
+"hsn": "8475",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/461",
+"name": "Automatic goods-vending machines",
+"hsn": "8476",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/462",
+"name": "Machinery for working rubber",
+"hsn": "8477",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/463",
+"name": "Machinery for preparing or making",
+"hsn": "8478",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/464",
+"name": "Machines and mechanical appliances",
+"hsn": "8479",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/466",
+"name": "Taps, cocks, valves and similar",
+"hsn": "8481",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/467",
+"name": "Ball bearing, roller bearings",
+"hsn": "8482",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/468",
+"name": "Transmission shafts and cranks",
+"hsn": "8483",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/469",
+"name": "Gaskets and similar joints",
+"hsn": "8484",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/47",
+"name": "Colour lakes",
+"hsn": "3205",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/470",
+"name": "Machines for additive",
+"hsn": "8485",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/471",
+"name": "Machines and apparatus of a kind",
+"hsn": "8486",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/472",
+"name": "Machinery parts",
+"hsn": "8487",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/474",
+"name": "Electric motors and generators",
+"hsn": "8501",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/475",
+"name": "Electric generating sets",
+"hsn": "8502",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/476",
+"name": "Parts suitable for use",
+"hsn": "8503",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/477",
+"name": "Electrical transformers, static",
+"hsn": "8504",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/478",
+"name": "Electro-magnets",
+"hsn": "8505",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/479",
+"name": "Primary cells and primary",
+"hsn": "8506",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/481",
+"name": "Vacuum cleaners",
+"hsn": "8508",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/483",
+"name": "Shavers, hair clippers",
+"hsn": "8510",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/484",
+"name": "Electrical ignition or starting",
+"hsn": "8511",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/485",
+"name": "Electrical lighting or signalling",
+"hsn": "8512",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/486",
+"name": "Portable electric lamps designed",
+"hsn": "8513",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/487",
+"name": "Industrial or laboratory electric",
+"hsn": "8514",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/488",
+"name": "Electric, laser or other light",
+"hsn": "8515",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/489",
+"name": "Electric instantaneous or storage",
+"hsn": "8516",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/49",
+"name": "Prepared pigments, prepared",
+"hsn": "3207",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/491",
+"name": "Microphones and stands therefore",
+"hsn": "8518",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/492",
+"name": "Sound recording or reproducing",
+"hsn": "8519",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/493",
+"name": "Video recording or reproducing",
+"hsn": "8521",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/494",
+"name": "Parts and accessories suitable",
+"hsn": "8522",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/495",
+"name": "Discs, tapes, solid-state",
+"hsn": "8523",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/496",
+"name": "Flat panel display modules",
+"hsn": "8524",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/497",
+"name": "Closed-circuit television",
+"hsn": "8525",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/498",
+"name": "Radar apparatus, radio",
+"hsn": "8526",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/499",
+"name": "Reception apparatus",
+"hsn": "8527",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/5",
+"name": "Products containing nicotine",
+"hsn": "24041200",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/50",
+"name": "Paints and varnishes based",
+"hsn": "3208",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/500",
+"name": "Television set, computer monitors",
+"hsn": "8528",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/501",
+"name": "Parts suitable for use",
+"hsn": "8529",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/502",
+"name": "Electrical signalling, safety",
+"hsn": "8530",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/503",
+"name": "Electric sound or visual",
+"hsn": "8531",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/504",
+"name": "Electrical capacitors, fixed",
+"hsn": "8532",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/505",
+"name": "Electrical resistors",
+"hsn": "8533",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/506",
+"name": "Printed circuits",
+"hsn": "85340000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/507",
+"name": "Electrical apparatus for switching",
+"hsn": "8535",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/508",
+"name": "Electrical apparatus for switching",
+"hsn": "8536",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/509",
+"name": "Boards, panels, consoles, desks",
+"hsn": "8537",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/51",
+"name": "Paints and varnishes based",
+"hsn": "3209",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/511",
+"name": "Electrical filament or discharge",
+"hsn": "8539",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/512",
+"name": "Thermionic, cold cathode",
+"hsn": "8540",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/513",
+"name": "Semiconductor devices",
+"hsn": "8541",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/514",
+"name": "Electronic integrated circuits",
+"hsn": "8542",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/516",
+"name": "Insulated wire, cable",
+"hsn": "8544",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/517",
+"name": "Carbon electrodes, carbon brushes",
+"hsn": "8545",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/518",
+"name": "Electrical insulators",
+"hsn": "8546",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/519",
+"name": "Insulating fittings for electrical",
+"hsn": "8547",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/520",
+"name": "Electrical parts of machinery",
+"hsn": "85480000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/521",
+"name": "Electrical and electronic waste",
+"hsn": "8549",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/522",
+"name": "Rail locomotives powered",
+"hsn": "8601",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/524",
+"name": "Self-propelled railway or tramway",
+"hsn": "8603",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/525",
+"name": "Railway or tramway maintenance",
+"hsn": "8604",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/526",
+"name": "Railway or tramway passenger",
+"hsn": "8605",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/527",
+"name": "Railway or tramway goods vans",
+"hsn": "8606",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/528",
+"name": "Parts of railway or tramway",
+"hsn": "8607",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/529",
+"name": "Railway or tramway track fixtures",
+"hsn": "8608",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/53",
+"name": "Prepared driers",
+"hsn": "32110000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/530",
+"name": "Containers specially designed",
+"hsn": "8609",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/531",
+"name": "Road tractors for semi-trailers",
+"hsn": "8701",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/532",
+"name": "Motor vehicles for the transport",
+"hsn": "8702",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/533",
+"name": "Motor vehicles cleared",
+"hsn": "8702",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/534",
+"name": "Petrol, liquefied petroleum gases",
+"hsn": "870321",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/535",
+"name": "Diesel driven motor vehicles",
+"hsn": "870331",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/536",
+"name": "Following motor vehicles of length",
+"hsn": "8703",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/537",
+"name": "Three wheeled vehicles",
+"hsn": "8703",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/538",
+"name": "Following vehicles, with both",
+"hsn": "870340",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/539",
+"name": "Following vehicles, with both",
+"hsn": "870350",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/540",
+"name": "Motor vehicles for the transport",
+"hsn": "8704",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/542",
+"name": "Chassis fitted with engines",
+"hsn": "8706",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/544",
+"name": "Parts and accessories of the motor",
+"hsn": "8708",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/545",
+"name": "Works trucks, self-propelled",
+"hsn": "8709",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/547",
+"name": "Parts and accessories of vehicles",
+"hsn": "8714",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/548",
+"name": "Baby carriages and parts",
+"hsn": "8715",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/549",
+"name": "Trailers and semi-trailers",
+"hsn": "8716",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/55",
+"name": "Artists’, students’ or signboard",
+"hsn": "3213",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/550",
+"name": "Balloons and dirigibles, gliders",
+"hsn": "8801",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/552",
+"name": "Aircraft launching gear, deck",
+"hsn": "8805",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/553",
+"name": "Parts of goods of heading 8801",
+"hsn": "8807",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/554",
+"name": "Rowing boats and canoes",
+"hsn": "8903",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/555",
+"name": "Vessels and other floating",
+"hsn": "89080000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/556",
+"name": "Optical fibres and optical fibre",
+"hsn": "9001",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/557",
+"name": "Lenses, prisms, mirrors",
+"hsn": "9002",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/558",
+"name": "Spectacles",
+"hsn": "9004",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/559",
+"name": "Binoculars, monoculars",
+"hsn": "9005",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/56",
+"name": "Glaziers’ putty, grafting putty",
+"hsn": "3214",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/561",
+"name": "Cinematographic cameras",
+"hsn": "9007",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/562",
+"name": "Image projectors",
+"hsn": "9008",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/563",
+"name": "Apparatus and equipment",
+"hsn": "9010",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/564",
+"name": "Compound optical microscopes",
+"hsn": "9011",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/565",
+"name": "Microscopes other than optical",
+"hsn": "9012",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/566",
+"name": "Lasers",
+"hsn": "9013",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/568",
+"name": "Surveying, hydrographic",
+"hsn": "9015",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/569",
+"name": "Balances of a sensitivity of 5 cg",
+"hsn": "9016",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/571",
+"name": "Apparatus based on the use",
+"hsn": "9022",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/572",
+"name": "Instruments, apparatus and models",
+"hsn": "9023",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/573",
+"name": "Machines and appliances",
+"hsn": "9024",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/574",
+"name": "Hydrometers and similar floating",
+"hsn": "9025",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/577",
+"name": "Gas, liquid or electricity supply",
+"hsn": "9028",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/578",
+"name": "Revolution counters, production",
+"hsn": "9029",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/579",
+"name": "Oscilloscopes, spectrum analysers",
+"hsn": "9030",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/58",
+"name": "Essential oils",
+"hsn": "3301",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/580",
+"name": "Measuring or checking instruments",
+"hsn": "9031",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/581",
+"name": "Automatic regulating",
+"hsn": "9032",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/583",
+"name": "Wrist-watches, pocket-watches",
+"hsn": "9101",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/584",
+"name": "Wrist-watches, pocket-watches",
+"hsn": "9102",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/585",
+"name": "Clocks with watch movements",
+"hsn": "9103",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/586",
+"name": "Instrument panel clocks and clocks",
+"hsn": "9104",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/589",
+"name": "Time switches with clock or watch",
+"hsn": "9107",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/59",
+"name": "Mixtures of odoriferous substances",
+"hsn": "3302",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/590",
+"name": "Watch movements, complete",
+"hsn": "9108",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/591",
+"name": "Clock movements, complete",
+"hsn": "9109",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/592",
+"name": "Complete watch or clock movements",
+"hsn": "9110",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/593",
+"name": "Watch cases and parts",
+"hsn": "9111",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/594",
+"name": "Clock cases and cases of a similar",
+"hsn": "9112",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/595",
+"name": "Watch straps, watch bands",
+"hsn": "9113",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/597",
+"name": "Pianos",
+"hsn": "9201",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/599",
+"name": "Wind musical instruments",
+"hsn": "9205",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/6",
+"name": "Products for oral application",
+"hsn": "24049100",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/60",
+"name": "Perfumes and toilet waters",
+"hsn": "3303",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/600",
+"name": "Percussion musical instruments",
+"hsn": "92060000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/601",
+"name": "Musical instruments, the sound",
+"hsn": "9207",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/602",
+"name": "Musical boxes, fairground organs",
+"hsn": "9208",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/603",
+"name": "Parts and accessories of musical",
+"hsn": "9209",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/608",
+"name": "Bombs, grenades, torpedoes, mines",
+"hsn": "9306",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/609",
+"name": "Swords, cut lasses, bayonets",
+"hsn": "9307",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/61",
+"name": "Beauty or make-up preparations",
+"hsn": "3304",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/610",
+"name": "Seats",
+"hsn": "9401",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/613",
+"name": "Mattress supports",
+"hsn": "9404",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/614",
+"name": "Luminaires and lighting fittings",
+"hsn": "9405",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/615",
+"name": "Prefabricated buildings",
+"hsn": "9406",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/616",
+"name": "Electronic toys like tricycles",
+"hsn": "9503",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/617",
+"name": "Video game consoles and machines",
+"hsn": "9504",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/618",
+"name": "Festive, carnival",
+"hsn": "9505",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/619",
+"name": "Articles and equipment for general",
+"hsn": "9506",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/62",
+"name": "Preparations for use on the hair",
+"hsn": "3305",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/620",
+"name": "Travelling circuses and travelling",
+"hsn": "9508",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/621",
+"name": "Worked vegetable or mineral",
+"hsn": "9602",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/622",
+"name": "Buttons, of plastics not covered",
+"hsn": "96062100",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/624",
+"name": "Hand sieves and hand riddles",
+"hsn": "96040000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/625",
+"name": "Travel sets for personal toilet",
+"hsn": "9605",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/626",
+"name": "Ball point pens",
+"hsn": "9608",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/627",
+"name": "Boards, with writing or drawing",
+"hsn": "96100000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/629",
+"name": "Typewriter or similar ribbons",
+"hsn": "9612",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/63",
+"name": "Preparations for oral or dental",
+"hsn": "3306",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/631",
+"name": "Scent sprays and similar toilet",
+"hsn": "9616",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/632",
+"name": "Vacuum flasks and other vacuum",
+"hsn": "9617",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/633",
+"name": "Tailors’ dummies and other lay",
+"hsn": "9618",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/634",
+"name": "Monopods, bipods, tripods",
+"hsn": "96200000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/635",
+"name": "All items of machinery",
+"hsn": "9801",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/636",
+"name": "Laboratory chemicals",
+"hsn": "9802",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/64",
+"name": "Pre-shave, shaving or after-shave",
+"hsn": "3307",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/640",
+"name": "All dutiable articles intended",
+"hsn": "9804",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/65",
+"name": "Odoriferous preparations",
+"hsn": "33074100",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/66",
+"name": "Soap",
+"hsn": "3401",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/67",
+"name": "Organic surface-active agents",
+"hsn": "3402",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/68",
+"name": "Lubricating preparations",
+"hsn": "3403",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/69",
+"name": "Artificial waxes and prepared",
+"hsn": "3404",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/7",
+"name": "Marble and travertine",
+"hsn": "25151220",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/70",
+"name": "Polishes and creams, for footwear",
+"hsn": "3405",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/72",
+"name": "Casein, caseinates",
+"hsn": "3501",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/73",
+"name": "Albumins, albuminates",
+"hsn": "3502",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/74",
+"name": "Peptones and their derivatives",
+"hsn": "3504",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/76",
+"name": "Enzymes, prepared enzymes",
+"hsn": "3507",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/77",
+"name": "Propellant powders",
+"hsn": "3601",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/78",
+"name": "Prepared explosives",
+"hsn": "3602",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/79",
+"name": "Safety fuses",
+"hsn": "3603",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/8",
+"name": "Granite",
+"hsn": "25161200",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/80",
+"name": "Fireworks, signalling flares, rain",
+"hsn": "3604",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/81",
+"name": "Ferro-cerium and other pyrophoric",
+"hsn": "3606",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/82",
+"name": "Photographic plates and film",
+"hsn": "3701",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/83",
+"name": "Photographic film in rolls",
+"hsn": "3702",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/84",
+"name": "Photographic paper, paperboard",
+"hsn": "3703",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/85",
+"name": "Photographic plates, film, paper",
+"hsn": "3704",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/86",
+"name": "Cinematographic film, exposed",
+"hsn": "3706",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/87",
+"name": "Chemical preparations",
+"hsn": "3707",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/88",
+"name": "Artificial graphite",
+"hsn": "3801",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/89",
+"name": "Activated carbon",
+"hsn": "3802",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/9",
+"name": "Portland cement, aluminous cement",
+"hsn": "2523",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/90",
+"name": "Tall oil",
+"hsn": "38030000",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/91",
+"name": "Residual lyes from the manufacture",
+"hsn": "3804",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/92",
+"name": "Gum, wood or sulphate turpentine",
+"hsn": "3805",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/93",
+"name": "Rosin and resin acids",
+"hsn": "3806",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/94",
+"name": "Wood tar",
+"hsn": "3807",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/95",
+"name": "Insecticides, rodenticides",
+"hsn": "3808",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/96",
+"name": "Finishing agents, dye carriers",
+"hsn": "3809",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/97",
+"name": "Pickling preparations for metal",
+"hsn": "3810",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/II/98",
+"name": "Anti-knock preparations, oxidation",
+"hsn": "3811",
+"rate": 18.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/III/4",
+"name": "Carbonated beverages of fruit",
+"hsn": "2202",
+"rate": 40.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/III/5",
+"name": "Motor cars and other motor",
+"hsn": "8703",
+"rate": 40.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/III/6",
+"name": "Motor vehicles with both",
+"hsn": "870340",
+"rate": 40.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/III/7",
+"name": "Motor vehicles with both",
+"hsn": "870350",
+"rate": 40.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/III/77",
+"name": "Yachts and other vessels",
+"hsn": "8903",
+"rate": 40.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/III/79",
+"name": "Smoking pipes and cigar",
+"hsn": "9614",
+"rate": 40.0,
+"prev": null,
+"split": "practice"
+},
+{
+"entry_id": "9/2025/III/8",
+"name": "Motorcycles of engine capacity",
+"hsn": "8711",
+"rate": 40.0,
+"prev": null,
+"split": "practice"
+}
+]

@@ -1,0 +1,1480 @@
+[
+ {
+  "file": "cord_000.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "60.000",
+   "discount": "-60.000",
+   "tax": "5.455",
+   "total": "60.000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "discount": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_001.jpg",
+  "case": "cord",
+  "values": {
+   "total": "91000",
+   "cash": "91000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_002.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "28,000",
+   "total": "28,000",
+   "cash": "100,000",
+   "change": "72,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_003.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "11,000",
+   "total": "11,000",
+   "cash": "11,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_004.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "194,000",
+   "discount": "19,400",
+   "total": "174,600",
+   "cash": "200,000",
+   "change": "25,400"
+  },
+  "expected": {
+   "subtotal": "read",
+   "discount": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_005.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "28.182",
+   "tax": "2.818",
+   "total": "31.000",
+   "cash": "31.000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_006.jpg",
+  "case": "cord",
+  "values": {
+   "total": "46,000",
+   "cash": "50,000",
+   "change": "4,000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_007.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "100,909",
+   "tax": "10,091",
+   "total": "111,000",
+   "cash": "Rp. 111,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_008.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "45,455",
+   "tax": "4,545",
+   "total": "50,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_009.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "36000",
+   "cash": "50000",
+   "change": "14000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_010.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "17,000",
+   "total": "17,000",
+   "cash": "20,000",
+   "change": "3,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_011.jpg",
+  "case": "cord",
+  "values": {
+   "total": "230,000",
+   "cash": "230,000",
+   "change": "0"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_012.jpg",
+  "case": "cord",
+  "values": {
+   "total": "120,000",
+   "change": "0"
+  },
+  "expected": {
+   "total": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_013.jpg",
+  "case": "cord",
+  "values": {
+   "tax": "4.664",
+   "total": "51.300",
+   "cash": "52.000",
+   "change": "700"
+  },
+  "expected": {
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_014.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "238,000",
+   "service": "17,850",
+   "tax": "25,585",
+   "total": "281,435",
+   "cash": "200,000",
+   "change": "18,565"
+  },
+  "expected": {
+   "subtotal": "read",
+   "service": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_015.jpg",
+  "case": "cord",
+  "values": {
+   "total": "63.000",
+   "cash": "70.000",
+   "change": "7.000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_016.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "63,636",
+   "tax": "6,364",
+   "total": "70,000",
+   "cash": "100,000",
+   "change": "30,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_017.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "91,000",
+   "discount": "(0)",
+   "total": "Rp. 91,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "discount": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_018.jpg",
+  "case": "cord",
+  "values": {
+   "total": "156000",
+   "cash": "156000",
+   "change": "Rp. 0"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_019.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "160000",
+   "tax": "16000",
+   "total": "176000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_020.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "325,600",
+   "service": "17,908",
+   "tax": "34,351",
+   "total": "377,859"
+  },
+  "expected": {
+   "subtotal": "read",
+   "service": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_021.jpg",
+  "case": "cord",
+  "values": {
+   "total": "Rp 38.000",
+   "cash": "Rp 50.000",
+   "change": "Rp 12.000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_022.jpg",
+  "case": "cord",
+  "values": {
+   "total": "40,000",
+   "cash": "100,000",
+   "change": "60,000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_023.jpg",
+  "case": "cord",
+  "values": {
+   "total": "63,000",
+   "cash": "70,000",
+   "change": "7,000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_024.jpg",
+  "case": "cord",
+  "values": {
+   "total": "Rp.118.000"
+  },
+  "expected": {
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_025.jpg",
+  "case": "cord",
+  "values": {
+   "total": "43,000",
+   "cash": "50,000",
+   "change": "7,000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_026.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "Rp 138.000",
+   "total": "Rp 138.000",
+   "cash": "Rp 138.000",
+   "change": "Rp 0"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_027.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "56,000",
+   "tax": "5,600",
+   "total": "61,600",
+   "cash": "61,600"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_028.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "369,000",
+   "discount": "0",
+   "service": "18,450",
+   "tax": "38,745",
+   "total": "426,195"
+  },
+  "expected": {
+   "subtotal": "read",
+   "discount": "read",
+   "service": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_029.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "132,636",
+   "tax": "13,264",
+   "total": "145,900"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_030.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "28,636",
+   "tax": "2,864",
+   "total": "31,500",
+   "cash": "50,000",
+   "change": "18,500"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_031.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "85,500",
+   "service": "10,260",
+   "tax": "18,126",
+   "total": "113,886"
+  },
+  "expected": {
+   "subtotal": "read",
+   "service": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_032.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "24.000",
+   "total": "24.000",
+   "cash": "50.000",
+   "change": "26.000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_033.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "117,500",
+   "service": "11,070",
+   "tax": "19,557",
+   "total": "148,127"
+  },
+  "expected": {
+   "subtotal": "read",
+   "service": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_034.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "85.000",
+   "tax": "8.500",
+   "total": "93.500",
+   "cash": "100.000",
+   "change": "6.500"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_035.jpg",
+  "case": "cord",
+  "values": {
+   "total": "54,000",
+   "cash": "104,000",
+   "change": "50,000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_036.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "40,000",
+   "total": "40,000",
+   "cash": "100,000",
+   "change": "60,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_037.jpg",
+  "case": "cord",
+  "values": {
+   "cash": "50.000",
+   "change": "30.000"
+  },
+  "expected": {
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_038.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "561,800",
+   "service": "42,135",
+   "tax": "60,394",
+   "total": "664,329"
+  },
+  "expected": {
+   "subtotal": "read",
+   "service": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_039.jpg",
+  "case": "cord",
+  "values": {},
+  "expected": {}
+ },
+ {
+  "file": "cord_040.jpg",
+  "case": "cord",
+  "values": {
+   "total": "68,000",
+   "cash": "100,000",
+   "change": "32,000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_041.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "316017.00",
+   "service": "48982.68",
+   "total": "365000.00"
+  },
+  "expected": {
+   "subtotal": "read",
+   "service": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_042.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "15,000",
+   "tax": "1,500",
+   "total": "16,500",
+   "cash": "50,000",
+   "change": "33,500"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_043.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "Rp 165000.00",
+   "tax": "Rp 15000.00",
+   "total": "Rp 165000.00",
+   "cash": "Rp 200000.00",
+   "change": "Rp 35000.00"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_044.jpg",
+  "case": "cord",
+  "values": {
+   "total": "30.000",
+   "cash": "50.000",
+   "change": "20.000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_045.jpg",
+  "case": "cord",
+  "values": {
+   "total": "88,000",
+   "cash": "88.000",
+   "change": "0"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_046.jpg",
+  "case": "cord",
+  "values": {
+   "total": "40,000",
+   "cash": "40,000",
+   "change": "0"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_047.jpg",
+  "case": "cord",
+  "values": {
+   "discount": "0.00",
+   "total": "63,000.00"
+  },
+  "expected": {
+   "discount": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_048.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "22,728",
+   "tax": "2,272",
+   "total": "25,000",
+   "cash": "100,000",
+   "change": "75,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_049.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "23,000",
+   "total": "23,000",
+   "cash": "50,000",
+   "change": "27,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_050.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "17,727",
+   "tax": "1,773",
+   "total": "19,500",
+   "cash": "100,000",
+   "change": "80,500"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_051.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "303,646",
+   "tax": "30,365",
+   "total": "334,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_052.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "40.000",
+   "total": "40.000",
+   "cash": "100.000",
+   "change": "60.000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_053.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "107.000",
+   "service": "5.350",
+   "tax": "11.235",
+   "total": "123.585"
+  },
+  "expected": {
+   "subtotal": "read",
+   "service": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_054.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "10,000",
+   "total": "10,000",
+   "cash": "10,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_055.jpg",
+  "case": "cord",
+  "values": {
+   "total": "54,000"
+  },
+  "expected": {
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_056.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "8,181",
+   "tax": "818",
+   "total": "8,999",
+   "cash": "10,000",
+   "change": "1,001"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_057.jpg",
+  "case": "cord",
+  "values": {
+   "cash": "42,000"
+  },
+  "expected": {
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_058.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "55,000",
+   "tax": "5,500",
+   "total": "60,500",
+   "change": "39,500"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_059.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "618,490",
+   "tax": "61,849",
+   "total": "680,500"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_060.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "26.250",
+   "tax": "-",
+   "total": "26.250"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_061.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "24,500",
+   "total": "24,500"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_062.jpg",
+  "case": "cord",
+  "values": {
+   "total": "48.000",
+   "cash": "50.000",
+   "change": "2,000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_063.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "57.000",
+   "total": "57.000",
+   "cash": "60.000",
+   "change": "3.000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_064.jpg",
+  "case": "cord",
+  "values": {
+   "total": "16.000",
+   "cash": "50.000",
+   "change": "34.000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_065.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "13.000",
+   "tax": "-",
+   "total": "13.000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_066.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "36,364",
+   "tax": "3,636",
+   "total": "40,000",
+   "cash": "50,000",
+   "change": "10,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_067.jpg",
+  "case": "cord",
+  "values": {
+   "total": "9.500,00",
+   "cash": "9.500,00"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_068.jpg",
+  "case": "cord",
+  "values": {
+   "total": "20,000",
+   "cash": "50,000",
+   "change": "30,000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_069.jpg",
+  "case": "cord",
+  "values": {
+   "total": "74,000",
+   "cash": "100,000",
+   "change": "26,000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_070.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "1,343,000",
+   "service": "80,580",
+   "tax": "142,358",
+   "total": "1,565,938"
+  },
+  "expected": {
+   "subtotal": "read",
+   "service": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_071.jpg",
+  "case": "cord",
+  "values": {
+   "total": "198000",
+   "cash": "200200",
+   "change": "22000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_072.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "15,909",
+   "tax": "1,591",
+   "total": "17,500",
+   "cash": "20,000",
+   "change": "2,500"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_073.jpg",
+  "case": "cord",
+  "values": {
+   "total": "22.000",
+   "cash": "25.000",
+   "change": "3.000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_074.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "278,000",
+   "service": "22,240",
+   "tax": "30,024",
+   "total": "330,264"
+  },
+  "expected": {
+   "subtotal": "read",
+   "service": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_075.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "256,363",
+   "tax": "25,637",
+   "total": "282,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_076.jpg",
+  "case": "cord",
+  "values": {
+   "cash": "*110000"
+  },
+  "expected": {
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_077.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "17,000",
+   "total": "17,000",
+   "cash": "22,000",
+   "change": "5,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_078.jpg",
+  "case": "cord",
+  "values": {
+   "total": "30.000",
+   "cash": "30.000",
+   "change": "0"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_079.jpg",
+  "case": "cord",
+  "values": {
+   "total": "22.000",
+   "cash": "22.000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_080.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "25.000",
+   "total": "25.000",
+   "cash": "25.000",
+   "change": "0"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_081.jpg",
+  "case": "cord",
+  "values": {
+   "total": "50.000"
+  },
+  "expected": {
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_082.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "385,000",
+   "total": "385,000",
+   "change": "0"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_083.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "20,909",
+   "tax": "2,091",
+   "total": "23,000",
+   "cash": "25.000",
+   "change": "2.000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_084.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "Rp 36.000",
+   "tax": "Rp 3.600",
+   "total": "Rp 39.600"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_085.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "179.500",
+   "tax": "17.950",
+   "total": "197.450",
+   "cash": "197.450"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_086.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "22,000",
+   "total": "22,000",
+   "cash": "52,000",
+   "change": "30,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_087.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "36,500",
+   "tax": "3,650",
+   "total": "40,150"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_088.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "47,000",
+   "total": "47,000",
+   "change": "0"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_089.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "40,000",
+   "total": "40,000",
+   "cash": "50,000",
+   "change": "10,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_090.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "26,818",
+   "tax": "2,681",
+   "total": "29,500",
+   "cash": "29,500"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read",
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_091.jpg",
+  "case": "cord",
+  "values": {
+   "total": "21.000",
+   "cash": "30.000",
+   "change": "9.000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_092.jpg",
+  "case": "cord",
+  "values": {
+   "total": "240.000",
+   "cash": "250.000",
+   "change": "10,000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_093.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "16,363",
+   "tax": "1,636",
+   "total": "17,999"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_094.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "119,000",
+   "service": "8,330",
+   "tax": "12,733",
+   "total": "140,063"
+  },
+  "expected": {
+   "subtotal": "read",
+   "service": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_095.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "56,181",
+   "tax": "5,618",
+   "total": "61,799"
+  },
+  "expected": {
+   "subtotal": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_096.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "41,000",
+   "total": "41,000",
+   "cash": "50,000",
+   "change": "9,000"
+  },
+  "expected": {
+   "subtotal": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ },
+ {
+  "file": "cord_097.jpg",
+  "case": "cord",
+  "values": {
+   "total": "55.000",
+   "cash": "55.000"
+  },
+  "expected": {
+   "total": "read",
+   "cash": "read"
+  }
+ },
+ {
+  "file": "cord_098.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "215,000",
+   "service": "12,900",
+   "tax": "22,790",
+   "total": "250,690"
+  },
+  "expected": {
+   "subtotal": "read",
+   "service": "read",
+   "tax": "read",
+   "total": "read"
+  }
+ },
+ {
+  "file": "cord_099.jpg",
+  "case": "cord",
+  "values": {
+   "subtotal": "68,180",
+   "discount": "0",
+   "total": "75,000",
+   "cash": "0",
+   "change": "0"
+  },
+  "expected": {
+   "subtotal": "read",
+   "discount": "read",
+   "total": "read",
+   "cash": "read",
+   "change": "read"
+  }
+ }
+]
