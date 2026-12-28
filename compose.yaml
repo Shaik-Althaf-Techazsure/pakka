@@ -13,6 +13,7 @@ services:
       PATRAM_URL: ${PATRAM_URL:-http://127.0.0.1:8001/v1}
       PATRAM_KEY: ${PATRAM_KEY:-}
       PATRAM_TIMEOUT: 120
+      CONTACT: ${CONTACT:-}
     read_only: true
     tmpfs: /tmp
     cap_drop: [ALL]

@@ -103,6 +103,17 @@ DOMAIN=pakka.example.com docker compose --profile https up -d --build
 
 HTTPS is set up by itself. Without a `DOMAIN` and `--profile https`, the page stays on <http://127.0.0.1:8600> for a web server you
 already have. That server must allow 16 MB uploads, wait 300 seconds for an answer, and send the visitor's address in `X-Forwarded-For`.
+The page can also live in a folder of that website. For nginx:
+
+```nginx
+location = /demo { return 301 $uri/; }
+location ^~ /demo/ {
+    proxy_pass http://127.0.0.1:8600/;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    client_max_body_size 16m;
+    proxy_read_timeout 300s;
+}
+```
 
 The sample bills then work for everyone. To let visitors check their own bills, Patram must also be running on a GPU. Connect it from the server:
 
@@ -110,7 +121,8 @@ The sample bills then work for everyone. To let visitors check their own bills, 
 ssh -N -L 8001:localhost:8000 USER@GPU-MACHINE
 ```
 
-The page notices within 20 seconds that Patram is running or has stopped, and says so. Two bills are read at a time, up to 20 per visitor in
+The page notices within 20 seconds that Patram is running or has stopped, and says so. While it is off, visitors are asked to tell you 10 minutes
+before they want to test their own bills. Set `CONTACT` to an email address or a WhatsApp number (`+91 ...`) and they get a button for that. Two bills are read at a time, up to 20 per visitor in
 10 minutes and 300 a day. An uploaded picture is deleted as soon as it has been read.
 
 ## How a value is decided

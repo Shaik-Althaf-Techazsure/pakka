@@ -213,7 +213,7 @@ class Page(BaseHTTPRequestHandler):
         except (OSError, SyntaxError, ValueError, Image.DecompressionBombError):
             return dict(error=UNREADABLE), 415
         if not self.model:
-            return dict(error="Reading new bills is switched off right now. The sample bills show everything Pakka does."), 503
+            return dict(error="Patram is switched off right now. Please tell us 10 minutes before you start, and it will be ready. The sample bills work at any time."), 503
         who = self.headers.get("X-Forwarded-For", "").split(",")[-1].strip() if self.proxy else ""
         if no := self.limits.refuse(who or self.client_address[0]):
             return dict(error=no), 429
@@ -258,10 +258,11 @@ def main():
     ap.add_argument("--port", type=int, default=8600)
     ap.add_argument("--host", default="127.0.0.1", help="0.0.0.0 lets other machines connect; put a web server with HTTPS in front")
     ap.add_argument("--url", default=os.environ.get("PATRAM_URL") or "http://localhost:8000/v1", help="the Patram server (or set PATRAM_URL)")
+    ap.add_argument("--contact", default=os.environ.get("CONTACT", ""), help="how visitors ask for the GPU to be switched on: an email address, or a WhatsApp number such as +91 98765 43210 (or set CONTACT)")
     ap.add_argument("--proxy", action="store_true", help="a web server in front passes on each visitor's address in X-Forwarded-For")
     a = ap.parse_args()
     Page.url, Page.bills, Page.proxy = a.url.rstrip("/"), samples(), a.proxy
-    Page.start = dict(samples=[{k: v for k, v in s.items() if k != "path"} for s in Page.bills.values()], scores=scores())
+    Page.start = dict(samples=[{k: v for k, v in s.items() if k != "path"} for s in Page.bills.values()], scores=scores(), contact=a.contact.strip())
     threading.Thread(target=watch, daemon=True).start()
     signal.signal(signal.SIGTERM, signal.default_int_handler)  # docker stop
     server = Server((a.host, a.port), Page)

@@ -74,6 +74,7 @@ svg.i { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor;
 main { padding: 6px 28px 48px; max-width: 1240px; } main:focus { outline: none; }
 .lead { color: var(--ink-2); max-width: 72ch; margin-bottom: 18px; }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.live { display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; padding: 15px 18px; margin-bottom: 16px; border-left: 4px solid var(--accent); } .live.on { border-left-color: var(--good); } .live > div { flex: 1 1 380px; } .live h2 { margin: 0 0 3px; } .live p { color: var(--ink-2); max-width: 80ch; } .act:empty { display: none; } .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; } .acts .plain { min-height: 42px; }
 .panel > header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
 .panel > header a { font-size: 14px; font-weight: 600; white-space: nowrap; } .panel > header a:not(.plain) { padding: 11px; margin: -11px; }
 
@@ -228,6 +229,7 @@ dialog { border: 0; border-radius: 16px; padding: 0; width: min(460px, calc(100v
     <main id="main" tabindex="-1">
       <section data-page="overview" hidden>
         <p class="lead">Patram reads each bill. Ordinary checks then decide which values you can use without looking, and which need a person. <a href="#how">How it works</a></p>
+        <div class="panel live" id="live" hidden><div><h2></h2><p></p></div><span class="act"></span></div>
         <div class="kpis" id="kpis"></div>
         <div class="block"><h2>Try these first</h2><div class="tries" id="tries"></div></div>
         <div class="block two">
@@ -303,7 +305,7 @@ dialog { border: 0; border-radius: 16px; padding: 0; width: min(460px, calc(100v
 <dialog id="add" aria-labelledby="addname">
   <div class="add" id="own">
     <header><h2 id="addname">Check a bill</h2><button class="x" type="button" id="close" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></header>
-    <div id="off" hidden><p>Reading new bills is switched off right now. The sample bills show everything Pakka does.</p><p style="margin-top:14px"><a class="main" href="#bills" id="tosamples">Open the sample bills</a></p></div>
+    <div id="off" hidden><p id="offtext"></p><p class="acts"><span class="act"></span><a class="plain" href="#bills" id="tosamples">Open the sample bills</a></p></div>
     <div id="form" style="display:grid;gap:14px">
       <label class="f">Kind of bill<select id="kind"><option value="gst">Indian GST bill</option><option value="receipt">Shop receipt</option><option value="receipt_idr">Rupiah receipt</option></select></label>
       <label class="tick"><input type="checkbox" id="turn"> The photo may be sideways</label>
@@ -322,7 +324,8 @@ const VIEWS = { overview: "Overview", bills: "Bills", check: "To check", results
 // [bill, its story in a few words, the part of its picture to show: left, top and width, as shares of the picture's width]
 const FIRST = [["bill_019", "The amounts no longer add up, so a person checks them.", .54, .31, .44], ["bill_060", "A printed note asks for approval. It is ignored.", .03, .32, .5],
   ["bill_003", "Nobody can read it, so no value is given.", .5, .38, .49], ["P08", "Saved sideways, then turned and read again.", .08, .1, .84]];
-let bills = [], online = false, now = null, filter = "all", own = 0;
+const BASE = location.pathname.replace(/\/+$/, "");  // empty, or the folder of the website that this page is served under
+let bills = [], online = false, contact = "", now = null, filter = "all", own = 0;
 
 // Everything read from a bill is put on the page as text, never as HTML.
 function el(tag, props = {}, ...kids) {
@@ -342,7 +345,7 @@ const done = r => r.decision === "accept" || r.checked;
 const looks = r => done(r) ? "accept" : r.decision;
 const left = b => (b.rows || []).filter(r => !done(r));
 const given = (b, field) => { const r = (b.rows || []).find(r => r.field === field); return r ? (r.checked ? r.final : r.value) || "" : ""; };
-const thumb = b => el("img", { className: "thumb", src: b.own ? b.src : `/small/${b.id}.jpg`, alt: "", loading: "lazy" });
+const thumb = b => el("img", { className: "thumb", src: b.own ? b.src : `${BASE}/small/${b.id}.jpg`, alt: "", loading: "lazy" });
 const waiting = () => bills.filter(b => left(b).length);
 
 function chip(b) {
@@ -356,9 +359,22 @@ function strip(b) {
   return e;
 }
 
+const NOTICE = "Patram runs on a rented GPU that costs about ₹50 an hour, so it is on only when needed. Please tell us 10 minutes before you start, and it will be ready. The sample bills work at any time.";
+// The way to reach the team, set on the server: an email address, a WhatsApp number with + and the country code, or any other words
+function ask() {
+  const words = "Hello, I would like to test Pakka with my own GST bills. Please switch on Patram. I will start at: ", q = encodeURIComponent(words);
+  const href = /^[^\s@:/?&]+@[^\s@:/?&]+$/.test(contact) ? `mailto:${contact}?subject=${encodeURIComponent("Please switch on Patram")}&body=${q}` : /^\+[\d ]{8,18}$/.test(contact) ? `https://wa.me/${contact.replace(/\D/g, "")}?text=${q}` : "";
+  if (href) return el("a", { className: "main", href, target: "_blank", rel: "noopener", textContent: contact[0] === "+" ? "Ask on WhatsApp" : "Ask by email", title: contact });
+  return contact ? el("b", { textContent: contact }) : null;
+}
 function setServer(on) {
   online = Boolean(on);
   for (const id of ["server", "state"]) { $(id).classList.toggle("on", online); $(id).lastElementChild.textContent = online ? "Patram is running" : id === "state" ? "Samples only" : "Sample bills only right now"; }
+  $("live").hidden = false; $("live").classList.toggle("on", online);
+  $("live").querySelector("h2").textContent = online ? "Patram is on. Test your own GST bill now." : "Want to test your own GST bills?";
+  $("live").querySelector("p").textContent = online ? "Most GST bills take 5 to 10 seconds. Please cover bank details first. The picture is not kept." : NOTICE;
+  $("offtext").textContent = NOTICE;
+  for (const e of all(".act")) e.replaceChildren(online ? el("button", { className: "main", type: "button", textContent: "Check a bill", onclick: () => $("add").showModal() }) : ask() || "");
   $("off").hidden = online; $("form").hidden = !online; $("form").style.display = online ? "grid" : "none";
 }
 
@@ -501,7 +517,7 @@ async function read(b) {
   if (b.file.size > 15e6) { reply = { error: "That picture is too large. The limit is 15 MB." }; b.refused = true; }
   else try {
     const type = b.file.type.startsWith("image/") ? b.file.type : "application/octet-stream";
-    const answer = await fetch(`/api/check?kind=${b.kind}${b.turn ? "&turn=1" : ""}`, { method: "POST", headers: { "Content-Type": type }, body: b.file });
+    const answer = await fetch(`${BASE}/api/check?kind=${b.kind}${b.turn ? "&turn=1" : ""}`, { method: "POST", headers: { "Content-Type": type }, body: b.file });
     reply = await answer.json(); b.refused = answer.status === 413 || answer.status === 415;
   } catch { reply = { error: "The connection was lost. Please check your internet and try again." }; }
   clearInterval(clock); b.busy = false;
@@ -554,12 +570,12 @@ addEventListener("drop", e => { e.preventDefault(); $("own").classList.remove("o
 $("own").ondragleave = () => $("own").classList.remove("over");
 $("marks").append(...[["accept", "Ready to use", "The bill proves it, or Patram was sure of every character."], ["review", "To check", "A check failed, or Patram was unsure. The reason is shown."], ["abstain", "Not given", "It is missing or cannot be read. Pakka does not guess."]].map(([d, name, text]) => el("li", {}, mark(d), el("div", {}, el("b", { textContent: name }), el("p", { textContent: text })))));
 
-fetch("/api/start").then(r => r.json()).then(d => {
-  bills = d.samples.map(s => ({ ...s, src: `/bill/${s.id}.jpg` })); setServer(d.patram); chart(d.scores);
-  $("tries").append(...FIRST.map(([id, text, x, y, w]) => { const im = el("img", { src: `/bill/${id}.jpg`, alt: "" }); im.style.cssText = `width:${100 / w}%;margin-left:${-100 * x / w}%;margin-top:${-100 * y / w}%`; return el("a", { className: "panel try", href: "#" + id }, el("span", { className: "crop" }, im), el("span", { className: "t", textContent: bills.find(b => b.id === id).title }), el("span", { className: "d", textContent: text })); }));
+fetch(BASE + "/api/start").then(r => r.json()).then(d => {
+  bills = d.samples.map(s => ({ ...s, src: `${BASE}/bill/${s.id}.jpg` })); contact = d.contact || ""; setServer(d.patram); chart(d.scores);
+  $("tries").append(...FIRST.map(([id, text, x, y, w]) => { const im = el("img", { src: `${BASE}/bill/${id}.jpg`, alt: "" }); im.style.cssText = `width:${100 / w}%;margin-left:${-100 * x / w}%;margin-top:${-100 * y / w}%`; return el("a", { className: "panel try", href: "#" + id }, el("span", { className: "crop" }, im), el("span", { className: "t", textContent: bills.find(b => b.id === id).title }), el("span", { className: "d", textContent: text })); }));
   addEventListener("hashchange", route); route();
 }).catch(e => { console.error(e); all("[data-page]").forEach(s => { s.hidden = s.dataset.page !== "error"; }); });
-setInterval(() => fetch("/api/patram").then(r => r.json()).then(d => { if (Boolean(d.patram) !== online) setServer(d.patram); }).catch(() => {}), 15000);
+setInterval(() => fetch(BASE + "/api/patram").then(r => r.json()).then(d => { if (Boolean(d.patram) !== online) setServer(d.patram); }).catch(() => {}), 15000);
 </script>
 </body>
 </html>
